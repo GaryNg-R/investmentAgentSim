@@ -1,28 +1,28 @@
 {
   "date": "2026-11-30",
-  "briefing": "The market moved up today, with NASDAQ +1.4% and the S&P 500 +0.6%. With 3 open slots and about $1,307 in cash, we are buying the only two top-scored candidates that have all four signals, including strong volume: LSCC with high conviction and KRSA with medium conviction. We skipped candidates that look overbought, with RSI above 70, such as BE, BIP and NET. All seven current positions stay open, and their stop-losses and profit targets keep running automatically.",
+  "briefing": "Markets leaned risk-on today, with the NASDAQ up 1.4% and the S&P 500 up 0.6%. The portfolio has 3 open slots and about $1,300 in cash, so I'm buying two new positions. JBS is the top pick because it has all four confirmation signals, and KRSA adds diversification. One slot stays open as dry powder, and the 7 existing positions stay put for their stop-losses and profit targets to manage.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking whether a price move comes with unusually heavy trading. A stock that rises on volume more than 1.5 times its normal level probably has large investors behind the move, while a rise on thin volume can fade quickly. That is why today we picked LSCC and KRSA, the two candidates with a volume surge, over others with similar scores but no volume signal.",
-    "explanation_zh": "成交量確認是指觀察股價變動時，是否伴隨異常大的成交量。若股價上升時成交量超過平日1.5倍，很可能有大型機構資金入市支持，升勢較可持續；相反，縮量上升則容易後勁不繼。因此，今日我們選擇了出現成交量急增的LSCC和KRSA，而非其他評分相近但欠缺量能配合的股份。"
+    "term": "Multi-Signal Confirmation",
+    "explanation_en": "Multi-signal confirmation means only buying a stock when several separate indicators agree, such as RSI momentum, a MACD crossover, the price sitting above its 20-day average and unusually high trading volume. One signal on its own can be noise, but when all of them line up, it is more likely that big investors are really buying. That is why JBS, which hit all four today, got the highest conviction.",
+    "explanation_zh": "「多重訊號確認」是指當多個獨立指標同時發出一致訊號時才買入股票，例如RSI動能、MACD黃金交叉、股價站上20日均線，以及成交量明顯放大。單一訊號可能只是雜訊，但當全部訊號同時出現，就更有可能是大型機構投資者真正在入市。這正是今日四項訊號齊備的JBS獲得最高信心評級的原因。"
   },
   "market_education": {
-    "summary_en": "US stocks rose today, with the NASDAQ up 1.4% and the S&P 500 up 0.6%, so investors were willing to take on risk. The NASDAQ outperformed the broader index, and many screened names in semiconductors, data storage and AI infrastructure (STX, COHR, SNDK, CRWV, IREN) show bullish MACD crossovers, which suggests money is still flowing into tech hardware. No news headlines were provided for today, so we can't tie the move to a specific event; the explanation comes from index performance and the technical signals in the screened list.",
-    "summary_zh": "美股今日造好，納斯達克指數上升1.4%，標普500指數升0.6%，反映投資者風險胃納回升。納指跑贏大市，篩選名單中多隻半導體、數據儲存及AI基建股（如STX、COHR、SNDK、CRWV、IREN）均出現MACD黃金交叉，顯示資金持續流入科技硬件板塊。由於今日未有提供相關新聞標題，未能將升勢歸因於特定事件，以上分析僅依據指數表現及篩選名單的技術訊號。",
+    "summary_en": "US stocks rose today, with tech leading: the NASDAQ gained 1.4% and the broader S&P 500 gained 0.6%. Many of today's strongest candidates were semiconductor, storage and data-infrastructure names (STX, SNDK, COHR, LSCC, CLS), which suggests buyers are still favoring AI-hardware stocks. No headline feed came in today's data, so this summary comes from price, momentum and volume signals rather than specific news stories.",
+    "summary_zh": "美股今日普遍走高，科技股領漲，納斯達克指數升1.4%，標普500指數升0.6%。今日動能最強的候選股多屬半導體、儲存及數據基建板塊，例如STX、SNDK、COHR、LSCC和CLS，反映買盤仍然偏好AI硬件股。由於今日數據未附新聞標題，以上分析只根據價格、動能及成交量訊號，而非個別新聞報道。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "LSCC",
+      "ticker": "JBS",
       "conviction": "high",
-      "reasoning": "LSCC has all four confirmation signals: a bullish MACD crossover, RSI of 65.6 (below the overbought level of 70), price about 10% above its 20-day average, and a volume surge, so buyers are likely large institutions rather than a random spike."
+      "reasoning": "JBS is the only candidate scoring 100, and all four confirmation signals line up: RSI 67.2 is in the bullish zone, MACD has crossed above its signal line with a rising histogram, the price is above SMA-20, and volume is surging."
     },
     {
       "action": "BUY",
       "ticker": "KRSA",
       "conviction": "medium",
-      "reasoning": "KRSA also has all four signals, and as a restaurant stock it spreads risk away from the portfolio's heavy tech and semiconductor holdings (MU, OLED, QQQ)."
+      "reasoning": "KRSA scores 95 with RSI 60.5, a bullish MACD crossover, a price well above SMA-20 and a volume surge, and it spreads risk away from the semiconductor and tech names already heavily held (MU, OLED, QQQ, INOD)."
     }
   ],
   "outcomes": {
