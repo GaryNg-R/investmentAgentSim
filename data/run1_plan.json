@@ -1,26 +1,38 @@
 {
-  "saved_at": "2026-11-30T15:00:45.370695+00:00",
+  "saved_at": "2026-11-30T16:00:48.937089+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
+        "action": "SELL",
+        "ticker": "NET",
+        "shares": 6,
+        "reasoning": "NET is about 16.5% above its $276.99 average cost, past the +12% profit target, and its RSI of 73.2 is overbought, so we lock in the gain now."
+      },
+      {
         "action": "BUY",
-        "ticker": "GOOGL",
+        "ticker": "MU",
         "conviction": "medium",
-        "reasoning": "GOOGL shows all four confirmation signals (MACD crossover, RSI 59.3 well below overbought, price above its 20-day average, and a volume surge), and as a mega-cap it has less drawdown risk than the speculative AI-infrastructure names with similar scores."
+        "reasoning": "MU shows all five buy signals (MACD crossover, rising histogram, price above its 20-day average, a volume surge and RSI of 62.3), and its RSI leaves the most room before overbought."
+      },
+      {
+        "action": "BUY",
+        "ticker": "TSLA",
+        "conviction": "medium",
+        "reasoning": "TSLA also shows all five buy signals, but its RSI of 67.9 is close to overbought, so this is a medium-conviction buy rather than high."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets rose modestly today (NASDAQ +0.6%, S&P 500 +0.4%), a neutral session with no strong risk-on signal. With $746 in idle cash and 3 open slots, I am putting the cash into one fully confirmed, lower-volatility candidate (GOOGL) instead of chasing the hot small-cap AI, crypto-mining and quantum names. All 7 existing positions stay on hold so their stop-losses and profit targets can do their job.",
+    "briefing": "Stocks rose modestly today, with the NASDAQ up 0.9% and the S&P 500 up 0.4%, which counts as a neutral day. We are selling NET to take a gain of about 16.5%, which is above our +12% target. We are putting that cash and our idle cash into MU and TSLA, the only two candidates showing all five buy signals, while keeping position sizes moderate because the day was not a strong risk-on day.",
     "market_education": {
-      "summary_en": "US stocks edged higher today, with the NASDAQ up 0.6% and the S&P 500 up 0.4%. That is a quiet, neutral session, not a broad rally. Momentum stayed concentrated in AI infrastructure, data-center power, memory-chip and crypto-mining stocks, and many of them showed volume surges. No headlines were provided today, so no specific news catalyst can be cited.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5c0f\u5e45\u8d70\u9ad8\uff0c\u7d0d\u65af\u9054\u514b\u53470.6%\uff0c\u6a19\u666e500\u6307\u6578\u53470.4%\uff0c\u5c6c\u6eab\u548c\u4e2d\u6027\u7684\u4ea4\u6613\u65e5\uff0c\u4e26\u975e\u5168\u9762\u6027\u7684\u5347\u6d6a\u3002\u8cc7\u91d1\u52d5\u80fd\u4ecd\u96c6\u4e2d\u65bcAI\u57fa\u5efa\u3001\u6578\u64da\u4e2d\u5fc3\u96fb\u529b\u3001\u8a18\u61b6\u9ad4\u6676\u7247\u53ca\u52a0\u5bc6\u8ca8\u5e63\u6316\u7926\u7b49\u677f\u584a\uff0c\u591a\u96bb\u500b\u80a1\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\uff0c\u66ab\u7121\u6cd5\u5f15\u8ff0\u5177\u9ad4\u7684\u50ac\u5316\u6d88\u606f\u3002",
+      "summary_en": "US stocks rose modestly today, with the NASDAQ up 0.9% and the S&P 500 up 0.4%; growth and tech stocks led the gain. Momentum was broad in semiconductors, memory and AI-infrastructure stocks (MU, SNDK, CLS, CIEN, CRWV and others), and many of them are trading well above their 20-day averages. No news headlines were provided today, so we cannot name a specific cause for the move, and this summary relies only on price and technical data.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u6eab\u548c\u4e0a\u63da\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53470.9%\uff0c\u6a19\u666e500\u6307\u6578\u53470.4%\uff0c\u7531\u589e\u9577\u80a1\u53ca\u79d1\u6280\u80a1\u9818\u6f32\u3002\u534a\u5c0e\u9ad4\u3001\u8a18\u61b6\u9ad4\u53caAI\u57fa\u5efa\u677f\u584a\u52d5\u80fd\u666e\u904d\u5f37\u52c1\uff0cMU\u3001SNDK\u3001CLS\u3001CIEN\u3001CRWV\u7b49\u591a\u96bb\u500b\u80a1\u5747\u660e\u986f\u9ad8\u65bc20\u65e5\u5747\u7dda\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u66ab\u7121\u6cd5\u6307\u51fa\u5177\u9ad4\u7684\u5e02\u5834\u50ac\u5316\u56e0\u7d20\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u50f9\u683c\u53ca\u6280\u8853\u6578\u64da\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Multi-Signal Confirmation",
-      "explanation_en": "Multi-signal confirmation means only buying when several separate indicators all point the same way, for example rising momentum, a price above its recent average, and heavier-than-usual trading volume. One signal can be random noise, but several lining up together suggest that big investors are actually buying. Today GOOGL met every check while staying out of overbought territory, which is why it was picked on a quiet market day.",
-      "explanation_zh": "\u300c\u591a\u91cd\u8a0a\u865f\u78ba\u8a8d\u300d\u662f\u6307\u53ea\u6709\u5728\u591a\u9805\u7368\u7acb\u6307\u6a19\u540c\u6642\u6307\u5411\u540c\u4e00\u65b9\u5411\u6642\u624d\u5165\u5e02\uff0c\u4f8b\u5982\u52d5\u80fd\u8f49\u5f37\u3001\u80a1\u50f9\u4f01\u7a69\u65bc\u8fd1\u671f\u5747\u7dda\u4e4b\u4e0a\uff0c\u4ee5\u53ca\u6210\u4ea4\u91cf\u660e\u986f\u9ad8\u65bc\u5e73\u5e38\u3002\u55ae\u4e00\u8a0a\u865f\u53ef\u80fd\u53ea\u662f\u5e02\u5834\u96dc\u97f3\uff0c\u4f46\u591a\u9805\u8a0a\u865f\u540c\u6642\u51fa\u73fe\uff0c\u5f80\u5f80\u53cd\u6620\u5927\u578b\u6a5f\u69cb\u8cc7\u91d1\u6b63\u5728\u771f\u6b63\u8cb7\u5165\u3002\u4eca\u65e5Alphabet\uff08GOOGL\uff09\u5168\u6578\u7b26\u5408\u4e0a\u8ff0\u689d\u4ef6\uff0c\u4e14\u672a\u9032\u5165\u8d85\u8cb7\u5340\uff0c\u56e0\u6b64\u5373\u4f7f\u5927\u5e02\u8868\u73fe\u5e73\u6de1\uff0c\u4ecd\u7372\u9078\u70ba\u4eca\u65e5\u7684\u65b0\u589e\u6301\u5009\u3002"
+      "term": "Profit Target (Taking Profits)",
+      "explanation_en": "A profit target is a gain level set in advance at which you sell and lock in the profit, so you aren't relying on gut feeling or hoping a stock keeps rising. Today NET reached about +16.5%, past our +12% target, so we sold it and used the cash for new opportunities. Taking profits on a schedule protects gains from a sudden pullback, especially when a stock is overbought (RSI above 70).",
+      "explanation_zh": "\u6b62\u8cfa\u76ee\u6a19\u662f\u6307\u9810\u5148\u8a2d\u5b9a\u7684\u7372\u5229\u6c34\u5e73\uff0c\u80a1\u50f9\u4e00\u65e6\u89f8\u53ca\u4fbf\u6cbd\u51fa\u4ee5\u9396\u5b9a\u5229\u6f64\uff0c\u800c\u975e\u6191\u611f\u89ba\u6216\u5bc4\u671b\u80a1\u50f9\u7e7c\u7e8c\u4e0a\u5347\u3002\u4eca\u65e5NET\u7d2f\u8a08\u5347\u5e45\u7d0416.5%\uff0c\u5df2\u8d85\u8d8a\u6211\u5011\u9810\u8a2d\u768412%\u6b62\u8cfa\u4f4d\uff0c\u56e0\u6b64\u6211\u5011\u6cbd\u51fa\u4e26\u5c07\u8cc7\u91d1\u8f49\u6295\u65b0\u6a5f\u6703\u3002\u7d00\u5f8b\u6027\u5730\u5206\u6bb5\u7372\u5229\uff0c\u6709\u52a9\u9632\u7bc4\u80a1\u50f9\u7a81\u7136\u56de\u5410\u7684\u98a8\u96aa\uff0c\u5c24\u5176\u7576\u80a1\u50f9\u5df2\u8655\u65bc\u8d85\u8cb7\u5340\uff08RSI\u9ad8\u65bc70\uff09\u6642\u66f4\u70ba\u91cd\u8981\u3002"
     }
   }
 }

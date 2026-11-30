@@ -1,29 +1,41 @@
 {
   "date": "2026-11-30",
-  "briefing": "Markets rose modestly today (NASDAQ +0.6%, S&P 500 +0.4%), a neutral session with no strong risk-on signal. With $746 in idle cash and 3 open slots, I am putting the cash into one fully confirmed, lower-volatility candidate (GOOGL) instead of chasing the hot small-cap AI, crypto-mining and quantum names. All 7 existing positions stay on hold so their stop-losses and profit targets can do their job.",
+  "briefing": "Stocks rose modestly today, with the NASDAQ up 0.9% and the S&P 500 up 0.4%, which counts as a neutral day. We are selling NET to take a gain of about 16.5%, which is above our +12% target. We are putting that cash and our idle cash into MU and TSLA, the only two candidates showing all five buy signals, while keeping position sizes moderate because the day was not a strong risk-on day.",
   "daily_lesson": {
-    "term": "Multi-Signal Confirmation",
-    "explanation_en": "Multi-signal confirmation means only buying when several separate indicators all point the same way, for example rising momentum, a price above its recent average, and heavier-than-usual trading volume. One signal can be random noise, but several lining up together suggest that big investors are actually buying. Today GOOGL met every check while staying out of overbought territory, which is why it was picked on a quiet market day.",
-    "explanation_zh": "「多重訊號確認」是指只有在多項獨立指標同時指向同一方向時才入市，例如動能轉強、股價企穩於近期均線之上，以及成交量明顯高於平常。單一訊號可能只是市場雜音，但多項訊號同時出現，往往反映大型機構資金正在真正買入。今日Alphabet（GOOGL）全數符合上述條件，且未進入超買區，因此即使大市表現平淡，仍獲選為今日的新增持倉。"
+    "term": "Profit Target (Taking Profits)",
+    "explanation_en": "A profit target is a gain level set in advance at which you sell and lock in the profit, so you aren't relying on gut feeling or hoping a stock keeps rising. Today NET reached about +16.5%, past our +12% target, so we sold it and used the cash for new opportunities. Taking profits on a schedule protects gains from a sudden pullback, especially when a stock is overbought (RSI above 70).",
+    "explanation_zh": "止賺目標是指預先設定的獲利水平，股價一旦觸及便沽出以鎖定利潤，而非憑感覺或寄望股價繼續上升。今日NET累計升幅約16.5%，已超越我們預設的12%止賺位，因此我們沽出並將資金轉投新機會。紀律性地分段獲利，有助防範股價突然回吐的風險，尤其當股價已處於超買區（RSI高於70）時更為重要。"
   },
   "market_education": {
-    "summary_en": "US stocks edged higher today, with the NASDAQ up 0.6% and the S&P 500 up 0.4%. That is a quiet, neutral session, not a broad rally. Momentum stayed concentrated in AI infrastructure, data-center power, memory-chip and crypto-mining stocks, and many of them showed volume surges. No headlines were provided today, so no specific news catalyst can be cited.",
-    "summary_zh": "美股今日小幅走高，納斯達克升0.6%，標普500指數升0.4%，屬溫和中性的交易日，並非全面性的升浪。資金動能仍集中於AI基建、數據中心電力、記憶體晶片及加密貨幣挖礦等板塊，多隻個股成交量明顯放大。由於今日未有提供相關新聞，暫無法引述具體的催化消息。",
+    "summary_en": "US stocks rose modestly today, with the NASDAQ up 0.9% and the S&P 500 up 0.4%; growth and tech stocks led the gain. Momentum was broad in semiconductors, memory and AI-infrastructure stocks (MU, SNDK, CLS, CIEN, CRWV and others), and many of them are trading well above their 20-day averages. No news headlines were provided today, so we cannot name a specific cause for the move, and this summary relies only on price and technical data.",
+    "summary_zh": "美股今日溫和上揚，納斯達克指數升0.9%，標普500指數升0.4%，由增長股及科技股領漲。半導體、記憶體及AI基建板塊動能普遍強勁，MU、SNDK、CLS、CIEN、CRWV等多隻個股均明顯高於20日均線。由於今日未有提供相關新聞標題，暫無法指出具體的市場催化因素，以上分析僅根據價格及技術數據。",
     "sources": []
   },
   "trades": [
     {
+      "action": "SELL",
+      "ticker": "NET",
+      "shares": 6,
+      "reasoning": "NET is about 16.5% above its $276.99 average cost, past the +12% profit target, and its RSI of 73.2 is overbought, so we lock in the gain now."
+    },
+    {
       "action": "BUY",
-      "ticker": "GOOGL",
+      "ticker": "MU",
       "conviction": "medium",
-      "reasoning": "GOOGL shows all four confirmation signals (MACD crossover, RSI 59.3 well below overbought, price above its 20-day average, and a volume surge), and as a mega-cap it has less drawdown risk than the speculative AI-infrastructure names with similar scores."
+      "reasoning": "MU shows all five buy signals (MACD crossover, rising histogram, price above its 20-day average, a volume surge and RSI of 62.3), and its RSI leaves the most room before overbought."
+    },
+    {
+      "action": "BUY",
+      "ticker": "TSLA",
+      "conviction": "medium",
+      "reasoning": "TSLA also shows all five buy signals, but its RSI of 67.9 is close to overbought, so this is a medium-conviction buy rather than high."
     }
   ],
   "outcomes": {
-    "total_value": 15086.44502401352,
-    "cash": 745.8750281333923,
-    "pnl_dollar": 5086.445024013519,
-    "pnl_pct": 50.8644502401352,
+    "total_value": 15357.43507528305,
+    "cash": 1307.3350501060486,
+    "pnl_dollar": 5357.4350752830505,
+    "pnl_pct": 53.574350752830505,
     "positions": [
       {
         "ticker": "QQQ",
@@ -56,9 +68,9 @@
         "avg_cost": 111.44999694824219
       },
       {
-        "ticker": "NET",
-        "shares": 6.0,
-        "avg_cost": 276.9949951171875
+        "ticker": "MU",
+        "shares": 2.0,
+        "avg_cost": 685.75
       }
     ]
   }
