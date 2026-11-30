@@ -1,14 +1,14 @@
 {
   "date": "2026-11-30",
-  "briefing": "Markets rose today, with the NASDAQ up 1.5% and the S&P 500 up 0.9%, led again by tech and chip stocks. Our strategy notes say to put spare cash to work on clear risk-on days, so we are using the $1,307 in cash to open two new positions: Alphabet (GOOGL) at high conviction and FormFactor (FORM) at medium conviction, which leaves one slot open. All seven current holdings stay in place, since none is near its stop-loss or profit target. MU, for example, is up about 2% from our cost.",
+  "briefing": "The market is in a risk-on mood today, with the NASDAQ up 1.3% and the S&P 500 up 0.7%, led by tech and chip stocks. We have $1,307 in cash and three open slots, so we are adding GOOGL (high conviction) and LSCC (medium conviction). We are holding all seven current positions, including MU, which is up about 2% with strong volume, and letting the automatic profit targets and stop-losses do their job.",
   "daily_lesson": {
     "term": "Risk-On",
-    "explanation_en": "A risk-on day is one where investors feel confident and buy growth assets like tech stocks, so riskier indexes such as the NASDAQ tend to beat safer ones. Today the NASDAQ rose 1.5% against 0.9% for the S&P 500, a classic risk-on pattern. Active investors often use days like this to put spare cash to work, while still relying on stop-losses in case the mood reverses.",
-    "explanation_zh": "「風險偏好」（Risk-On）指投資者信心充足，願意買入科技股等高增長、高波動資產，因此納指這類風險較高的指數往往跑贏大市。今日納指升1.5%，跑贏標普500的0.9%，正是典型的風險偏好市況。主動型投資者通常會趁這類日子投入閒置資金，同時設好止蝕位，以防市場情緒逆轉。"
+    "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech stocks instead of safer ones. You can often spot it when the NASDAQ rises more than the broader market, as it did today. Active traders use days like this to put idle cash to work in their strongest candidates.",
+    "explanation_zh": "「風險偏好」（Risk-On）指投資者信心充足，願意將資金從保守資產轉投風險較高但增長潛力較大的資產，例如科技股。當納斯達克指數升幅明顯大於大市，就像今日一樣，往往正是風險偏好升溫的訊號。主動型投資者通常會趁這類日子，把閒置現金投入最具動力的候選股份。"
   },
   "market_education": {
-    "summary_en": "Today's news feed had no specific headlines, so we cannot tie the move to a particular event. Price action shows broad risk-on buying: the NASDAQ (+1.5%) beat the S&P 500 (+0.9%), so growth and technology stocks led. Many chip, AI-infrastructure and data-center names on the screen (MU, AMD, INTC, IREN, NBIS, CRWV) show bullish MACD crossovers, which points to continued investor demand for the AI hardware theme.",
-    "summary_zh": "今日未有具體新聞標題可供引述，因此無法將升市歸因於單一事件。從價格走勢看，市場明顯偏向風險偏好：納指升1.5%，跑贏標普500指數的0.9%，反映資金集中流入成長股及科技股。篩選名單中多隻半導體、AI基建及數據中心股份（如MU、AMD、INTC、IREN、NBIS、CRWV）均出現MACD黃金交叉，顯示資金對AI硬件主題的追捧仍未減退。",
+    "summary_en": "US stocks rose broadly today, and the tech-heavy NASDAQ (+1.3%) beat the S&P 500 (+0.7%), so buyers favoured growth and tech names. The strength was clearest in chips and memory: MU, STX, SNDK, LSCC and AMD all show bullish MACD crossovers and prices above their 20-day averages. There was no news feed today, so this explanation comes from price and indicator data only, not from specific headlines.",
+    "summary_zh": "美股今日普遍上揚，以科技股為主的納斯達克指數升1.3%，跑贏標普500指數的0.7%，反映資金偏好成長及科技板塊。半導體及記憶體股表現最為突出，美光（MU）、希捷（STX）、SanDisk（SNDK）、萊迪思（LSCC）及AMD均出現MACD黃金交叉，股價亦企穩於20日均線之上。由於今日未有新聞資料，以上分析純粹根據價格及技術指標，並非引述個別新聞標題。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,13 @@
       "action": "BUY",
       "ticker": "GOOGL",
       "conviction": "high",
-      "reasoning": "Large-cap leader with a top score of 95, a bullish MACD crossover with a rising histogram, RSI of 68.3 (not yet overbought) and price well above its 20-day average, which adds quality and diversification beyond our chip-heavy holdings."
+      "reasoning": "GOOGL scores 95 with RSI 68.1 in the bullish zone, a MACD crossover with a rising histogram and price above its 20-day average. It is a large, liquid name that adds something different from our chip-heavy holdings."
     },
     {
       "action": "BUY",
-      "ticker": "FORM",
+      "ticker": "LSCC",
       "conviction": "medium",
-      "reasoning": "Scores 95 with RSI 63, a rising MACD histogram and price about 11% above its 20-day average, giving momentum exposure without the overbought readings seen in many other names."
+      "reasoning": "LSCC scores 95 with RSI 67.5, a rising MACD histogram and price about 12% above its 20-day average, but there is no volume surge, so conviction is medium."
     }
   ],
   "outcomes": {
