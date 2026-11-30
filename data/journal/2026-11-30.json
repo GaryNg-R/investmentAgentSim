@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 2.3% and the S&P 500 up 1.6%, a clear risk-on day. We have $646 in cash and 3 empty slots, so we followed our rule of putting idle cash to work on strong days. We bought GUNN, the only candidate where all four buy signals agree, and COHR as a steadier second pick. All 7 existing positions stay open and remain covered by the automatic stop-loss and profit-target sells.",
+  "daily_lesson": {
+    "term": "Risk-On",
+    "explanation_en": "A 'risk-on' day is when investors feel confident and move money out of safe assets and into riskier ones like growth and tech stocks, which pushes the NASDAQ up faster than the wider market. Today's 2.3% NASDAQ gain is a textbook example. On days like this, it usually makes sense to invest spare cash, but only in stocks where several buy signals agree, so you don't just chase a random price jump.",
+    "explanation_zh": "所謂「風險偏好」（Risk-On）市況，是指投資者信心充足，將資金從避險資產轉投科技股、成長股等較高風險的資產，令納斯達克指數升幅往往大於整體大市。今日納指急升2.3%正是典型例子。在這類日子，投入閒置現金通常是合理部署，但宜挑選多項技術指標同時確認的股份，避免盲目追逐單日急升。"
+  },
+  "market_education": {
+    "summary_en": "Technology stocks led the rally: the NASDAQ rose 2.3%, beating the S&P 500's 1.6%, which shows investors were willing to take on more risk. Gains were spread widely across chipmakers and optical-networking stocks (COHR, AAOI, AXTI), large consumer tech names (AMZN, TSLA), and miners (AG, VALE, EXK), so this looks like a broad move into stocks rather than a rally driven by one company. No specific news headlines came with today's data, so this explanation is based only on how prices and momentum moved.",
+    "summary_zh": "科技股今日領漲大市，納斯達克指數急升2.3%，跑贏標普500指數的1.6%，顯示資金風險胃納明顯回升。升勢遍及多個板塊，由半導體及光通訊股（COHR、AAOI、AXTI）、大型消費科技股（AMZN、TSLA），以至礦業股（AG、VALE、EXK）均錄得動能，反映這是資金廣泛流入股市，而非個別股份單獨推動。由於今日數據未附具體新聞標題，以上分析純粹依據價格走勢及動能指標。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "BUY",
+      "ticker": "GUNN",
+      "conviction": "high",
+      "reasoning": "GUNN is the only candidate showing all four signals at once: RSI 63.5 in the bullish range, a MACD crossover with a rising histogram, price well above its 20-day average, and a volume surge that suggests big buyers are involved."
+    },
+    {
+      "action": "BUY",
+      "ticker": "COHR",
+      "conviction": "medium",
+      "reasoning": "COHR is a larger, more established company with healthy momentum (RSI 61.7, MACD crossover, price about 10% above its 20-day average), which balances the risk of the small-cap GUNN buy."
+    }
+  ],
+  "outcomes": {
+    "total_value": 15086.44502401352,
+    "cash": 745.8750281333923,
+    "pnl_dollar": 5086.445024013519,
+    "pnl_pct": 50.8644502401352,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "NET",
+        "shares": 6.0,
+        "avg_cost": 276.9949951171875
+      }
+    ]
+  }
+}
