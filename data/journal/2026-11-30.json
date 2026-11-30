@@ -1,28 +1,22 @@
 {
   "date": "2026-11-30",
-  "briefing": "Stocks rose broadly today, with the NASDAQ up 2.3% and the S&P 500 up 1.6%, a clear risk-on day. We have $646 in cash and 3 empty slots, so we followed our rule of putting idle cash to work on strong days. We bought GUNN, the only candidate where all four buy signals agree, and COHR as a steadier second pick. All 7 existing positions stay open and remain covered by the automatic stop-loss and profit-target sells.",
+  "briefing": "Markets rose modestly today (NASDAQ +0.6%, S&P 500 +0.4%), a neutral session with no strong risk-on signal. With $746 in idle cash and 3 open slots, I am putting the cash into one fully confirmed, lower-volatility candidate (GOOGL) instead of chasing the hot small-cap AI, crypto-mining and quantum names. All 7 existing positions stay on hold so their stop-losses and profit targets can do their job.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "A 'risk-on' day is when investors feel confident and move money out of safe assets and into riskier ones like growth and tech stocks, which pushes the NASDAQ up faster than the wider market. Today's 2.3% NASDAQ gain is a textbook example. On days like this, it usually makes sense to invest spare cash, but only in stocks where several buy signals agree, so you don't just chase a random price jump.",
-    "explanation_zh": "所謂「風險偏好」（Risk-On）市況，是指投資者信心充足，將資金從避險資產轉投科技股、成長股等較高風險的資產，令納斯達克指數升幅往往大於整體大市。今日納指急升2.3%正是典型例子。在這類日子，投入閒置現金通常是合理部署，但宜挑選多項技術指標同時確認的股份，避免盲目追逐單日急升。"
+    "term": "Multi-Signal Confirmation",
+    "explanation_en": "Multi-signal confirmation means only buying when several separate indicators all point the same way, for example rising momentum, a price above its recent average, and heavier-than-usual trading volume. One signal can be random noise, but several lining up together suggest that big investors are actually buying. Today GOOGL met every check while staying out of overbought territory, which is why it was picked on a quiet market day.",
+    "explanation_zh": "「多重訊號確認」是指只有在多項獨立指標同時指向同一方向時才入市，例如動能轉強、股價企穩於近期均線之上，以及成交量明顯高於平常。單一訊號可能只是市場雜音，但多項訊號同時出現，往往反映大型機構資金正在真正買入。今日Alphabet（GOOGL）全數符合上述條件，且未進入超買區，因此即使大市表現平淡，仍獲選為今日的新增持倉。"
   },
   "market_education": {
-    "summary_en": "Technology stocks led the rally: the NASDAQ rose 2.3%, beating the S&P 500's 1.6%, which shows investors were willing to take on more risk. Gains were spread widely across chipmakers and optical-networking stocks (COHR, AAOI, AXTI), large consumer tech names (AMZN, TSLA), and miners (AG, VALE, EXK), so this looks like a broad move into stocks rather than a rally driven by one company. No specific news headlines came with today's data, so this explanation is based only on how prices and momentum moved.",
-    "summary_zh": "科技股今日領漲大市，納斯達克指數急升2.3%，跑贏標普500指數的1.6%，顯示資金風險胃納明顯回升。升勢遍及多個板塊，由半導體及光通訊股（COHR、AAOI、AXTI）、大型消費科技股（AMZN、TSLA），以至礦業股（AG、VALE、EXK）均錄得動能，反映這是資金廣泛流入股市，而非個別股份單獨推動。由於今日數據未附具體新聞標題，以上分析純粹依據價格走勢及動能指標。",
+    "summary_en": "US stocks edged higher today, with the NASDAQ up 0.6% and the S&P 500 up 0.4%. That is a quiet, neutral session, not a broad rally. Momentum stayed concentrated in AI infrastructure, data-center power, memory-chip and crypto-mining stocks, and many of them showed volume surges. No headlines were provided today, so no specific news catalyst can be cited.",
+    "summary_zh": "美股今日小幅走高，納斯達克升0.6%，標普500指數升0.4%，屬溫和中性的交易日，並非全面性的升浪。資金動能仍集中於AI基建、數據中心電力、記憶體晶片及加密貨幣挖礦等板塊，多隻個股成交量明顯放大。由於今日未有提供相關新聞，暫無法引述具體的催化消息。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "GUNN",
-      "conviction": "high",
-      "reasoning": "GUNN is the only candidate showing all four signals at once: RSI 63.5 in the bullish range, a MACD crossover with a rising histogram, price well above its 20-day average, and a volume surge that suggests big buyers are involved."
-    },
-    {
-      "action": "BUY",
-      "ticker": "COHR",
+      "ticker": "GOOGL",
       "conviction": "medium",
-      "reasoning": "COHR is a larger, more established company with healthy momentum (RSI 61.7, MACD crossover, price about 10% above its 20-day average), which balances the risk of the small-cap GUNN buy."
+      "reasoning": "GOOGL shows all four confirmation signals (MACD crossover, RSI 59.3 well below overbought, price above its 20-day average, and a volume surge), and as a mega-cap it has less drawdown risk than the speculative AI-infrastructure names with similar scores."
     }
   ],
   "outcomes": {
