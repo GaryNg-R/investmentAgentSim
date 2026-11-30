@@ -1,34 +1,28 @@
 {
   "date": "2026-11-30",
-  "briefing": "Stocks rose modestly today, with the NASDAQ up 0.9% and the S&P 500 up 0.4%, which counts as a neutral day. We are selling NET to take a gain of about 16.5%, which is above our +12% target. We are putting that cash and our idle cash into MU and TSLA, the only two candidates showing all five buy signals, while keeping position sizes moderate because the day was not a strong risk-on day.",
+  "briefing": "Markets rose today, with the NASDAQ up 1.1% and the S&P 500 up 0.5%, which counts as a moderate risk-on day. With $1,307 in cash and 3 open slots, we are buying GOOGL and VSXY, the two new candidates showing all four buy signals including above-average volume. All 7 current positions stay open: none has hit its stop-loss or profit target, and MU still scores 100.",
   "daily_lesson": {
-    "term": "Profit Target (Taking Profits)",
-    "explanation_en": "A profit target is a gain level set in advance at which you sell and lock in the profit, so you aren't relying on gut feeling or hoping a stock keeps rising. Today NET reached about +16.5%, past our +12% target, so we sold it and used the cash for new opportunities. Taking profits on a schedule protects gains from a sudden pullback, especially when a stock is overbought (RSI above 70).",
-    "explanation_zh": "止賺目標是指預先設定的獲利水平，股價一旦觸及便沽出以鎖定利潤，而非憑感覺或寄望股價繼續上升。今日NET累計升幅約16.5%，已超越我們預設的12%止賺位，因此我們沽出並將資金轉投新機會。紀律性地分段獲利，有助防範股價突然回吐的風險，尤其當股價已處於超買區（RSI高於70）時更為重要。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking that a price rise comes with heavier-than-usual trading, which shows that many buyers, often big institutions, are behind the move. A price rise on low volume can fade quickly, while one backed by a volume surge is more likely to last. Today we bought GOOGL and VSXY partly because their gains came with trading volume more than 1.5 times their 20-day average.",
+    "explanation_zh": "「成交量確認」是指股價上升時，成交量亦要明顯高於平常，顯示背後有大量買家（通常是大型機構）支持。若股價上升但成交疏落，升勢容易後繼乏力；相反，有成交量配合的升勢較能持續。今日我們買入GOOGL及VSXY，其中一個原因正是兩者的升幅伴隨著超過20日平均1.5倍的成交量。"
   },
   "market_education": {
-    "summary_en": "US stocks rose modestly today, with the NASDAQ up 0.9% and the S&P 500 up 0.4%; growth and tech stocks led the gain. Momentum was broad in semiconductors, memory and AI-infrastructure stocks (MU, SNDK, CLS, CIEN, CRWV and others), and many of them are trading well above their 20-day averages. No news headlines were provided today, so we cannot name a specific cause for the move, and this summary relies only on price and technical data.",
-    "summary_zh": "美股今日溫和上揚，納斯達克指數升0.9%，標普500指數升0.4%，由增長股及科技股領漲。半導體、記憶體及AI基建板塊動能普遍強勁，MU、SNDK、CLS、CIEN、CRWV等多隻個股均明顯高於20日均線。由於今日未有提供相關新聞標題，暫無法指出具體的市場催化因素，以上分析僅根據價格及技術數據。",
+    "summary_en": "US stocks rose broadly today, led by tech: the NASDAQ gained 1.1% and the S&P 500 added 0.5%. Momentum was strongest in AI infrastructure, memory and data storage, and networking names such as MU, STX, CIEN, CLS and SNDK, and many of them traded on above-average volume, which suggests large investors were buying. No news headlines were provided today, so this summary is based only on price and volume data, not on specific news.",
+    "summary_zh": "美股今日普遍上揚，科技股領漲，那斯達克指數上升1.1%，標普500指數上升0.5%。升勢以AI基建、記憶體與數據儲存及網絡設備股最為強勁，例如MU、STX、CIEN、CLS及SNDK，當中不少股份成交量高於平均，反映大型投資者正在買入。由於今日未有提供新聞標題，以上分析僅根據股價及成交量數據，並非基於個別新聞事件。",
     "sources": []
   },
   "trades": [
     {
-      "action": "SELL",
-      "ticker": "NET",
-      "shares": 6,
-      "reasoning": "NET is about 16.5% above its $276.99 average cost, past the +12% profit target, and its RSI of 73.2 is overbought, so we lock in the gain now."
+      "action": "BUY",
+      "ticker": "GOOGL",
+      "conviction": "high",
+      "reasoning": "GOOGL shows all four confirmation signals (RSI 67.4 below 70, a bullish MACD crossover with a rising histogram, price above SMA-20, and a volume surge), and it is a large, liquid name that diversifies the portfolio away from its current semiconductor tilt."
     },
     {
       "action": "BUY",
-      "ticker": "MU",
+      "ticker": "VSXY",
       "conviction": "medium",
-      "reasoning": "MU shows all five buy signals (MACD crossover, rising histogram, price above its 20-day average, a volume surge and RSI of 62.3), and its RSI leaves the most room before overbought."
-    },
-    {
-      "action": "BUY",
-      "ticker": "TSLA",
-      "conviction": "medium",
-      "reasoning": "TSLA also shows all five buy signals, but its RSI of 67.9 is close to overbought, so this is a medium-conviction buy rather than high."
+      "reasoning": "VSXY also shows all four signals with a volume surge, but RSI 69.3 is close to overbought, so conviction is held at medium to keep the position small."
     }
   ],
   "outcomes": {
