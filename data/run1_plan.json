@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-30T17:00:48.094902+00:00",
+  "saved_at": "2026-11-30T18:00:48.539220+00:00",
   "market_direction": "risk_on",
   "decisions": {
     "trades": [
@@ -7,26 +7,26 @@
         "action": "BUY",
         "ticker": "GOOGL",
         "conviction": "high",
-        "reasoning": "GOOGL shows all four confirmation signals (RSI 67.4 below 70, a bullish MACD crossover with a rising histogram, price above SMA-20, and a volume surge), and it is a large, liquid name that diversifies the portfolio away from its current semiconductor tilt."
+        "reasoning": "Large-cap leader with a top score of 95, a bullish MACD crossover with a rising histogram, RSI of 68.3 (not yet overbought) and price well above its 20-day average, which adds quality and diversification beyond our chip-heavy holdings."
       },
       {
         "action": "BUY",
-        "ticker": "VSXY",
+        "ticker": "FORM",
         "conviction": "medium",
-        "reasoning": "VSXY also shows all four signals with a volume surge, but RSI 69.3 is close to overbought, so conviction is held at medium to keep the position small."
+        "reasoning": "Scores 95 with RSI 63, a rising MACD histogram and price about 11% above its 20-day average, giving momentum exposure without the overbought readings seen in many other names."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets rose today, with the NASDAQ up 1.1% and the S&P 500 up 0.5%, which counts as a moderate risk-on day. With $1,307 in cash and 3 open slots, we are buying GOOGL and VSXY, the two new candidates showing all four buy signals including above-average volume. All 7 current positions stay open: none has hit its stop-loss or profit target, and MU still scores 100.",
+    "briefing": "Markets rose today, with the NASDAQ up 1.5% and the S&P 500 up 0.9%, led again by tech and chip stocks. Our strategy notes say to put spare cash to work on clear risk-on days, so we are using the $1,307 in cash to open two new positions: Alphabet (GOOGL) at high conviction and FormFactor (FORM) at medium conviction, which leaves one slot open. All seven current holdings stay in place, since none is near its stop-loss or profit target. MU, for example, is up about 2% from our cost.",
     "market_education": {
-      "summary_en": "US stocks rose broadly today, led by tech: the NASDAQ gained 1.1% and the S&P 500 added 0.5%. Momentum was strongest in AI infrastructure, memory and data storage, and networking names such as MU, STX, CIEN, CLS and SNDK, and many of them traded on above-average volume, which suggests large investors were buying. No news headlines were provided today, so this summary is based only on price and volume data, not on specific news.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u666e\u904d\u4e0a\u63da\uff0c\u79d1\u6280\u80a1\u9818\u6f32\uff0c\u90a3\u65af\u9054\u514b\u6307\u6578\u4e0a\u53471.1%\uff0c\u6a19\u666e500\u6307\u6578\u4e0a\u53470.5%\u3002\u5347\u52e2\u4ee5AI\u57fa\u5efa\u3001\u8a18\u61b6\u9ad4\u8207\u6578\u64da\u5132\u5b58\u53ca\u7db2\u7d61\u8a2d\u5099\u80a1\u6700\u70ba\u5f37\u52c1\uff0c\u4f8b\u5982MU\u3001STX\u3001CIEN\u3001CLS\u53caSNDK\uff0c\u7576\u4e2d\u4e0d\u5c11\u80a1\u4efd\u6210\u4ea4\u91cf\u9ad8\u65bc\u5e73\u5747\uff0c\u53cd\u6620\u5927\u578b\u6295\u8cc7\u8005\u6b63\u5728\u8cb7\u5165\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u80a1\u50f9\u53ca\u6210\u4ea4\u91cf\u6578\u64da\uff0c\u4e26\u975e\u57fa\u65bc\u500b\u5225\u65b0\u805e\u4e8b\u4ef6\u3002",
+      "summary_en": "Today's news feed had no specific headlines, so we cannot tie the move to a particular event. Price action shows broad risk-on buying: the NASDAQ (+1.5%) beat the S&P 500 (+0.9%), so growth and technology stocks led. Many chip, AI-infrastructure and data-center names on the screen (MU, AMD, INTC, IREN, NBIS, CRWV) show bullish MACD crossovers, which points to continued investor demand for the AI hardware theme.",
+      "summary_zh": "\u4eca\u65e5\u672a\u6709\u5177\u9ad4\u65b0\u805e\u6a19\u984c\u53ef\u4f9b\u5f15\u8ff0\uff0c\u56e0\u6b64\u7121\u6cd5\u5c07\u5347\u5e02\u6b78\u56e0\u65bc\u55ae\u4e00\u4e8b\u4ef6\u3002\u5f9e\u50f9\u683c\u8d70\u52e2\u770b\uff0c\u5e02\u5834\u660e\u986f\u504f\u5411\u98a8\u96aa\u504f\u597d\uff1a\u7d0d\u6307\u53471.5%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u6307\u6578\u76840.9%\uff0c\u53cd\u6620\u8cc7\u91d1\u96c6\u4e2d\u6d41\u5165\u6210\u9577\u80a1\u53ca\u79d1\u6280\u80a1\u3002\u7be9\u9078\u540d\u55ae\u4e2d\u591a\u96bb\u534a\u5c0e\u9ad4\u3001AI\u57fa\u5efa\u53ca\u6578\u64da\u4e2d\u5fc3\u80a1\u4efd\uff08\u5982MU\u3001AMD\u3001INTC\u3001IREN\u3001NBIS\u3001CRWV\uff09\u5747\u51fa\u73feMACD\u9ec3\u91d1\u4ea4\u53c9\uff0c\u986f\u793a\u8cc7\u91d1\u5c0dAI\u786c\u4ef6\u4e3b\u984c\u7684\u8ffd\u6367\u4ecd\u672a\u6e1b\u9000\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Volume Confirmation",
-      "explanation_en": "Volume confirmation means checking that a price rise comes with heavier-than-usual trading, which shows that many buyers, often big institutions, are behind the move. A price rise on low volume can fade quickly, while one backed by a volume surge is more likely to last. Today we bought GOOGL and VSXY partly because their gains came with trading volume more than 1.5 times their 20-day average.",
-      "explanation_zh": "\u300c\u6210\u4ea4\u91cf\u78ba\u8a8d\u300d\u662f\u6307\u80a1\u50f9\u4e0a\u5347\u6642\uff0c\u6210\u4ea4\u91cf\u4ea6\u8981\u660e\u986f\u9ad8\u65bc\u5e73\u5e38\uff0c\u986f\u793a\u80cc\u5f8c\u6709\u5927\u91cf\u8cb7\u5bb6\uff08\u901a\u5e38\u662f\u5927\u578b\u6a5f\u69cb\uff09\u652f\u6301\u3002\u82e5\u80a1\u50f9\u4e0a\u5347\u4f46\u6210\u4ea4\u758f\u843d\uff0c\u5347\u52e2\u5bb9\u6613\u5f8c\u7e7c\u4e4f\u529b\uff1b\u76f8\u53cd\uff0c\u6709\u6210\u4ea4\u91cf\u914d\u5408\u7684\u5347\u52e2\u8f03\u80fd\u6301\u7e8c\u3002\u4eca\u65e5\u6211\u5011\u8cb7\u5165GOOGL\u53caVSXY\uff0c\u5176\u4e2d\u4e00\u500b\u539f\u56e0\u6b63\u662f\u5169\u8005\u7684\u5347\u5e45\u4f34\u96a8\u8457\u8d85\u904e20\u65e5\u5e73\u57471.5\u500d\u7684\u6210\u4ea4\u91cf\u3002"
+      "term": "Risk-On",
+      "explanation_en": "A risk-on day is one where investors feel confident and buy growth assets like tech stocks, so riskier indexes such as the NASDAQ tend to beat safer ones. Today the NASDAQ rose 1.5% against 0.9% for the S&P 500, a classic risk-on pattern. Active investors often use days like this to put spare cash to work, while still relying on stop-losses in case the mood reverses.",
+      "explanation_zh": "\u300c\u98a8\u96aa\u504f\u597d\u300d\uff08Risk-On\uff09\u6307\u6295\u8cc7\u8005\u4fe1\u5fc3\u5145\u8db3\uff0c\u9858\u610f\u8cb7\u5165\u79d1\u6280\u80a1\u7b49\u9ad8\u589e\u9577\u3001\u9ad8\u6ce2\u52d5\u8cc7\u7522\uff0c\u56e0\u6b64\u7d0d\u6307\u9019\u985e\u98a8\u96aa\u8f03\u9ad8\u7684\u6307\u6578\u5f80\u5f80\u8dd1\u8d0f\u5927\u5e02\u3002\u4eca\u65e5\u7d0d\u6307\u53471.5%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u76840.9%\uff0c\u6b63\u662f\u5178\u578b\u7684\u98a8\u96aa\u504f\u597d\u5e02\u6cc1\u3002\u4e3b\u52d5\u578b\u6295\u8cc7\u8005\u901a\u5e38\u6703\u8d81\u9019\u985e\u65e5\u5b50\u6295\u5165\u9592\u7f6e\u8cc7\u91d1\uff0c\u540c\u6642\u8a2d\u597d\u6b62\u8755\u4f4d\uff0c\u4ee5\u9632\u5e02\u5834\u60c5\u7dd2\u9006\u8f49\u3002"
     }
   }
 }

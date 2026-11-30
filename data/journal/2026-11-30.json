@@ -1,14 +1,14 @@
 {
   "date": "2026-11-30",
-  "briefing": "Markets rose today, with the NASDAQ up 1.1% and the S&P 500 up 0.5%, which counts as a moderate risk-on day. With $1,307 in cash and 3 open slots, we are buying GOOGL and VSXY, the two new candidates showing all four buy signals including above-average volume. All 7 current positions stay open: none has hit its stop-loss or profit target, and MU still scores 100.",
+  "briefing": "Markets rose today, with the NASDAQ up 1.5% and the S&P 500 up 0.9%, led again by tech and chip stocks. Our strategy notes say to put spare cash to work on clear risk-on days, so we are using the $1,307 in cash to open two new positions: Alphabet (GOOGL) at high conviction and FormFactor (FORM) at medium conviction, which leaves one slot open. All seven current holdings stay in place, since none is near its stop-loss or profit target. MU, for example, is up about 2% from our cost.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking that a price rise comes with heavier-than-usual trading, which shows that many buyers, often big institutions, are behind the move. A price rise on low volume can fade quickly, while one backed by a volume surge is more likely to last. Today we bought GOOGL and VSXY partly because their gains came with trading volume more than 1.5 times their 20-day average.",
-    "explanation_zh": "「成交量確認」是指股價上升時，成交量亦要明顯高於平常，顯示背後有大量買家（通常是大型機構）支持。若股價上升但成交疏落，升勢容易後繼乏力；相反，有成交量配合的升勢較能持續。今日我們買入GOOGL及VSXY，其中一個原因正是兩者的升幅伴隨著超過20日平均1.5倍的成交量。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on day is one where investors feel confident and buy growth assets like tech stocks, so riskier indexes such as the NASDAQ tend to beat safer ones. Today the NASDAQ rose 1.5% against 0.9% for the S&P 500, a classic risk-on pattern. Active investors often use days like this to put spare cash to work, while still relying on stop-losses in case the mood reverses.",
+    "explanation_zh": "「風險偏好」（Risk-On）指投資者信心充足，願意買入科技股等高增長、高波動資產，因此納指這類風險較高的指數往往跑贏大市。今日納指升1.5%，跑贏標普500的0.9%，正是典型的風險偏好市況。主動型投資者通常會趁這類日子投入閒置資金，同時設好止蝕位，以防市場情緒逆轉。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly today, led by tech: the NASDAQ gained 1.1% and the S&P 500 added 0.5%. Momentum was strongest in AI infrastructure, memory and data storage, and networking names such as MU, STX, CIEN, CLS and SNDK, and many of them traded on above-average volume, which suggests large investors were buying. No news headlines were provided today, so this summary is based only on price and volume data, not on specific news.",
-    "summary_zh": "美股今日普遍上揚，科技股領漲，那斯達克指數上升1.1%，標普500指數上升0.5%。升勢以AI基建、記憶體與數據儲存及網絡設備股最為強勁，例如MU、STX、CIEN、CLS及SNDK，當中不少股份成交量高於平均，反映大型投資者正在買入。由於今日未有提供新聞標題，以上分析僅根據股價及成交量數據，並非基於個別新聞事件。",
+    "summary_en": "Today's news feed had no specific headlines, so we cannot tie the move to a particular event. Price action shows broad risk-on buying: the NASDAQ (+1.5%) beat the S&P 500 (+0.9%), so growth and technology stocks led. Many chip, AI-infrastructure and data-center names on the screen (MU, AMD, INTC, IREN, NBIS, CRWV) show bullish MACD crossovers, which points to continued investor demand for the AI hardware theme.",
+    "summary_zh": "今日未有具體新聞標題可供引述，因此無法將升市歸因於單一事件。從價格走勢看，市場明顯偏向風險偏好：納指升1.5%，跑贏標普500指數的0.9%，反映資金集中流入成長股及科技股。篩選名單中多隻半導體、AI基建及數據中心股份（如MU、AMD、INTC、IREN、NBIS、CRWV）均出現MACD黃金交叉，顯示資金對AI硬件主題的追捧仍未減退。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,13 @@
       "action": "BUY",
       "ticker": "GOOGL",
       "conviction": "high",
-      "reasoning": "GOOGL shows all four confirmation signals (RSI 67.4 below 70, a bullish MACD crossover with a rising histogram, price above SMA-20, and a volume surge), and it is a large, liquid name that diversifies the portfolio away from its current semiconductor tilt."
+      "reasoning": "Large-cap leader with a top score of 95, a bullish MACD crossover with a rising histogram, RSI of 68.3 (not yet overbought) and price well above its 20-day average, which adds quality and diversification beyond our chip-heavy holdings."
     },
     {
       "action": "BUY",
-      "ticker": "VSXY",
+      "ticker": "FORM",
       "conviction": "medium",
-      "reasoning": "VSXY also shows all four signals with a volume surge, but RSI 69.3 is close to overbought, so conviction is held at medium to keep the position small."
+      "reasoning": "Scores 95 with RSI 63, a rising MACD histogram and price about 11% above its 20-day average, giving momentum exposure without the overbought readings seen in many other names."
     }
   ],
   "outcomes": {
