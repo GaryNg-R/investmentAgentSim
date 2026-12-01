@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, which counts as a clear risk-on day. With 3 open slots and about $1,300 in idle cash, we are putting money to work in the best-confirmed setups: Amazon, which hits every buy signal, and SanDisk, which has strong momentum and heavy volume. We are holding all 7 existing positions and letting the automatic stop-loss and profit-target rules manage them. We skipped candidates with RSI above 70 (such as MTZ, OUST and SMMT) because they look overextended.",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, which counts as a risk-on day. Our past lessons say to use spare cash on days like this, and we have $1,307 in cash and 3 open slots. We are buying Amazon at high conviction and SanDisk at medium conviction because both show every momentum signal we look for. We are skipping overbought names with RSI above 70, like MTZ, OUST and SMMT, and AES, whose price is only a few cents above its 20-day average.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means a price move comes with much higher trading volume than usual, for example more than 1.5 times the 20-day average. A rise on heavy volume suggests big investors such as funds are actually buying, so the move is more likely to last than a rise on thin volume. That is why today's top pick, Amazon, stood out: its price breakout came with a volume surge.",
-    "explanation_zh": "「成交量確認」是指股價變動時，成交量明顯高於平日，例如超過20日平均成交量的1.5倍。放量上升意味著基金等大型資金真金白銀入市，升勢較無量上升更具持續性。今日首選亞馬遜正因股價突破時伴隨成交量急增，訊號更為可靠。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on day is when investors feel confident and move money into growth assets like tech stocks, so indexes like the NASDAQ rise more than safer assets do. Active investors often use these days to put spare cash to work, because momentum tends to be stronger when the whole market is moving up together. Even then, it is smart to avoid stocks that have already run up too far (RSI above 70), since they are more likely to pull back.",
+    "explanation_zh": "「風險偏好」(Risk-On) 指投資者信心充足，資金流向科技股等成長型資產，令納斯達克等指數的升幅大於較穩健的資產。積極型投資者往往趁這類日子把閒置資金入市，因為大市齊升時，個股的動能通常較強。不過即使如此，也應避開已經升得太急的股票（RSI高於70），因為這類股票較容易回調。"
   },
   "market_education": {
-    "summary_en": "US stocks rallied today, led by technology, with the NASDAQ gaining 1.3% and the S&P 500 adding 0.8%. The gains were spread across mega-cap tech like Amazon and NVIDIA, memory and semiconductor names like SanDisk and Intel, and AI-infrastructure and data-center stocks like CoreWeave, IREN and Applied Digital. No news headlines were provided today, so we can't point to a specific cause; the broad, volume-backed buying points to renewed investor appetite for growth and AI-related stocks.",
-    "summary_zh": "美股今日普遍造好，科技股領漲，納指升1.3%，標普500指數升0.8%。升勢遍及亞馬遜、輝達等超大型科技股，SanDisk、英特爾等記憶體及半導體股，以及CoreWeave、IREN、Applied Digital等AI基建與數據中心概念股。由於今日未有新聞資料，暫難指出具體催化因素；惟資金帶量廣泛入市，反映投資者對增長股及AI相關板塊的風險胃納回升。",
+    "summary_en": "Stocks rose on a broad risk-on tone, and the NASDAQ (+1.3%) beat the S&P 500 (+0.8%), which shows investors favored growth and technology shares. Volume surges in large caps like Amazon and in memory and storage names like SanDisk suggest big institutions were buying, not just individual traders. No specific news headlines were in today's data, so this explanation is based only on price and volume, not on any particular news event.",
+    "summary_zh": "美股今日普遍走高，市場風險偏好回升，納斯達克指數升1.3%，跑贏標普500指數的0.8%，顯示資金偏好成長股及科技股。亞馬遜等大型股，以及SanDisk等記憶體及儲存概念股均錄得明顯放量，反映推動升勢的是機構資金，而非單純散戶炒作。由於今日數據未附具體新聞標題，以上分析僅根據價格及成交量走勢，並非源自個別消息。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,13 @@
       "action": "BUY",
       "ticker": "AMZN",
       "conviction": "high",
-      "reasoning": "AMZN is the only candidate with all four confirmation signals (RSI 65.6 below 70, MACD bullish crossover with a rising histogram, price above SMA-20, and a volume surge), which suggests large institutions are buying on a risk-on day."
+      "reasoning": "Perfect 100 score with all four confirmation signals (MACD crossover, rising histogram, RSI 65.9 below overbought, price well above SMA-20, and a volume surge), so this is a large-cap leader with institutions buying on a risk-on day."
     },
     {
       "action": "BUY",
       "ticker": "SNDK",
       "conviction": "medium",
-      "reasoning": "SNDK has a bullish MACD, RSI of 67.6 below overbought, price well above SMA-20 and a volume surge, though its MACD histogram is not yet rising, so conviction is medium."
+      "reasoning": "Score of 95 with a MACD crossover, RSI 67.6 below overbought, price about 9% above SMA-20 and a volume surge, so it meets the multi-signal test, but it gets medium conviction because it overlaps with our existing memory and semiconductor exposure in MU and OLED."
     }
   ],
   "outcomes": {
