@@ -1,28 +1,28 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose today, with the NASDAQ up 1.4% and the S&P 500 up 0.6%, led by technology. With $1,307 in cash and 3 open slots, we're putting money into JBS, the only candidate where every signal lines up, and LSCC, a chip stock with strong buying volume. We're holding all 7 current positions and letting the automatic profit targets and stop-losses manage them.",
+  "briefing": "Stocks rose broadly today: NASDAQ was up 0.8% and the S&P 500 up 0.6%, a mild risk-on day. We have 3 open slots and about $1,300 in cash, so we are adding NVDA (high conviction, all four signals confirmed) and AMZN (medium conviction, for diversification). We passed on the very volatile crypto-linked names and on stocks with RSI above 70, which are overbought. All 7 existing positions are held for the automatic profit targets and stop-losses to manage.",
   "daily_lesson": {
-    "term": "Volume Surge",
-    "explanation_en": "A volume surge means far more shares changed hands than usual, here more than 1.5 times the 20-day average. When a stock rises on heavy volume, it usually means big investors such as funds are buying, which makes the move more likely to last than a rise on light trading. That is why our top pick today, JBS, combines a volume surge with other bullish signals.",
-    "explanation_zh": "「成交量急增」指股份成交量遠高於平常水平，例如超過20日平均成交量的1.5倍。股價在大成交量下上升，通常代表基金等大型投資者正在入市，升勢較在淡靜成交下的升幅更具持續性。因此，今日首選JBS除其他利好訊號外，亦同時出現成交量急增。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, instead of acting on just one. NVDA qualified today because momentum (MACD), strength without being overbought (RSI below 70), trend (price above its 20-day average) and a jump in trading volume all pointed the same way. When many signals agree, it is less likely to be a false alarm.",
+    "explanation_zh": "「訊號確認」是指等待多個獨立指標同時指向同一方向才入市，而非單憑一個指標便作決定。今日NVDA之所以入選，是因為動能指標MACD、未見超買的RSI（低於70）、股價企穩20日均線之上，以及成交量明顯放大，四者同時發出正面訊號。多重訊號互相印證時，出現假訊號的機會便會大減。"
   },
   "market_education": {
-    "summary_en": "Technology stocks led the market higher today: the NASDAQ gained 1.4%, more than double the S&P 500's 0.6%, which points to investors favoring growth and higher-risk shares. Chip and data-storage stocks such as COHR, LSCC, SNDK, WDC and STX, along with bitcoin-mining and AI-computing names such as CORZ, IREN, WULF and CIFR, made up much of the strongest momentum list, so buying looks broad across the tech and AI supply chain. No news headlines were included in today's data, so this explanation is based only on price, volume and momentum readings.",
-    "summary_zh": "今日科技股帶動大市走高，納斯達克指數上升1.4%，升幅為標普500指數（升0.6%）的兩倍有多，反映資金偏好增長型及較高風險的股份。強勢動能名單以晶片及數據儲存股為主，包括COHR、LSCC、SNDK、WDC及STX，比特幣挖礦及AI算力股如CORZ、IREN、WULF、CIFR亦榜上有名，顯示買盤廣泛覆蓋科技及AI供應鏈。由於今日數據未附任何新聞標題，以上分析僅根據價格、成交量及動能指標。",
+    "summary_en": "US stocks rose broadly today, with the NASDAQ up 0.8% and the S&P 500 up 0.6%, which points to steady buying rather than panic or euphoria. Growth and tech names led, especially semiconductors and AI infrastructure such as NVDA, MRVL and MU, while crypto-linked stocks like COIN, MSTR and the bitcoin miners posted strong momentum on heavy volume. No news headlines came with today's data, so this explanation is based only on price, volume and technical signals, not on a specific news trigger.",
+    "summary_zh": "美股今日普遍上揚，納斯達克指數升0.8%，標普500指數升0.6%，反映資金穩步流入，市場既無恐慌亦未見過熱。科技及增長股領漲，當中以半導體及AI基建股如NVDA、MRVL及MU表現較突出；加密貨幣相關股份如COIN、MSTR及一眾比特幣礦企亦在成交放大下錄得強勁動能。由於今日數據未附帶新聞標題，以上分析僅根據股價、成交量及技術指標而作，並非基於特定新聞消息。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "JBS",
+      "ticker": "NVDA",
       "conviction": "high",
-      "reasoning": "JBS is the only candidate with all four confirmation signals: RSI 67.2 is in the bullish range below 70, the MACD has crossed above its signal line and is still rising, the price is above its 20-day average, and volume is more than 1.5 times normal."
+      "reasoning": "Shows all four signals: a bullish MACD crossover, a rising histogram, RSI at 63.6 (under 70), price above SMA-20 and a volume surge, so this looks like large institutions buying rather than a random spike."
     },
     {
       "action": "BUY",
-      "ticker": "LSCC",
+      "ticker": "AMZN",
       "conviction": "medium",
-      "reasoning": "LSCC has a bullish MACD crossover, a volume surge and RSI 65.4 below overbought, and its price is about 10% above its 20-day average, a strong but not yet stretched trend that fits a risk-on day."
+      "reasoning": "A large-cap company with a bullish MACD crossover, a volume surge and RSI of 56.2, which leaves room to rise; it also spreads risk beyond the semiconductor names the portfolio already holds (MU, OLED)."
     }
   ],
   "outcomes": {
