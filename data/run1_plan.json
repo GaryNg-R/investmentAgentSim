@@ -1,32 +1,32 @@
 {
-  "saved_at": "2026-12-01T19:00:45.547172+00:00",
+  "saved_at": "2026-12-01T20:00:45.647154+00:00",
   "market_direction": "risk_on",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "NVDA",
+        "ticker": "AMZN",
         "conviction": "high",
-        "reasoning": "NVDA meets all four confirmation signals: a bullish MACD crossover, RSI of 58.7 with room to run, price above its 20-day average, and a volume surge that suggests big-fund buying on a risk-on day."
+        "reasoning": "AMZN has the top score (95). It has an RSI of 61.9 with room to run, a bullish MACD crossover with a rising histogram, and its price is above the SMA-20, which makes it the cleanest multi-signal setup on a risk-on day."
       },
       {
         "action": "BUY",
-        "ticker": "SPCX",
+        "ticker": "NVDA",
         "conviction": "medium",
-        "reasoning": "SPCX also meets all four confirmation signals (bullish MACD, RSI 61.2, price above its 20-day average, volume surge), and it spreads the new money beyond the semiconductor names we already hold."
+        "reasoning": "NVDA has a moderate RSI of 60.1, a bullish MACD crossover and a price above the SMA-20, so it adds large-cap AI exposure without chasing overbought names. Conviction is medium because there was no volume surge and the portfolio already holds semiconductors through MU and OLED."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.9%, so investors were willing to take risk. With $1,307 in cash and 3 open slots, we are buying NVDA and SPCX, the only two candidates where every one of our four buy signals agreed, including heavy trading volume. We are holding all 7 existing positions and letting the automatic stop-loss and profit-target rules manage them.",
+    "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, so conditions favored buying. With $1,307 in cash and 3 open slots, we're adding Amazon as our highest-conviction pick and a smaller Nvidia position. We're avoiding the many candidates whose RSI is above 70 to lower the risk of buying near a short-term top. All existing positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
     "market_education": {
-      "summary_en": "US stocks rose broadly today: the NASDAQ gained 1.3% and the S&P 500 gained 0.9%, with technology and semiconductor stocks leading. The strength was wide, and many of our screened stocks are trading above their 20-day averages with bullish momentum signals, which suggests buyers are adding to risk rather than reacting to one company's news. No news headlines came with today's data, so this explanation relies only on price and momentum figures.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5168\u9762\u9020\u597d\uff0c\u7d0d\u6307\u4e0a\u63da1.3%\uff0c\u6a19\u666e500\u6307\u6578\u53470.9%\uff0c\u79d1\u6280\u53ca\u534a\u5c0e\u9ad4\u80a1\u9818\u6f32\u3002\u5347\u52e2\u76f8\u7576\u5ee3\u6cdb\uff0c\u89c0\u5bdf\u540d\u55ae\u4e2d\u4e0d\u5c11\u500b\u80a1\u4f01\u7a6920\u5929\u5e73\u5747\u7dda\u4e4b\u4e0a\uff0c\u52d5\u80fd\u6307\u6a19\u4ea6\u504f\u5f37\uff0c\u53cd\u6620\u8cc7\u91d1\u6b63\u7a4d\u6975\u52a0\u78bc\u98a8\u96aa\u8cc7\u7522\uff0c\u800c\u975e\u55ae\u4e00\u516c\u53f8\u6d88\u606f\u5e36\u52d5\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u53ea\u57fa\u65bc\u50f9\u683c\u53ca\u52d5\u80fd\u6578\u64da\u3002",
+      "summary_en": "Today's data shows a broad risk-on session led by large tech and AI-related stocks: the NASDAQ (+1.3%) beat the S&P 500 (+0.8%). Our screener shows the same pattern, with AI infrastructure, data-center and crypto-mining names such as NBIS, CRWV, IREN and CIFR all showing bullish MACD crossovers above their 20-day averages. No news headlines were provided today, so we can't cite a specific catalyst, and the move is described here only from price and momentum data.",
+      "summary_zh": "\u4eca\u65e5\u5e02\u5834\u6c23\u6c1b\u504f\u5411\u7a4d\u6975\uff0c\u5927\u578b\u79d1\u6280\u80a1\u53caAI\u6982\u5ff5\u80a1\u9818\u6f32\uff0c\u7d0d\u6307\u53471.3%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u76840.8%\u3002\u5f9e\u7be9\u9078\u7d50\u679c\u53ef\u898b\uff0cAI\u57fa\u5efa\u3001\u6578\u64da\u4e2d\u5fc3\u53ca\u52a0\u5bc6\u8ca8\u5e63\u6316\u7926\u76f8\u95dc\u80a1\u4efd\uff0c\u4f8b\u5982NBIS\u3001CRWV\u3001IREN\u53caCIFR\uff0cMACD\u5747\u51fa\u73fe\u9ec3\u91d1\u4ea4\u53c9\uff0c\u80a1\u50f9\u4ea6\u4f01\u7a69\u65bc20\u65e5\u5747\u7dda\u4e4b\u4e0a\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u66ab\u6642\u7121\u6cd5\u78ba\u5b9a\u5177\u9ad4\u50ac\u5316\u56e0\u7d20\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u4ee5\u50f9\u683c\u53ca\u52d5\u80fd\u6578\u64da\u4f5c\u4f9d\u64da\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Volume Confirmation",
-      "explanation_en": "Volume confirmation means checking that a price move comes with heavier trading than usual. When a stock rises on volume more than 1.5 times its normal level, large investors are probably buying, so the move is more likely to last than a rise on thin trading. That is why we picked NVDA and SPCX today over other names with similar scores.",
-      "explanation_zh": "\u300c\u6210\u4ea4\u91cf\u78ba\u8a8d\u300d\u662f\u6307\u80a1\u50f9\u4e0a\u5347\u6642\uff0c\u6210\u4ea4\u91cf\u4ea6\u9808\u660e\u986f\u9ad8\u65bc\u5e73\u65e5\u6c34\u5e73\u3002\u82e5\u80a1\u50f9\u4e0a\u63da\u800c\u6210\u4ea4\u91cf\u905420\u65e5\u5e73\u5747\u76841.5\u500d\u4ee5\u4e0a\uff0c\u901a\u5e38\u4ee3\u8868\u5927\u578b\u6a5f\u69cb\u8cc7\u91d1\u6b63\u5728\u5165\u5e02\uff0c\u5347\u52e2\u8f03\u6709\u6301\u7e8c\u6027\uff1b\u76f8\u53cd\uff0c\u7f3a\u4e4f\u6210\u4ea4\u652f\u6301\u7684\u5347\u5e45\u5247\u5bb9\u6613\u66c7\u82b1\u4e00\u73fe\u3002\u9019\u6b63\u662f\u4eca\u65e5\u6211\u5011\u5728\u591a\u96bb\u8a55\u5206\u76f8\u82e5\u7684\u80a1\u7968\u4e2d\uff0c\u6311\u9078NVDA\u53caSPCX\u7684\u539f\u56e0\u3002"
+      "term": "Overbought (RSI > 70)",
+      "explanation_en": "RSI (Relative Strength Index) measures how fast and how far a stock's price has moved recently, on a scale from 0 to 100. A reading above 70 is called 'overbought': the stock has risen so quickly that it is more likely to pause or pull back in the short term. That's why today we picked strong stocks with RSI in the 55\u201370 range over hot names like BE (84) or SMMT (92.6).",
+      "explanation_zh": "\u76f8\u5c0d\u5f37\u5f31\u6307\u6578\uff08RSI\uff09\u4ee50\u81f3100\u7684\u6578\u503c\uff0c\u8861\u91cf\u80a1\u50f9\u8fd1\u671f\u5347\u8dcc\u7684\u901f\u5ea6\u53ca\u5e45\u5ea6\u3002\u7576RSI\u9ad8\u65bc70\uff0c\u5373\u5c6c\u300c\u8d85\u8cb7\u300d\uff0c\u4ee3\u8868\u80a1\u50f9\u77ed\u671f\u5347\u5f97\u592a\u6025\uff0c\u51fa\u73fe\u56de\u5410\u6216\u6574\u56fa\u7684\u6a5f\u6703\u8f03\u9ad8\u3002\u56e0\u6b64\uff0c\u4eca\u65e5\u6211\u5011\u9078\u64c7RSI\u4ecb\u4e4e55\u81f370\u3001\u52d5\u80fd\u5f37\u52c1\u800c\u672a\u904e\u71b1\u7684\u80a1\u4efd\uff0c\u907f\u958bBE\uff0884\uff09\u6216SMMT\uff0892.6\uff09\u7b49\u5df2\u660e\u986f\u8d85\u8cb7\u7684\u71b1\u9580\u80a1\u3002"
     }
   }
 }

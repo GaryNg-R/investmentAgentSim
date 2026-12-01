@@ -1,28 +1,28 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.9%, so investors were willing to take risk. With $1,307 in cash and 3 open slots, we are buying NVDA and SPCX, the only two candidates where every one of our four buy signals agreed, including heavy trading volume. We are holding all 7 existing positions and letting the automatic stop-loss and profit-target rules manage them.",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, so conditions favored buying. With $1,307 in cash and 3 open slots, we're adding Amazon as our highest-conviction pick and a smaller Nvidia position. We're avoiding the many candidates whose RSI is above 70 to lower the risk of buying near a short-term top. All existing positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking that a price move comes with heavier trading than usual. When a stock rises on volume more than 1.5 times its normal level, large investors are probably buying, so the move is more likely to last than a rise on thin trading. That is why we picked NVDA and SPCX today over other names with similar scores.",
-    "explanation_zh": "「成交量確認」是指股價上升時，成交量亦須明顯高於平日水平。若股價上揚而成交量達20日平均的1.5倍以上，通常代表大型機構資金正在入市，升勢較有持續性；相反，缺乏成交支持的升幅則容易曇花一現。這正是今日我們在多隻評分相若的股票中，挑選NVDA及SPCX的原因。"
+    "term": "Overbought (RSI > 70)",
+    "explanation_en": "RSI (Relative Strength Index) measures how fast and how far a stock's price has moved recently, on a scale from 0 to 100. A reading above 70 is called 'overbought': the stock has risen so quickly that it is more likely to pause or pull back in the short term. That's why today we picked strong stocks with RSI in the 55–70 range over hot names like BE (84) or SMMT (92.6).",
+    "explanation_zh": "相對強弱指數（RSI）以0至100的數值，衡量股價近期升跌的速度及幅度。當RSI高於70，即屬「超買」，代表股價短期升得太急，出現回吐或整固的機會較高。因此，今日我們選擇RSI介乎55至70、動能強勁而未過熱的股份，避開BE（84）或SMMT（92.6）等已明顯超買的熱門股。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly today: the NASDAQ gained 1.3% and the S&P 500 gained 0.9%, with technology and semiconductor stocks leading. The strength was wide, and many of our screened stocks are trading above their 20-day averages with bullish momentum signals, which suggests buyers are adding to risk rather than reacting to one company's news. No news headlines came with today's data, so this explanation relies only on price and momentum figures.",
-    "summary_zh": "美股今日全面造好，納指上揚1.3%，標普500指數升0.9%，科技及半導體股領漲。升勢相當廣泛，觀察名單中不少個股企穩20天平均線之上，動能指標亦偏強，反映資金正積極加碼風險資產，而非單一公司消息帶動。由於今日數據未附新聞標題，以上分析只基於價格及動能數據。",
+    "summary_en": "Today's data shows a broad risk-on session led by large tech and AI-related stocks: the NASDAQ (+1.3%) beat the S&P 500 (+0.8%). Our screener shows the same pattern, with AI infrastructure, data-center and crypto-mining names such as NBIS, CRWV, IREN and CIFR all showing bullish MACD crossovers above their 20-day averages. No news headlines were provided today, so we can't cite a specific catalyst, and the move is described here only from price and momentum data.",
+    "summary_zh": "今日市場氣氛偏向積極，大型科技股及AI概念股領漲，納指升1.3%，跑贏標普500的0.8%。從篩選結果可見，AI基建、數據中心及加密貨幣挖礦相關股份，例如NBIS、CRWV、IREN及CIFR，MACD均出現黃金交叉，股價亦企穩於20日均線之上。由於今日未有提供相關新聞標題，暫時無法確定具體催化因素，以上分析僅以價格及動能數據作依據。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "AMZN",
       "conviction": "high",
-      "reasoning": "NVDA meets all four confirmation signals: a bullish MACD crossover, RSI of 58.7 with room to run, price above its 20-day average, and a volume surge that suggests big-fund buying on a risk-on day."
+      "reasoning": "AMZN has the top score (95). It has an RSI of 61.9 with room to run, a bullish MACD crossover with a rising histogram, and its price is above the SMA-20, which makes it the cleanest multi-signal setup on a risk-on day."
     },
     {
       "action": "BUY",
-      "ticker": "SPCX",
+      "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "SPCX also meets all four confirmation signals (bullish MACD, RSI 61.2, price above its 20-day average, volume surge), and it spreads the new money beyond the semiconductor names we already hold."
+      "reasoning": "NVDA has a moderate RSI of 60.1, a bullish MACD crossover and a price above the SMA-20, so it adds large-cap AI exposure without chasing overbought names. Conviction is medium because there was no volume surge and the portfolio already holds semiconductors through MU and OLED."
     }
   ],
   "outcomes": {
