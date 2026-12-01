@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose broadly today: NASDAQ was up 0.8% and the S&P 500 up 0.6%, a mild risk-on day. We have 3 open slots and about $1,300 in cash, so we are adding NVDA (high conviction, all four signals confirmed) and AMZN (medium conviction, for diversification). We passed on the very volatile crypto-linked names and on stocks with RSI above 70, which are overbought. All 7 existing positions are held for the automatic profit targets and stop-losses to manage.",
+  "briefing": "Stocks rose today, with the NASDAQ up 1.0% and the S&P 500 up 0.7%, so it was a clear risk-on day. Our past lessons say to put cash to work on days like this, so we are using about $1,300 of idle cash to fill two of our three open slots. We are buying NVDA and AMZN, which both show all four signals we look for and are not overbought. We are skipping the many overbought names with RSI above 70, like CBRS, BE and SMMT, because they are likely to pull back.",
   "daily_lesson": {
-    "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, instead of acting on just one. NVDA qualified today because momentum (MACD), strength without being overbought (RSI below 70), trend (price above its 20-day average) and a jump in trading volume all pointed the same way. When many signals agree, it is less likely to be a false alarm.",
-    "explanation_zh": "「訊號確認」是指等待多個獨立指標同時指向同一方向才入市，而非單憑一個指標便作決定。今日NVDA之所以入選，是因為動能指標MACD、未見超買的RSI（低於70）、股價企穩20日均線之上，以及成交量明顯放大，四者同時發出正面訊號。多重訊號互相印證時，出現假訊號的機會便會大減。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech and crypto stocks, so the major indexes rise together. Growth stocks usually beat defensive ones on these days. That makes it a good time to put spare cash to work, as long as you avoid stocks that have already run up too far.",
+    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，資金流向科技股、加密貨幣相關股等高風險、高增長資產，令各大指數同步上揚。這類交易日中，增長股表現通常跑贏防守型股份。此時適合把閒置現金投入市場，但應避開已經升得過急的股票。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly today, with the NASDAQ up 0.8% and the S&P 500 up 0.6%, which points to steady buying rather than panic or euphoria. Growth and tech names led, especially semiconductors and AI infrastructure such as NVDA, MRVL and MU, while crypto-linked stocks like COIN, MSTR and the bitcoin miners posted strong momentum on heavy volume. No news headlines came with today's data, so this explanation is based only on price, volume and technical signals, not on a specific news trigger.",
-    "summary_zh": "美股今日普遍上揚，納斯達克指數升0.8%，標普500指數升0.6%，反映資金穩步流入，市場既無恐慌亦未見過熱。科技及增長股領漲，當中以半導體及AI基建股如NVDA、MRVL及MU表現較突出；加密貨幣相關股份如COIN、MSTR及一眾比特幣礦企亦在成交放大下錄得強勁動能。由於今日數據未附帶新聞標題，以上分析僅根據股價、成交量及技術指標而作，並非基於特定新聞消息。",
+    "summary_en": "US stocks moved higher, led by tech, with the NASDAQ up 1.0% and the S&P 500 up 0.7%. Buying was broad: chipmakers (NVDA, MRVL, AMD, INTC), crypto-linked stocks (COIN, MSTR, GLXY) and AI infrastructure names (NBIS, CRWV) all showed strong momentum and heavy volume. No news headlines were supplied for today, so this summary is based only on price action and technical signals.",
+    "summary_zh": "美股今日在科技股帶動下走高，納斯達克指數上升1.0%，標普500指數上升0.7%。買盤廣泛，晶片股（NVDA、MRVL、AMD、INTC）、加密貨幣相關股（COIN、MSTR、GLXY）及AI基建股（NBIS、CRWV）均見強勁動能，成交量明顯放大。今日未有提供新聞標題，以上分析僅根據價格走勢及技術訊號。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,13 @@
       "action": "BUY",
       "ticker": "NVDA",
       "conviction": "high",
-      "reasoning": "Shows all four signals: a bullish MACD crossover, a rising histogram, RSI at 63.6 (under 70), price above SMA-20 and a volume surge, so this looks like large institutions buying rather than a random spike."
+      "reasoning": "NVDA shows all four confirmation signals (MACD crossover, RSI 62.6 in the bullish range, price above SMA-20 and a volume surge), a top score of 100, and still has room before it is overbought."
     },
     {
       "action": "BUY",
       "ticker": "AMZN",
       "conviction": "medium",
-      "reasoning": "A large-cap company with a bullish MACD crossover, a volume surge and RSI of 56.2, which leaves room to rise; it also spreads risk beyond the semiconductor names the portfolio already holds (MU, OLED)."
+      "reasoning": "AMZN also shows all four signals, with the coolest RSI on the list (56.9), and it adds large-cap consumer and cloud exposure that spreads risk away from our semiconductor-heavy holdings (MU, OLED, QQQ)."
     }
   ],
   "outcomes": {

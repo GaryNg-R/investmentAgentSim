@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-01T15:00:52.383063+00:00",
+  "saved_at": "2026-12-01T16:00:46.559348+00:00",
   "market_direction": "risk_on",
   "decisions": {
     "trades": [
@@ -7,26 +7,26 @@
         "action": "BUY",
         "ticker": "NVDA",
         "conviction": "high",
-        "reasoning": "Shows all four signals: a bullish MACD crossover, a rising histogram, RSI at 63.6 (under 70), price above SMA-20 and a volume surge, so this looks like large institutions buying rather than a random spike."
+        "reasoning": "NVDA shows all four confirmation signals (MACD crossover, RSI 62.6 in the bullish range, price above SMA-20 and a volume surge), a top score of 100, and still has room before it is overbought."
       },
       {
         "action": "BUY",
         "ticker": "AMZN",
         "conviction": "medium",
-        "reasoning": "A large-cap company with a bullish MACD crossover, a volume surge and RSI of 56.2, which leaves room to rise; it also spreads risk beyond the semiconductor names the portfolio already holds (MU, OLED)."
+        "reasoning": "AMZN also shows all four signals, with the coolest RSI on the list (56.9), and it adds large-cap consumer and cloud exposure that spreads risk away from our semiconductor-heavy holdings (MU, OLED, QQQ)."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Stocks rose broadly today: NASDAQ was up 0.8% and the S&P 500 up 0.6%, a mild risk-on day. We have 3 open slots and about $1,300 in cash, so we are adding NVDA (high conviction, all four signals confirmed) and AMZN (medium conviction, for diversification). We passed on the very volatile crypto-linked names and on stocks with RSI above 70, which are overbought. All 7 existing positions are held for the automatic profit targets and stop-losses to manage.",
+    "briefing": "Stocks rose today, with the NASDAQ up 1.0% and the S&P 500 up 0.7%, so it was a clear risk-on day. Our past lessons say to put cash to work on days like this, so we are using about $1,300 of idle cash to fill two of our three open slots. We are buying NVDA and AMZN, which both show all four signals we look for and are not overbought. We are skipping the many overbought names with RSI above 70, like CBRS, BE and SMMT, because they are likely to pull back.",
     "market_education": {
-      "summary_en": "US stocks rose broadly today, with the NASDAQ up 0.8% and the S&P 500 up 0.6%, which points to steady buying rather than panic or euphoria. Growth and tech names led, especially semiconductors and AI infrastructure such as NVDA, MRVL and MU, while crypto-linked stocks like COIN, MSTR and the bitcoin miners posted strong momentum on heavy volume. No news headlines came with today's data, so this explanation is based only on price, volume and technical signals, not on a specific news trigger.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u666e\u904d\u4e0a\u63da\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53470.8%\uff0c\u6a19\u666e500\u6307\u6578\u53470.6%\uff0c\u53cd\u6620\u8cc7\u91d1\u7a69\u6b65\u6d41\u5165\uff0c\u5e02\u5834\u65e2\u7121\u6050\u614c\u4ea6\u672a\u898b\u904e\u71b1\u3002\u79d1\u6280\u53ca\u589e\u9577\u80a1\u9818\u6f32\uff0c\u7576\u4e2d\u4ee5\u534a\u5c0e\u9ad4\u53caAI\u57fa\u5efa\u80a1\u5982NVDA\u3001MRVL\u53caMU\u8868\u73fe\u8f03\u7a81\u51fa\uff1b\u52a0\u5bc6\u8ca8\u5e63\u76f8\u95dc\u80a1\u4efd\u5982COIN\u3001MSTR\u53ca\u4e00\u773e\u6bd4\u7279\u5e63\u7926\u4f01\u4ea6\u5728\u6210\u4ea4\u653e\u5927\u4e0b\u9304\u5f97\u5f37\u52c1\u52d5\u80fd\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u5e36\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u80a1\u50f9\u3001\u6210\u4ea4\u91cf\u53ca\u6280\u8853\u6307\u6a19\u800c\u4f5c\uff0c\u4e26\u975e\u57fa\u65bc\u7279\u5b9a\u65b0\u805e\u6d88\u606f\u3002",
+      "summary_en": "US stocks moved higher, led by tech, with the NASDAQ up 1.0% and the S&P 500 up 0.7%. Buying was broad: chipmakers (NVDA, MRVL, AMD, INTC), crypto-linked stocks (COIN, MSTR, GLXY) and AI infrastructure names (NBIS, CRWV) all showed strong momentum and heavy volume. No news headlines were supplied for today, so this summary is based only on price action and technical signals.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5728\u79d1\u6280\u80a1\u5e36\u52d5\u4e0b\u8d70\u9ad8\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0a\u53471.0%\uff0c\u6a19\u666e500\u6307\u6578\u4e0a\u53470.7%\u3002\u8cb7\u76e4\u5ee3\u6cdb\uff0c\u6676\u7247\u80a1\uff08NVDA\u3001MRVL\u3001AMD\u3001INTC\uff09\u3001\u52a0\u5bc6\u8ca8\u5e63\u76f8\u95dc\u80a1\uff08COIN\u3001MSTR\u3001GLXY\uff09\u53caAI\u57fa\u5efa\u80a1\uff08NBIS\u3001CRWV\uff09\u5747\u898b\u5f37\u52c1\u52d5\u80fd\uff0c\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\u3002\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u50f9\u683c\u8d70\u52e2\u53ca\u6280\u8853\u8a0a\u865f\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Signal Confirmation",
-      "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, instead of acting on just one. NVDA qualified today because momentum (MACD), strength without being overbought (RSI below 70), trend (price above its 20-day average) and a jump in trading volume all pointed the same way. When many signals agree, it is less likely to be a false alarm.",
-      "explanation_zh": "\u300c\u8a0a\u865f\u78ba\u8a8d\u300d\u662f\u6307\u7b49\u5f85\u591a\u500b\u7368\u7acb\u6307\u6a19\u540c\u6642\u6307\u5411\u540c\u4e00\u65b9\u5411\u624d\u5165\u5e02\uff0c\u800c\u975e\u55ae\u6191\u4e00\u500b\u6307\u6a19\u4fbf\u4f5c\u6c7a\u5b9a\u3002\u4eca\u65e5NVDA\u4e4b\u6240\u4ee5\u5165\u9078\uff0c\u662f\u56e0\u70ba\u52d5\u80fd\u6307\u6a19MACD\u3001\u672a\u898b\u8d85\u8cb7\u7684RSI\uff08\u4f4e\u65bc70\uff09\u3001\u80a1\u50f9\u4f01\u7a6920\u65e5\u5747\u7dda\u4e4b\u4e0a\uff0c\u4ee5\u53ca\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u56db\u8005\u540c\u6642\u767c\u51fa\u6b63\u9762\u8a0a\u865f\u3002\u591a\u91cd\u8a0a\u865f\u4e92\u76f8\u5370\u8b49\u6642\uff0c\u51fa\u73fe\u5047\u8a0a\u865f\u7684\u6a5f\u6703\u4fbf\u6703\u5927\u6e1b\u3002"
+      "term": "Risk-On",
+      "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech and crypto stocks, so the major indexes rise together. Growth stocks usually beat defensive ones on these days. That makes it a good time to put spare cash to work, as long as you avoid stocks that have already run up too far.",
+      "explanation_zh": "\u300c\u98a8\u96aa\u504f\u597d\u300d\uff08Risk-On\uff09\u662f\u6307\u6295\u8cc7\u8005\u4fe1\u5fc3\u5145\u8db3\uff0c\u8cc7\u91d1\u6d41\u5411\u79d1\u6280\u80a1\u3001\u52a0\u5bc6\u8ca8\u5e63\u76f8\u95dc\u80a1\u7b49\u9ad8\u98a8\u96aa\u3001\u9ad8\u589e\u9577\u8cc7\u7522\uff0c\u4ee4\u5404\u5927\u6307\u6578\u540c\u6b65\u4e0a\u63da\u3002\u9019\u985e\u4ea4\u6613\u65e5\u4e2d\uff0c\u589e\u9577\u80a1\u8868\u73fe\u901a\u5e38\u8dd1\u8d0f\u9632\u5b88\u578b\u80a1\u4efd\u3002\u6b64\u6642\u9069\u5408\u628a\u9592\u7f6e\u73fe\u91d1\u6295\u5165\u5e02\u5834\uff0c\u4f46\u61c9\u907f\u958b\u5df2\u7d93\u5347\u5f97\u904e\u6025\u7684\u80a1\u7968\u3002"
     }
   }
 }
