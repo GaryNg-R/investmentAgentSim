@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose today, with the NASDAQ up 1.0% and the S&P 500 up 0.7%, so it was a clear risk-on day. Our past lessons say to put cash to work on days like this, so we are using about $1,300 of idle cash to fill two of our three open slots. We are buying NVDA and AMZN, which both show all four signals we look for and are not overbought. We are skipping the many overbought names with RSI above 70, like CBRS, BE and SMMT, because they are likely to pull back.",
+  "briefing": "Markets rose today, with the NASDAQ up 1.0% and the S&P 500 up 0.7%, so conditions favor buying. Following our rule of using spare cash on risk-on days, we are putting most of the available $1,307 into NVDA, the only candidate with all four buy signals. We are not chasing the many stocks with RSI above 70, because they have already run up a lot. All 7 current positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech and crypto stocks, so the major indexes rise together. Growth stocks usually beat defensive ones on these days. That makes it a good time to put spare cash to work, as long as you avoid stocks that have already run up too far.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，資金流向科技股、加密貨幣相關股等高風險、高增長資產，令各大指數同步上揚。這類交易日中，增長股表現通常跑贏防守型股份。此時適合把閒置現金投入市場，但應避開已經升得過急的股票。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking whether a price move comes with heavier-than-normal trading. When a stock rises on much higher volume, as NVDA did today at more than 1.5 times its 20-day average, it suggests large investors are buying rather than the move being a random blip. Price moves on light volume are more likely to reverse.",
+    "explanation_zh": "「成交量確認」是指觀察股價變動時，成交量是否明顯高於平常。如果股價上升的同時成交量大增，例如NVDA今日的成交量超過20日平均的1.5倍，通常代表大型投資者正在買入，而不是偶然的波動。相反，在成交量偏低時出現的升勢，較容易回落。"
   },
   "market_education": {
-    "summary_en": "US stocks moved higher, led by tech, with the NASDAQ up 1.0% and the S&P 500 up 0.7%. Buying was broad: chipmakers (NVDA, MRVL, AMD, INTC), crypto-linked stocks (COIN, MSTR, GLXY) and AI infrastructure names (NBIS, CRWV) all showed strong momentum and heavy volume. No news headlines were supplied for today, so this summary is based only on price action and technical signals.",
-    "summary_zh": "美股今日在科技股帶動下走高，納斯達克指數上升1.0%，標普500指數上升0.7%。買盤廣泛，晶片股（NVDA、MRVL、AMD、INTC）、加密貨幣相關股（COIN、MSTR、GLXY）及AI基建股（NBIS、CRWV）均見強勁動能，成交量明顯放大。今日未有提供新聞標題，以上分析僅根據價格走勢及技術訊號。",
+    "summary_en": "Stocks rose broadly today, and the NASDAQ (+1.0%) beat the S&P 500 (+0.7%), which means investors favored growth and technology shares. The stocks that scored best were mostly in AI infrastructure, semiconductors, data centers and crypto mining, such as NVDA, NBIS, CRWV, IREN and HUT, so the gains were led by the AI and digital-asset trade. No news headlines were provided today, so this explanation is based only on price and momentum data, not on specific news.",
+    "summary_zh": "美股今日普遍走高，納指升1.0%，跑贏標普500的0.7%，反映資金偏好成長股及科技股。今日動能評分最高的股票主要集中在AI基建、半導體、數據中心及加密貨幣挖礦板塊，例如NVDA、NBIS、CRWV、IREN及HUT，可見升勢由AI及數字資產題材帶動。由於今日沒有提供新聞資料，以上分析只根據股價及動能數據，並非引用個別消息。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,7 @@
       "action": "BUY",
       "ticker": "NVDA",
       "conviction": "high",
-      "reasoning": "NVDA shows all four confirmation signals (MACD crossover, RSI 62.6 in the bullish range, price above SMA-20 and a volume surge), a top score of 100, and still has room before it is overbought."
-    },
-    {
-      "action": "BUY",
-      "ticker": "AMZN",
-      "conviction": "medium",
-      "reasoning": "AMZN also shows all four signals, with the coolest RSI on the list (56.9), and it adds large-cap consumer and cloud exposure that spreads risk away from our semiconductor-heavy holdings (MU, OLED, QQQ)."
+      "reasoning": "NVDA is the only candidate with all four confirmation signals: RSI 59.9 in the bullish zone and below overbought, a MACD bullish crossover with a rising histogram, price above its SMA-20, and a volume surge suggesting large-fund buying."
     }
   ],
   "outcomes": {
