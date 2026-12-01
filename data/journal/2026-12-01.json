@@ -1,22 +1,28 @@
 {
   "date": "2026-12-01",
-  "briefing": "Markets rose today, with the NASDAQ up 1.0% and the S&P 500 up 0.7%, so conditions favor buying. Following our rule of using spare cash on risk-on days, we are putting most of the available $1,307 into NVDA, the only candidate with all four buy signals. We are not chasing the many stocks with RSI above 70, because they have already run up a lot. All 7 current positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.1% and the S&P 500 up 0.7%, so conditions favour buying. We have $1,307 in cash and 3 open slots, so we are adding AMZN at high conviction and NVDA at medium conviction. We passed on the many overbought names (RSI above 70) and the speculative small caps. All 7 current positions stay in place and remain under their automatic stop-loss and profit-target rules.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking whether a price move comes with heavier-than-normal trading. When a stock rises on much higher volume, as NVDA did today at more than 1.5 times its 20-day average, it suggests large investors are buying rather than the move being a random blip. Price moves on light volume are more likely to reverse.",
-    "explanation_zh": "「成交量確認」是指觀察股價變動時，成交量是否明顯高於平常。如果股價上升的同時成交量大增，例如NVDA今日的成交量超過20日平均的1.5倍，通常代表大型投資者正在買入，而不是偶然的波動。相反，在成交量偏低時出現的升勢，較容易回落。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on day is when investors feel confident and move money into growth assets such as tech stocks instead of safe havens like bonds or cash. You can usually spot one when the NASDAQ rises more than the broader market, as it did today. Many active strategies use these days to put spare cash to work, but they still avoid stocks that have already run up too far.",
+    "explanation_zh": "「風險偏好」（Risk-On）指投資者信心充足，資金由債券、現金等避險資產流向科技股等增長型資產。這類交易日通常以納指跑贏大市為特徵，正如今日的走勢。不少主動型策略會趁這類交易日把閒置資金投入市場，但仍會避開已經升幅過大的超買股份。"
   },
   "market_education": {
-    "summary_en": "Stocks rose broadly today, and the NASDAQ (+1.0%) beat the S&P 500 (+0.7%), which means investors favored growth and technology shares. The stocks that scored best were mostly in AI infrastructure, semiconductors, data centers and crypto mining, such as NVDA, NBIS, CRWV, IREN and HUT, so the gains were led by the AI and digital-asset trade. No news headlines were provided today, so this explanation is based only on price and momentum data, not on specific news.",
-    "summary_zh": "美股今日普遍走高，納指升1.0%，跑贏標普500的0.7%，反映資金偏好成長股及科技股。今日動能評分最高的股票主要集中在AI基建、半導體、數據中心及加密貨幣挖礦板塊，例如NVDA、NBIS、CRWV、IREN及HUT，可見升勢由AI及數字資產題材帶動。由於今日沒有提供新聞資料，以上分析只根據股價及動能數據，並非引用個別消息。",
+    "summary_en": "US stocks moved higher today, with the tech-heavy NASDAQ up 1.1% and the S&P 500 up 0.7%. Large-cap tech and AI-related names led the market, and many crypto-linked and AI-infrastructure stocks now look overbought on their charts. No news headlines were provided today, so this summary is based only on price action and technical signals, not on any specific news event.",
+    "summary_zh": "美股今日普遍走高，以科技股為主的納斯達克指數升1.1%，標普500指數升0.7%。大型科技股及人工智能相關板塊領漲，不少加密貨幣概念股及AI基建股的技術指標已進入超買區域。由於今日未有提供新聞資料，以上分析僅根據價格走勢及技術訊號，並非針對個別新聞事件。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "AMZN",
       "conviction": "high",
-      "reasoning": "NVDA is the only candidate with all four confirmation signals: RSI 59.9 in the bullish zone and below overbought, a MACD bullish crossover with a rising histogram, price above its SMA-20, and a volume surge suggesting large-fund buying."
+      "reasoning": "AMZN is a large-cap leader that scores 95 with a bullish MACD crossover, a rising histogram, RSI of 61.9 with room to run, and a price above its 20-day average, which makes it a lower-volatility way to put money to work on a risk-on day."
+    },
+    {
+      "action": "BUY",
+      "ticker": "NVDA",
+      "conviction": "medium",
+      "reasoning": "NVDA scores 90 with a bullish MACD, RSI of 59.2 and a price above its 20-day average, but conviction is medium because we already hold QQQ and MU, so this adds more chip-sector exposure."
     }
   ],
   "outcomes": {
