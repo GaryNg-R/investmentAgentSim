@@ -1,28 +1,28 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.1% and the S&P 500 up 0.7%, so conditions favour buying. We have $1,307 in cash and 3 open slots, so we are adding AMZN at high conviction and NVDA at medium conviction. We passed on the many overbought names (RSI above 70) and the speculative small caps. All 7 current positions stay in place and remain under their automatic stop-loss and profit-target rules.",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.9%, so investors were willing to take risk. With $1,307 in cash and 3 open slots, we are buying NVDA and SPCX, the only two candidates where every one of our four buy signals agreed, including heavy trading volume. We are holding all 7 existing positions and letting the automatic stop-loss and profit-target rules manage them.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "A risk-on day is when investors feel confident and move money into growth assets such as tech stocks instead of safe havens like bonds or cash. You can usually spot one when the NASDAQ rises more than the broader market, as it did today. Many active strategies use these days to put spare cash to work, but they still avoid stocks that have already run up too far.",
-    "explanation_zh": "「風險偏好」（Risk-On）指投資者信心充足，資金由債券、現金等避險資產流向科技股等增長型資產。這類交易日通常以納指跑贏大市為特徵，正如今日的走勢。不少主動型策略會趁這類交易日把閒置資金投入市場，但仍會避開已經升幅過大的超買股份。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking that a price move comes with heavier trading than usual. When a stock rises on volume more than 1.5 times its normal level, large investors are probably buying, so the move is more likely to last than a rise on thin trading. That is why we picked NVDA and SPCX today over other names with similar scores.",
+    "explanation_zh": "「成交量確認」是指股價上升時，成交量亦須明顯高於平日水平。若股價上揚而成交量達20日平均的1.5倍以上，通常代表大型機構資金正在入市，升勢較有持續性；相反，缺乏成交支持的升幅則容易曇花一現。這正是今日我們在多隻評分相若的股票中，挑選NVDA及SPCX的原因。"
   },
   "market_education": {
-    "summary_en": "US stocks moved higher today, with the tech-heavy NASDAQ up 1.1% and the S&P 500 up 0.7%. Large-cap tech and AI-related names led the market, and many crypto-linked and AI-infrastructure stocks now look overbought on their charts. No news headlines were provided today, so this summary is based only on price action and technical signals, not on any specific news event.",
-    "summary_zh": "美股今日普遍走高，以科技股為主的納斯達克指數升1.1%，標普500指數升0.7%。大型科技股及人工智能相關板塊領漲，不少加密貨幣概念股及AI基建股的技術指標已進入超買區域。由於今日未有提供新聞資料，以上分析僅根據價格走勢及技術訊號，並非針對個別新聞事件。",
+    "summary_en": "US stocks rose broadly today: the NASDAQ gained 1.3% and the S&P 500 gained 0.9%, with technology and semiconductor stocks leading. The strength was wide, and many of our screened stocks are trading above their 20-day averages with bullish momentum signals, which suggests buyers are adding to risk rather than reacting to one company's news. No news headlines came with today's data, so this explanation relies only on price and momentum figures.",
+    "summary_zh": "美股今日全面造好，納指上揚1.3%，標普500指數升0.9%，科技及半導體股領漲。升勢相當廣泛，觀察名單中不少個股企穩20天平均線之上，動能指標亦偏強，反映資金正積極加碼風險資產，而非單一公司消息帶動。由於今日數據未附新聞標題，以上分析只基於價格及動能數據。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "AMZN",
+      "ticker": "NVDA",
       "conviction": "high",
-      "reasoning": "AMZN is a large-cap leader that scores 95 with a bullish MACD crossover, a rising histogram, RSI of 61.9 with room to run, and a price above its 20-day average, which makes it a lower-volatility way to put money to work on a risk-on day."
+      "reasoning": "NVDA meets all four confirmation signals: a bullish MACD crossover, RSI of 58.7 with room to run, price above its 20-day average, and a volume surge that suggests big-fund buying on a risk-on day."
     },
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "SPCX",
       "conviction": "medium",
-      "reasoning": "NVDA scores 90 with a bullish MACD, RSI of 59.2 and a price above its 20-day average, but conviction is medium because we already hold QQQ and MU, so this adds more chip-sector exposure."
+      "reasoning": "SPCX also meets all four confirmation signals (bullish MACD, RSI 61.2, price above its 20-day average, volume surge), and it spreads the new money beyond the semiconductor names we already hold."
     }
   ],
   "outcomes": {
