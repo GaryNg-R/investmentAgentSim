@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, so conditions favored buying. With $1,307 in cash and 3 open slots, we're adding Amazon as our highest-conviction pick and a smaller Nvidia position. We're avoiding the many candidates whose RSI is above 70 to lower the risk of buying near a short-term top. All existing positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, which counts as a clear risk-on day. With 3 open slots and about $1,300 in idle cash, we are putting money to work in the best-confirmed setups: Amazon, which hits every buy signal, and SanDisk, which has strong momentum and heavy volume. We are holding all 7 existing positions and letting the automatic stop-loss and profit-target rules manage them. We skipped candidates with RSI above 70 (such as MTZ, OUST and SMMT) because they look overextended.",
   "daily_lesson": {
-    "term": "Overbought (RSI > 70)",
-    "explanation_en": "RSI (Relative Strength Index) measures how fast and how far a stock's price has moved recently, on a scale from 0 to 100. A reading above 70 is called 'overbought': the stock has risen so quickly that it is more likely to pause or pull back in the short term. That's why today we picked strong stocks with RSI in the 55–70 range over hot names like BE (84) or SMMT (92.6).",
-    "explanation_zh": "相對強弱指數（RSI）以0至100的數值，衡量股價近期升跌的速度及幅度。當RSI高於70，即屬「超買」，代表股價短期升得太急，出現回吐或整固的機會較高。因此，今日我們選擇RSI介乎55至70、動能強勁而未過熱的股份，避開BE（84）或SMMT（92.6）等已明顯超買的熱門股。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means a price move comes with much higher trading volume than usual, for example more than 1.5 times the 20-day average. A rise on heavy volume suggests big investors such as funds are actually buying, so the move is more likely to last than a rise on thin volume. That is why today's top pick, Amazon, stood out: its price breakout came with a volume surge.",
+    "explanation_zh": "「成交量確認」是指股價變動時，成交量明顯高於平日，例如超過20日平均成交量的1.5倍。放量上升意味著基金等大型資金真金白銀入市，升勢較無量上升更具持續性。今日首選亞馬遜正因股價突破時伴隨成交量急增，訊號更為可靠。"
   },
   "market_education": {
-    "summary_en": "Today's data shows a broad risk-on session led by large tech and AI-related stocks: the NASDAQ (+1.3%) beat the S&P 500 (+0.8%). Our screener shows the same pattern, with AI infrastructure, data-center and crypto-mining names such as NBIS, CRWV, IREN and CIFR all showing bullish MACD crossovers above their 20-day averages. No news headlines were provided today, so we can't cite a specific catalyst, and the move is described here only from price and momentum data.",
-    "summary_zh": "今日市場氣氛偏向積極，大型科技股及AI概念股領漲，納指升1.3%，跑贏標普500的0.8%。從篩選結果可見，AI基建、數據中心及加密貨幣挖礦相關股份，例如NBIS、CRWV、IREN及CIFR，MACD均出現黃金交叉，股價亦企穩於20日均線之上。由於今日未有提供相關新聞標題，暫時無法確定具體催化因素，以上分析僅以價格及動能數據作依據。",
+    "summary_en": "US stocks rallied today, led by technology, with the NASDAQ gaining 1.3% and the S&P 500 adding 0.8%. The gains were spread across mega-cap tech like Amazon and NVIDIA, memory and semiconductor names like SanDisk and Intel, and AI-infrastructure and data-center stocks like CoreWeave, IREN and Applied Digital. No news headlines were provided today, so we can't point to a specific cause; the broad, volume-backed buying points to renewed investor appetite for growth and AI-related stocks.",
+    "summary_zh": "美股今日普遍造好，科技股領漲，納指升1.3%，標普500指數升0.8%。升勢遍及亞馬遜、輝達等超大型科技股，SanDisk、英特爾等記憶體及半導體股，以及CoreWeave、IREN、Applied Digital等AI基建與數據中心概念股。由於今日未有新聞資料，暫難指出具體催化因素；惟資金帶量廣泛入市，反映投資者對增長股及AI相關板塊的風險胃納回升。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,13 @@
       "action": "BUY",
       "ticker": "AMZN",
       "conviction": "high",
-      "reasoning": "AMZN has the top score (95). It has an RSI of 61.9 with room to run, a bullish MACD crossover with a rising histogram, and its price is above the SMA-20, which makes it the cleanest multi-signal setup on a risk-on day."
+      "reasoning": "AMZN is the only candidate with all four confirmation signals (RSI 65.6 below 70, MACD bullish crossover with a rising histogram, price above SMA-20, and a volume surge), which suggests large institutions are buying on a risk-on day."
     },
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "SNDK",
       "conviction": "medium",
-      "reasoning": "NVDA has a moderate RSI of 60.1, a bullish MACD crossover and a price above the SMA-20, so it adds large-cap AI exposure without chasing overbought names. Conviction is medium because there was no volume surge and the portfolio already holds semiconductors through MU and OLED."
+      "reasoning": "SNDK has a bullish MACD, RSI of 67.6 below overbought, price well above SMA-20 and a volume surge, though its MACD histogram is not yet rising, so conviction is medium."
     }
   ],
   "outcomes": {
