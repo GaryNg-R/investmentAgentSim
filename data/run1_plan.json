@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-01T22:00:45.695791+00:00",
+  "saved_at": "2026-12-02T14:00:43.709216+00:00",
   "market_direction": "risk_on",
   "decisions": {
     "trades": [
@@ -7,26 +7,26 @@
         "action": "BUY",
         "ticker": "AMZN",
         "conviction": "high",
-        "reasoning": "Perfect 100 score with all four confirmation signals (MACD crossover, rising histogram, RSI 65.9 below overbought, price well above SMA-20, and a volume surge), so this is a large-cap leader with institutions buying on a risk-on day."
+        "reasoning": "AMZN shows all four confirmation signals: a bullish MACD crossover with a rising histogram, RSI at 65.9 (below the overbought line), price clearly above its 20-day average, and a volume surge."
       },
       {
         "action": "BUY",
-        "ticker": "SNDK",
+        "ticker": "AES",
         "conviction": "medium",
-        "reasoning": "Score of 95 with a MACD crossover, RSI 67.6 below overbought, price about 9% above SMA-20 and a volume surge, so it meets the multi-signal test, but it gets medium conviction because it overlaps with our existing memory and semiconductor exposure in MU and OLED."
+        "reasoning": "AES has a top score of 100 and all four confirmation signals, but its price is barely above its 20-day average, so it gets a smaller medium-conviction position."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Stocks rose broadly today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%, which counts as a risk-on day. Our past lessons say to use spare cash on days like this, and we have $1,307 in cash and 3 open slots. We are buying Amazon at high conviction and SanDisk at medium conviction because both show every momentum signal we look for. We are skipping overbought names with RSI above 70, like MTZ, OUST and SMMT, and AES, whose price is only a few cents above its 20-day average.",
+    "briefing": "Stocks rose today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%. Our playbook says to put idle cash to work on days like this. We are using our $1,307 in cash to fill two of our three open slots with AMZN and AES, the two candidates where all four buy signals line up. We are keeping all seven current holdings and leaving their automatic profit targets and stop-losses in place.",
     "market_education": {
-      "summary_en": "Stocks rose on a broad risk-on tone, and the NASDAQ (+1.3%) beat the S&P 500 (+0.8%), which shows investors favored growth and technology shares. Volume surges in large caps like Amazon and in memory and storage names like SanDisk suggest big institutions were buying, not just individual traders. No specific news headlines were in today's data, so this explanation is based only on price and volume, not on any particular news event.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u666e\u904d\u8d70\u9ad8\uff0c\u5e02\u5834\u98a8\u96aa\u504f\u597d\u56de\u5347\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53471.3%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u6307\u6578\u76840.8%\uff0c\u986f\u793a\u8cc7\u91d1\u504f\u597d\u6210\u9577\u80a1\u53ca\u79d1\u6280\u80a1\u3002\u4e9e\u99ac\u905c\u7b49\u5927\u578b\u80a1\uff0c\u4ee5\u53caSanDisk\u7b49\u8a18\u61b6\u9ad4\u53ca\u5132\u5b58\u6982\u5ff5\u80a1\u5747\u9304\u5f97\u660e\u986f\u653e\u91cf\uff0c\u53cd\u6620\u63a8\u52d5\u5347\u52e2\u7684\u662f\u6a5f\u69cb\u8cc7\u91d1\uff0c\u800c\u975e\u55ae\u7d14\u6563\u6236\u7092\u4f5c\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u5177\u9ad4\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u50f9\u683c\u53ca\u6210\u4ea4\u91cf\u8d70\u52e2\uff0c\u4e26\u975e\u6e90\u81ea\u500b\u5225\u6d88\u606f\u3002",
+      "summary_en": "No news headlines were provided today, so we can't tie the move to a specific event. Price action points to a broad rally led by technology, with the NASDAQ (+1.3%) beating the S&P 500 (+0.8%). Many of today's candidates had heavier-than-usual trading volume, which suggests big investors were buying rather than a few small traders pushing prices around.",
+      "summary_zh": "\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u56e0\u6b64\u7121\u6cd5\u5c07\u5347\u5e02\u6b78\u56e0\u65bc\u500b\u5225\u4e8b\u4ef6\u3002\u5f9e\u50f9\u683c\u8d70\u52e2\u770b\uff0c\u4eca\u65e5\u5c6c\u79d1\u6280\u80a1\u5e36\u52d5\u7684\u666e\u904d\u5347\u5e02\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53471.3%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u6307\u6578\u76840.8%\u3002\u4e0d\u5c11\u5019\u9078\u80a1\u4efd\u6210\u4ea4\u91cf\u660e\u986f\u9ad8\u65bc\u5e73\u65e5\uff0c\u53cd\u6620\u5927\u578b\u6a5f\u69cb\u8cc7\u91d1\u7a4d\u6975\u5165\u5e02\uff0c\u800c\u975e\u50c5\u7531\u5c11\u6578\u6563\u6236\u63a8\u9ad8\u80a1\u50f9\u3002",
       "sources": []
     },
     "daily_lesson": {
       "term": "Risk-On",
-      "explanation_en": "A risk-on day is when investors feel confident and move money into growth assets like tech stocks, so indexes like the NASDAQ rise more than safer assets do. Active investors often use these days to put spare cash to work, because momentum tends to be stronger when the whole market is moving up together. Even then, it is smart to avoid stocks that have already run up too far (RSI above 70), since they are more likely to pull back.",
-      "explanation_zh": "\u300c\u98a8\u96aa\u504f\u597d\u300d(Risk-On) \u6307\u6295\u8cc7\u8005\u4fe1\u5fc3\u5145\u8db3\uff0c\u8cc7\u91d1\u6d41\u5411\u79d1\u6280\u80a1\u7b49\u6210\u9577\u578b\u8cc7\u7522\uff0c\u4ee4\u7d0d\u65af\u9054\u514b\u7b49\u6307\u6578\u7684\u5347\u5e45\u5927\u65bc\u8f03\u7a69\u5065\u7684\u8cc7\u7522\u3002\u7a4d\u6975\u578b\u6295\u8cc7\u8005\u5f80\u5f80\u8d81\u9019\u985e\u65e5\u5b50\u628a\u9592\u7f6e\u8cc7\u91d1\u5165\u5e02\uff0c\u56e0\u70ba\u5927\u5e02\u9f4a\u5347\u6642\uff0c\u500b\u80a1\u7684\u52d5\u80fd\u901a\u5e38\u8f03\u5f37\u3002\u4e0d\u904e\u5373\u4f7f\u5982\u6b64\uff0c\u4e5f\u61c9\u907f\u958b\u5df2\u7d93\u5347\u5f97\u592a\u6025\u7684\u80a1\u7968\uff08RSI\u9ad8\u65bc70\uff09\uff0c\u56e0\u70ba\u9019\u985e\u80a1\u7968\u8f03\u5bb9\u6613\u56de\u8abf\u3002"
+      "explanation_en": "A 'risk-on' day is when investors feel confident and move money into riskier assets like growth and tech stocks, so the market tends to rise. When tech-heavy indexes like the NASDAQ outperform, it usually means investors are hungry for growth. Many active strategies use days like this to put spare cash to work.",
+      "explanation_zh": "\u300c\u98a8\u96aa\u504f\u597d\u300d\uff08Risk-On\uff09\u662f\u6307\u6295\u8cc7\u8005\u4fe1\u5fc3\u5145\u8db3\uff0c\u9858\u610f\u628a\u8cc7\u91d1\u6295\u5411\u589e\u9577\u80a1\u3001\u79d1\u6280\u80a1\u7b49\u8f03\u9ad8\u98a8\u96aa\u7684\u8cc7\u7522\uff0c\u5927\u5e02\u56e0\u800c\u666e\u904d\u8d70\u9ad8\u3002\u7576\u4ee5\u79d1\u6280\u80a1\u70ba\u4e3b\u7684\u7d0d\u65af\u9054\u514b\u6307\u6578\u8dd1\u8d0f\u5927\u5e02\uff0c\u901a\u5e38\u53cd\u6620\u5e02\u5834\u8ffd\u9010\u589e\u9577\u7684\u610f\u6b32\u5f37\u70c8\u3002\u4e0d\u5c11\u4e3b\u52d5\u578b\u6295\u8cc7\u7b56\u7565\u6703\u5728\u9019\u985e\u65e5\u5b50\u628a\u9592\u7f6e\u73fe\u91d1\u6295\u5165\u5e02\u5834\u3002"
     }
   }
 }
