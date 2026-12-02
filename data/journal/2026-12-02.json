@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "briefing": "The market was quiet, with the NASDAQ down 0.4% and the S&P 500 flat. With only $281 in cash, below the $500 level for filling open slots, we are making no new buys and keeping all 8 positions. The automatic stop-losses and profit targets stay in place while we wait for a stronger market or more cash.",
+  "briefing": "The market was roughly flat today, with the NASDAQ down 0.4% and the S&P 500 about unchanged. We have two open slots but only $281 in cash, below the $500 level where filling them is preferred, so we made no trades. All eight holdings stay in place, with the automatic stop-losses and profit targets managing exits.",
   "daily_lesson": {
-    "term": "Dry Powder",
-    "explanation_en": "Dry powder is cash an investor keeps available for future opportunities. Today we had only $281, too little to justify a new position in a neutral market, so we waited. Holding a small cash balance can be better than forcing a weak trade, though idle cash may also miss out on gains.",
-    "explanation_zh": "「備用資金」（Dry Powder）是指投資者預留、等待日後入市機會的現金。今日組合僅餘281美元，在市況中性下不足以支持開立新倉，因此選擇觀望。保留少量現金往往勝過勉強入市，但資金閒置亦可能錯失升幅。"
+    "term": "Cash Drag vs. Dry Powder",
+    "explanation_en": "Cash drag is the return you may miss when money sits uninvested, while dry powder is cash kept ready for a better opportunity. Today the portfolio holds only $281, about 1.8% of its value, so cash drag is small. On a neutral day, waiting can make more sense than forcing a tiny purchase.",
+    "explanation_zh": "「現金拖累」是指資金閒置而可能錯失的回報，「備用彈藥」則是預留現金以等待更佳的入市機會。目前組合只持有281美元現金，約佔總值1.8%，因此現金拖累有限。在市況中性的日子，耐心等待或比勉強買入小額持倉更為合適。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ slipped 0.4% while the S&P 500 was essentially flat, so technology-heavy stocks lagged the broader market slightly. No news headlines were supplied for today, so the cause of the move cannot be confirmed. Among the screened stocks, NVDA and INTC were below their 20-day averages while AMZN and MRVL were above theirs, which shows mixed momentum within technology.",
-    "summary_zh": "納斯達克指數微跌0.4%，標普500指數大致持平，科技股比重較高的納指表現略遜大市。由於今日未有提供新聞標題，暫時無法確認市況變動的原因。在篩選名單中，NVDA及INTC低於20天平均線，AMZN及MRVL則企於線上，反映科技股動能好淡紛呈。",
+    "summary_en": "No news headlines were supplied for today's run, so the specific cause of the market's move cannot be confirmed. The index data show the NASDAQ down 0.4% while the S&P 500 was about flat, meaning technology-heavy shares lagged slightly; among the screened names, NVDA and INTC sat below their 20-day averages. At the same time, 22 of the 40 screened stocks had RSI readings above 70, a sign that many recent gainers may be stretched in the short term.",
+    "summary_zh": "今日未獲提供新聞標題，因此無法確認大市變動的具體原因。從指數數據看，納斯達克指數下跌0.4%，標普500指數大致持平，反映科技股比重較高的板塊稍為跑輸；篩選名單中的NVDA及INTC均低於20天平均線。與此同時，名單內40隻股份中有22隻的RSI高於70，顯示不少近期強勢股短線或已超買。",
     "sources": []
   },
   "trades": [],
