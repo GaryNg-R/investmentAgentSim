@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "briefing": "Stocks rose today, with the NASDAQ up 1.3% and the S&P 500 up 0.8%. Our playbook says to put idle cash to work on days like this. We are using our $1,307 in cash to fill two of our three open slots with AMZN and AES, the two candidates where all four buy signals line up. We are keeping all seven current holdings and leaving their automatic profit targets and stop-losses in place.",
+  "briefing": "The market was mixed, with the NASDAQ down 0.5% and the S&P 500 up 0.1%, so we are keeping all seven existing positions and letting the automatic profit and loss limits do their job. We are putting some spare cash into Amazon and PG&E, the two candidates we judged strongest, with PG&E adding balance to a tech-heavy portfolio. One slot stays open for a clearer opportunity.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "A 'risk-on' day is when investors feel confident and move money into riskier assets like growth and tech stocks, so the market tends to rise. When tech-heavy indexes like the NASDAQ outperform, it usually means investors are hungry for growth. Many active strategies use days like this to put spare cash to work.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，願意把資金投向增長股、科技股等較高風險的資產，大市因而普遍走高。當以科技股為主的納斯達克指數跑贏大市，通常反映市場追逐增長的意欲強烈。不少主動型投資策略會在這類日子把閒置現金投入市場。"
+    "term": "Index Divergence",
+    "explanation_en": "Index divergence happens when major market indexes move in different directions, as today when the NASDAQ fell 0.5% while the S&P 500 rose 0.1%. Because the NASDAQ holds more technology stocks, this can mean tech is weakening while other sectors hold up. It is a reminder to spread investments across sectors, although one day of small moves does not make a trend.",
+    "explanation_zh": "指數背離是指主要股市指數走勢不一,例如今日納指下跌0.5%,標普500指數卻上升0.1%。由於納指的科技股比重較高,這種情況可能意味科技股轉弱,而其他板塊仍有支持。這提醒投資者應分散配置於不同板塊,但單日輕微波動並不足以構成趨勢。"
   },
   "market_education": {
-    "summary_en": "No news headlines were provided today, so we can't tie the move to a specific event. Price action points to a broad rally led by technology, with the NASDAQ (+1.3%) beating the S&P 500 (+0.8%). Many of today's candidates had heavier-than-usual trading volume, which suggests big investors were buying rather than a few small traders pushing prices around.",
-    "summary_zh": "今日未有提供相關新聞標題，因此無法將升市歸因於個別事件。從價格走勢看，今日屬科技股帶動的普遍升市，納斯達克指數升1.3%，跑贏標普500指數的0.8%。不少候選股份成交量明顯高於平日，反映大型機構資金積極入市，而非僅由少數散戶推高股價。",
+    "summary_en": "The NASDAQ fell 0.5% while the S&P 500 rose 0.1%, a split that suggests weakness in technology shares was offset by strength elsewhere. No news headlines were supplied for today, so the specific cause cannot be confirmed. The screener points to mixed conditions rather than broad selling, with NVDA below its 20-day average on heavy volume while AMZN and utility PCG showed strong momentum.",
+    "summary_zh": "納斯達克指數下跌0.5%,標普500指數則微升0.1%,走勢分歧反映科技股偏軟,但跌幅可能被其他板塊的升勢抵銷。由於今日未獲提供新聞標題,未能確認市況背後的具體原因。從選股結果看,市場屬好淡爭持而非全面拋售:輝達(NVDA)放量並低於20日均線,亞馬遜(AMZN)與公用股PCG則動能強勁。",
     "sources": []
   },
   "trades": [
@@ -16,13 +16,13 @@
       "action": "BUY",
       "ticker": "AMZN",
       "conviction": "high",
-      "reasoning": "AMZN shows all four confirmation signals: a bullish MACD crossover with a rising histogram, RSI at 65.9 (below the overbought line), price clearly above its 20-day average, and a volume surge."
+      "reasoning": "All four confirmation signals align (bullish MACD crossover, RSI 68.3 below 70, price about 3% above SMA-20, and a volume surge) in a large, liquid company, and its RSI near 70 is the main risk."
     },
     {
       "action": "BUY",
-      "ticker": "AES",
+      "ticker": "PCG",
       "conviction": "medium",
-      "reasoning": "AES has a top score of 100 and all four confirmation signals, but its price is barely above its 20-day average, so it gets a smaller medium-conviction position."
+      "reasoning": "All four confirmation signals are present and a utility diversifies a tech-heavy portfolio, but RSI of 69.7 is close to overbought, so conviction is only medium."
     }
   ],
   "outcomes": {
