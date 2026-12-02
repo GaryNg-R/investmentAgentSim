@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "briefing": "The market was nearly flat today (NASDAQ -0.1%, S&P 500 +0.2%), with no clear risk-on signal. We have two open slots but only $281 in cash, below the $500 buy threshold, so we are not forcing a small purchase. We are holding all eight positions and letting the automatic stop-losses and profit targets manage exits.",
+  "briefing": "The market was quiet, with the NASDAQ down 0.4% and the S&P 500 flat. With only $281 in cash, below the $500 level for filling open slots, we are making no new buys and keeping all 8 positions. The automatic stop-losses and profit targets stay in place while we wait for a stronger market or more cash.",
   "daily_lesson": {
     "term": "Dry Powder",
-    "explanation_en": "Dry powder is cash an investor keeps available to use when a good opportunity appears. Today we had only $281 left, so we kept it rather than making a small purchase in a directionless market. Waiting for a stronger signal can be better than buying just because cash is available.",
-    "explanation_zh": "「備用資金」（Dry Powder）是指投資者預留、待良機出現時才動用的現金。今日組合僅餘281美元現金，在大市缺乏方向之際，我們選擇保留資金，而非勉強小注買入。耐心等待更明確的訊號，往往勝過只因手上有現金便急於入市。"
+    "explanation_en": "Dry powder is cash an investor keeps available for future opportunities. Today we had only $281, too little to justify a new position in a neutral market, so we waited. Holding a small cash balance can be better than forcing a weak trade, though idle cash may also miss out on gains.",
+    "explanation_zh": "「備用資金」（Dry Powder）是指投資者預留、等待日後入市機會的現金。今日組合僅餘281美元，在市況中性下不足以支持開立新倉，因此選擇觀望。保留少量現金往往勝過勉強入市，但資金閒置亦可能錯失升幅。"
   },
   "market_education": {
-    "summary_en": "The S&P 500 rose 0.2% while the NASDAQ slipped 0.1%, leaving the overall market direction neutral. No news headlines were provided for today's run, so the cause of these moves cannot be attributed to any specific event. Among the screened stocks, momentum was mixed: several names such as AES and SPCX showed bullish signals with volume surges, many others were overbought with RSI above 70, and NVDA was trading below its 20-day average.",
-    "summary_zh": "標普500指數上升0.2%，納斯達克指數則微跌0.1%，大市整體方向中性。由於今日未有提供任何新聞標題，故無法將市況歸因於個別事件。篩選名單內個股動能好淡不一：AES、SPCX等呈現看漲訊號並伴隨成交量急增，不少個股的RSI已升穿70、進入超買區，而NVDA則低於20天線。",
+    "summary_en": "The NASDAQ slipped 0.4% while the S&P 500 was essentially flat, so technology-heavy stocks lagged the broader market slightly. No news headlines were supplied for today, so the cause of the move cannot be confirmed. Among the screened stocks, NVDA and INTC were below their 20-day averages while AMZN and MRVL were above theirs, which shows mixed momentum within technology.",
+    "summary_zh": "納斯達克指數微跌0.4%，標普500指數大致持平，科技股比重較高的納指表現略遜大市。由於今日未有提供新聞標題，暫時無法確認市況變動的原因。在篩選名單中，NVDA及INTC低於20天平均線，AMZN及MRVL則企於線上，反映科技股動能好淡紛呈。",
     "sources": []
   },
   "trades": [],
