@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "briefing": "The market was mixed and neutral today, with the NASDAQ down 0.5% and the S&P 500 up 0.1%. With only $281 in cash, below the $500 level for new buys, and no strong upward market signal, we are holding all 8 positions. Stop-losses and profit targets stay in place to manage risk automatically.",
+  "briefing": "The market was mixed, with the NASDAQ down 0.3% and the S&P 500 up 0.2%, and cash of $281 is below the $500 level for new buys, so we made no trades and left the stop-losses and profit targets in place. TXG is about 2.8% above our cost and still has strong momentum; ELVN and LYCA are the top watchlist names if cash frees up on a stronger day. The reported $15,357 total nearly equals cash plus the purchase cost of our holdings, so it may not reflect current prices and should be checked.",
   "daily_lesson": {
     "term": "Market Divergence",
-    "explanation_en": "Market divergence happens when major indexes move in different directions, as when the NASDAQ fell 0.5% today while the S&P 500 rose 0.1%. Because the indexes hold different mixes of companies, one can weaken while another holds steady. Mixed signals like this give no clear market direction, so waiting for a stronger signal can be sensible.",
-    "explanation_zh": "市場背馳是指主要指數走勢不一，例如今日納指跌0.5%，標普500指數卻升0.1%。由於各指數的成分股組合不同，其中一個轉弱時，另一個仍可能企穩。這類好淡訊號並存的市況方向未明，投資者可考慮先觀望，待訊號更清晰才部署。"
+    "explanation_en": "Market divergence happens when major indexes move in different directions, as today when the NASDAQ fell 0.3% while the S&P 500 rose 0.2%. The NASDAQ is more heavily weighted toward technology, so a gap can appear when tech stocks perform differently from the wider market. A small one-day gap is usually a weak signal, so it is not a reason to trade by itself.",
+    "explanation_zh": "市場背馳是指主要指數走勢不一，例如今日納指跌0.3%，標普500指數卻升0.2%。納指的科技股比重較高，當科技股與整體大市表現不同，兩者便可能出現差距。單日的輕微分歧通常只是較弱的訊號，不足以單獨作為買賣理由。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ fell 0.5% while the S&P 500 edged up 0.1%, so the technology-heavy index lagged the broader market. No news headlines were provided today, so the specific cause of the move cannot be confirmed. Among the screened stocks, NVDA is below its 20-day average and MRVL and INTC show bearish MACD readings, while AMZN, AES and TXG still show bullish momentum, which points to a mixed picture.",
-    "summary_zh": "納斯達克指數下跌0.5%，標普500指數則微升0.1%，科技股比重較高的納指跑輸大市。由於今日未有提供新聞消息，未能確認市況變動的具體原因。從篩選名單看，NVDA失守20日線，MRVL及INTC的MACD呈淡友訊號，但AMZN、AES及TXG仍維持向好動能，反映個股走勢分化。",
+    "summary_en": "The NASDAQ slipped 0.3% while the S&P 500 rose 0.2%, a small split that left the overall market neutral. No news headlines were supplied today, so the cause of the move cannot be confirmed. In our screened list, NVDA was slightly below its 20-day average on heavy volume while AMZN and MRVL stayed above theirs, so large technology-related names were mixed.",
+    "summary_zh": "納斯達克指數微跌0.3%，標普500指數則小升0.2%，兩者走勢輕微分歧，大市整體中性。由於今日未獲提供任何新聞標題，暫時無法確認市況變動的原因。在篩選名單中，NVDA放量並略低於20天平均線，AMZN與MRVL則企穩於20天線之上，反映大型科技相關股份表現個別發展。",
     "sources": []
   },
   "trades": [],
