@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-02T15:00:47.737236+00:00",
+  "saved_at": "2026-12-02T16:00:49.742254+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
@@ -7,26 +7,32 @@
         "action": "BUY",
         "ticker": "AMZN",
         "conviction": "high",
-        "reasoning": "All four confirmation signals align (bullish MACD crossover, RSI 68.3 below 70, price about 3% above SMA-20, and a volume surge) in a large, liquid company, and its RSI near 70 is the main risk."
+        "reasoning": "RSI of 65.4, a bullish MACD, price above the 20-day average and a volume surge give full four-signal confirmation in a large, liquid company."
       },
       {
         "action": "BUY",
         "ticker": "PCG",
         "conviction": "medium",
-        "reasoning": "All four confirmation signals are present and a utility diversifies a tech-heavy portfolio, but RSI of 69.7 is close to overbought, so conviction is only medium."
+        "reasoning": "A utility adds sector diversification, with rising MACD momentum and price above its 20-day average, though an RSI of 68.8 and no volume surge limit conviction."
+      },
+      {
+        "action": "BUY",
+        "ticker": "TXG",
+        "conviction": "low",
+        "reasoning": "RSI of 59.6 leaves room before overbought, with rising MACD and price about 4% above its 20-day average, but no volume surge means a smaller position."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "The market was mixed, with the NASDAQ down 0.5% and the S&P 500 up 0.1%, so we are keeping all seven existing positions and letting the automatic profit and loss limits do their job. We are putting some spare cash into Amazon and PG&E, the two candidates we judged strongest, with PG&E adding balance to a tech-heavy portfolio. One slot stays open for a clearer opportunity.",
+    "briefing": "Markets slipped slightly, with the NASDAQ down 0.6% and the S&P 500 down 0.1%, which is a normal quiet day rather than a warning sign. We are putting spare cash to work in Amazon, PG&E and 10x Genomics, passing over stocks that have already run up too far, and skipping AES and DoubleVerify because their prices are sitting almost exactly on their 20-day averages. Existing holdings stay in place because no current prices were provided for them, and their automatic stop-loss and profit-target rules still apply.",
     "market_education": {
-      "summary_en": "The NASDAQ fell 0.5% while the S&P 500 rose 0.1%, a split that suggests weakness in technology shares was offset by strength elsewhere. No news headlines were supplied for today, so the specific cause cannot be confirmed. The screener points to mixed conditions rather than broad selling, with NVDA below its 20-day average on heavy volume while AMZN and utility PCG showed strong momentum.",
-      "summary_zh": "\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.5%,\u6a19\u666e500\u6307\u6578\u5247\u5fae\u53470.1%,\u8d70\u52e2\u5206\u6b67\u53cd\u6620\u79d1\u6280\u80a1\u504f\u8edf,\u4f46\u8dcc\u5e45\u53ef\u80fd\u88ab\u5176\u4ed6\u677f\u584a\u7684\u5347\u52e2\u62b5\u92b7\u3002\u7531\u65bc\u4eca\u65e5\u672a\u7372\u63d0\u4f9b\u65b0\u805e\u6a19\u984c,\u672a\u80fd\u78ba\u8a8d\u5e02\u6cc1\u80cc\u5f8c\u7684\u5177\u9ad4\u539f\u56e0\u3002\u5f9e\u9078\u80a1\u7d50\u679c\u770b,\u5e02\u5834\u5c6c\u597d\u6de1\u722d\u6301\u800c\u975e\u5168\u9762\u62cb\u552e:\u8f1d\u9054(NVDA)\u653e\u91cf\u4e26\u4f4e\u65bc20\u65e5\u5747\u7dda,\u4e9e\u99ac\u905c(AMZN)\u8207\u516c\u7528\u80a1PCG\u5247\u52d5\u80fd\u5f37\u52c1\u3002",
+      "summary_en": "The NASDAQ fell 0.6% while the S&P 500 slipped only 0.1%, so the tech-heavy index lagged the broader market. No news headlines were supplied today, so the cause of the move cannot be confirmed. On the screen, NVIDIA traded below its 20-day average on heavy volume while Amazon held above its own on a volume surge, showing a mixed picture within large technology-related stocks.",
+      "summary_zh": "\u7d0d\u6307\u4e0b\u8dcc0.6%\uff0c\u6a19\u666e500\u6307\u6578\u50c5\u5fae\u8dcc0.1%\uff0c\u53cd\u6620\u79d1\u6280\u80a1\u6bd4\u91cd\u8f03\u9ad8\u7684\u6307\u6578\u8dd1\u8f38\u5927\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u8cc7\u6599\uff0c\u66ab\u6642\u7121\u6cd5\u78ba\u5b9a\u8dcc\u5e02\u6210\u56e0\u3002\u5f9e\u7be9\u9078\u540d\u55ae\u6240\u898b\uff0c\u8f1d\u9054\uff08NVIDIA\uff09\u653e\u91cf\u4e26\u4f4e\u65bc20\u5929\u79fb\u52d5\u5e73\u5747\u7dda\uff0c\u4e9e\u99ac\u905c\u5247\u5728\u6210\u4ea4\u6025\u589e\u4e0b\u4f01\u7a6920\u5929\u7dda\u4e4b\u4e0a\uff0c\u53ef\u898b\u5927\u578b\u79d1\u6280\u76f8\u95dc\u80a1\u8d70\u52e2\u5404\u7570\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Index Divergence",
-      "explanation_en": "Index divergence happens when major market indexes move in different directions, as today when the NASDAQ fell 0.5% while the S&P 500 rose 0.1%. Because the NASDAQ holds more technology stocks, this can mean tech is weakening while other sectors hold up. It is a reminder to spread investments across sectors, although one day of small moves does not make a trend.",
-      "explanation_zh": "\u6307\u6578\u80cc\u96e2\u662f\u6307\u4e3b\u8981\u80a1\u5e02\u6307\u6578\u8d70\u52e2\u4e0d\u4e00,\u4f8b\u5982\u4eca\u65e5\u7d0d\u6307\u4e0b\u8dcc0.5%,\u6a19\u666e500\u6307\u6578\u537b\u4e0a\u53470.1%\u3002\u7531\u65bc\u7d0d\u6307\u7684\u79d1\u6280\u80a1\u6bd4\u91cd\u8f03\u9ad8,\u9019\u7a2e\u60c5\u6cc1\u53ef\u80fd\u610f\u5473\u79d1\u6280\u80a1\u8f49\u5f31,\u800c\u5176\u4ed6\u677f\u584a\u4ecd\u6709\u652f\u6301\u3002\u9019\u63d0\u9192\u6295\u8cc7\u8005\u61c9\u5206\u6563\u914d\u7f6e\u65bc\u4e0d\u540c\u677f\u584a,\u4f46\u55ae\u65e5\u8f15\u5fae\u6ce2\u52d5\u4e26\u4e0d\u8db3\u4ee5\u69cb\u6210\u8da8\u52e2\u3002"
+      "term": "Volume Confirmation",
+      "explanation_en": "Volume is the number of shares traded, and a price trend is usually more convincing when volume is unusually high. Today Amazon had positive trend signals plus volume more than 1.5 times its 20-day average, so it got our highest conviction. High volume can also accompany weakness, as with NVIDIA today, so it should always be read together with price direction.",
+      "explanation_zh": "\u6210\u4ea4\u91cf\u662f\u6307\u80a1\u4efd\u7684\u8cb7\u8ce3\u6578\u91cf\uff0c\u7576\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u50f9\u683c\u8d70\u52e2\u901a\u5e38\u8f03\u5177\u8aaa\u670d\u529b\u3002\u4eca\u65e5\u4e9e\u99ac\u905c\u9664\u6280\u8853\u8a0a\u865f\u5411\u597d\u5916\uff0c\u6210\u4ea4\u91cf\u66f4\u8d85\u904e20\u5929\u5e73\u5747\u76841.5\u500d\uff0c\u56e0\u6b64\u7372\u5f97\u6211\u5011\u6700\u9ad8\u7684\u4fe1\u5fc3\u8a55\u7d1a\u3002\u4e0d\u904e\uff0c\u653e\u91cf\u4ea6\u53ef\u4f34\u96a8\u5f31\u52e2\uff0c\u4f8b\u5982\u4eca\u65e5\u7684\u8f1d\u9054\uff0c\u6240\u4ee5\u5fc5\u9808\u7d50\u5408\u80a1\u50f9\u65b9\u5411\u4e00\u4f75\u5224\u65b7\u3002"
     }
   }
 }

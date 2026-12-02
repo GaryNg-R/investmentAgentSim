@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "briefing": "The market was mixed, with the NASDAQ down 0.5% and the S&P 500 up 0.1%, so we are keeping all seven existing positions and letting the automatic profit and loss limits do their job. We are putting some spare cash into Amazon and PG&E, the two candidates we judged strongest, with PG&E adding balance to a tech-heavy portfolio. One slot stays open for a clearer opportunity.",
+  "briefing": "Markets slipped slightly, with the NASDAQ down 0.6% and the S&P 500 down 0.1%, which is a normal quiet day rather than a warning sign. We are putting spare cash to work in Amazon, PG&E and 10x Genomics, passing over stocks that have already run up too far, and skipping AES and DoubleVerify because their prices are sitting almost exactly on their 20-day averages. Existing holdings stay in place because no current prices were provided for them, and their automatic stop-loss and profit-target rules still apply.",
   "daily_lesson": {
-    "term": "Index Divergence",
-    "explanation_en": "Index divergence happens when major market indexes move in different directions, as today when the NASDAQ fell 0.5% while the S&P 500 rose 0.1%. Because the NASDAQ holds more technology stocks, this can mean tech is weakening while other sectors hold up. It is a reminder to spread investments across sectors, although one day of small moves does not make a trend.",
-    "explanation_zh": "指數背離是指主要股市指數走勢不一,例如今日納指下跌0.5%,標普500指數卻上升0.1%。由於納指的科技股比重較高,這種情況可能意味科技股轉弱,而其他板塊仍有支持。這提醒投資者應分散配置於不同板塊,但單日輕微波動並不足以構成趨勢。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume is the number of shares traded, and a price trend is usually more convincing when volume is unusually high. Today Amazon had positive trend signals plus volume more than 1.5 times its 20-day average, so it got our highest conviction. High volume can also accompany weakness, as with NVIDIA today, so it should always be read together with price direction.",
+    "explanation_zh": "成交量是指股份的買賣數量，當成交量明顯放大，價格走勢通常較具說服力。今日亞馬遜除技術訊號向好外，成交量更超過20天平均的1.5倍，因此獲得我們最高的信心評級。不過，放量亦可伴隨弱勢，例如今日的輝達，所以必須結合股價方向一併判斷。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ fell 0.5% while the S&P 500 rose 0.1%, a split that suggests weakness in technology shares was offset by strength elsewhere. No news headlines were supplied for today, so the specific cause cannot be confirmed. The screener points to mixed conditions rather than broad selling, with NVDA below its 20-day average on heavy volume while AMZN and utility PCG showed strong momentum.",
-    "summary_zh": "納斯達克指數下跌0.5%,標普500指數則微升0.1%,走勢分歧反映科技股偏軟,但跌幅可能被其他板塊的升勢抵銷。由於今日未獲提供新聞標題,未能確認市況背後的具體原因。從選股結果看,市場屬好淡爭持而非全面拋售:輝達(NVDA)放量並低於20日均線,亞馬遜(AMZN)與公用股PCG則動能強勁。",
+    "summary_en": "The NASDAQ fell 0.6% while the S&P 500 slipped only 0.1%, so the tech-heavy index lagged the broader market. No news headlines were supplied today, so the cause of the move cannot be confirmed. On the screen, NVIDIA traded below its 20-day average on heavy volume while Amazon held above its own on a volume surge, showing a mixed picture within large technology-related stocks.",
+    "summary_zh": "納指下跌0.6%，標普500指數僅微跌0.1%，反映科技股比重較高的指數跑輸大市。由於今日未有提供新聞資料，暫時無法確定跌市成因。從篩選名單所見，輝達（NVIDIA）放量並低於20天移動平均線，亞馬遜則在成交急增下企穩20天線之上，可見大型科技相關股走勢各異。",
     "sources": []
   },
   "trades": [
@@ -16,18 +16,24 @@
       "action": "BUY",
       "ticker": "AMZN",
       "conviction": "high",
-      "reasoning": "All four confirmation signals align (bullish MACD crossover, RSI 68.3 below 70, price about 3% above SMA-20, and a volume surge) in a large, liquid company, and its RSI near 70 is the main risk."
+      "reasoning": "RSI of 65.4, a bullish MACD, price above the 20-day average and a volume surge give full four-signal confirmation in a large, liquid company."
     },
     {
       "action": "BUY",
       "ticker": "PCG",
       "conviction": "medium",
-      "reasoning": "All four confirmation signals are present and a utility diversifies a tech-heavy portfolio, but RSI of 69.7 is close to overbought, so conviction is only medium."
+      "reasoning": "A utility adds sector diversification, with rising MACD momentum and price above its 20-day average, though an RSI of 68.8 and no volume surge limit conviction."
+    },
+    {
+      "action": "BUY",
+      "ticker": "TXG",
+      "conviction": "low",
+      "reasoning": "RSI of 59.6 leaves room before overbought, with rising MACD and price about 4% above its 20-day average, but no volume surge means a smaller position."
     }
   ],
   "outcomes": {
     "total_value": 15357.43507528305,
-    "cash": 1307.3350501060486,
+    "cash": 281.0025267601013,
     "pnl_dollar": 5357.4350752830505,
     "pnl_pct": 53.574350752830505,
     "positions": [
@@ -65,6 +71,11 @@
         "ticker": "MU",
         "shares": 2.0,
         "avg_cost": 685.75
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
       }
     ]
   }
