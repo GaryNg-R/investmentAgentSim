@@ -1,36 +1,17 @@
 {
   "date": "2026-12-02",
-  "briefing": "Markets slipped slightly, with the NASDAQ down 0.6% and the S&P 500 down 0.1%, which is a normal quiet day rather than a warning sign. We are putting spare cash to work in Amazon, PG&E and 10x Genomics, passing over stocks that have already run up too far, and skipping AES and DoubleVerify because their prices are sitting almost exactly on their 20-day averages. Existing holdings stay in place because no current prices were provided for them, and their automatic stop-loss and profit-target rules still apply.",
+  "briefing": "The market was mixed and neutral today, with the NASDAQ down 0.5% and the S&P 500 up 0.1%. With only $281 in cash, below the $500 level for new buys, and no strong upward market signal, we are holding all 8 positions. Stop-losses and profit targets stay in place to manage risk automatically.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume is the number of shares traded, and a price trend is usually more convincing when volume is unusually high. Today Amazon had positive trend signals plus volume more than 1.5 times its 20-day average, so it got our highest conviction. High volume can also accompany weakness, as with NVIDIA today, so it should always be read together with price direction.",
-    "explanation_zh": "成交量是指股份的買賣數量，當成交量明顯放大，價格走勢通常較具說服力。今日亞馬遜除技術訊號向好外，成交量更超過20天平均的1.5倍，因此獲得我們最高的信心評級。不過，放量亦可伴隨弱勢，例如今日的輝達，所以必須結合股價方向一併判斷。"
+    "term": "Market Divergence",
+    "explanation_en": "Market divergence happens when major indexes move in different directions, as when the NASDAQ fell 0.5% today while the S&P 500 rose 0.1%. Because the indexes hold different mixes of companies, one can weaken while another holds steady. Mixed signals like this give no clear market direction, so waiting for a stronger signal can be sensible.",
+    "explanation_zh": "市場背馳是指主要指數走勢不一，例如今日納指跌0.5%，標普500指數卻升0.1%。由於各指數的成分股組合不同，其中一個轉弱時，另一個仍可能企穩。這類好淡訊號並存的市況方向未明，投資者可考慮先觀望，待訊號更清晰才部署。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ fell 0.6% while the S&P 500 slipped only 0.1%, so the tech-heavy index lagged the broader market. No news headlines were supplied today, so the cause of the move cannot be confirmed. On the screen, NVIDIA traded below its 20-day average on heavy volume while Amazon held above its own on a volume surge, showing a mixed picture within large technology-related stocks.",
-    "summary_zh": "納指下跌0.6%，標普500指數僅微跌0.1%，反映科技股比重較高的指數跑輸大市。由於今日未有提供新聞資料，暫時無法確定跌市成因。從篩選名單所見，輝達（NVIDIA）放量並低於20天移動平均線，亞馬遜則在成交急增下企穩20天線之上，可見大型科技相關股走勢各異。",
+    "summary_en": "The NASDAQ fell 0.5% while the S&P 500 edged up 0.1%, so the technology-heavy index lagged the broader market. No news headlines were provided today, so the specific cause of the move cannot be confirmed. Among the screened stocks, NVDA is below its 20-day average and MRVL and INTC show bearish MACD readings, while AMZN, AES and TXG still show bullish momentum, which points to a mixed picture.",
+    "summary_zh": "納斯達克指數下跌0.5%，標普500指數則微升0.1%，科技股比重較高的納指跑輸大市。由於今日未有提供新聞消息，未能確認市況變動的具體原因。從篩選名單看，NVDA失守20日線，MRVL及INTC的MACD呈淡友訊號，但AMZN、AES及TXG仍維持向好動能，反映個股走勢分化。",
     "sources": []
   },
-  "trades": [
-    {
-      "action": "BUY",
-      "ticker": "AMZN",
-      "conviction": "high",
-      "reasoning": "RSI of 65.4, a bullish MACD, price above the 20-day average and a volume surge give full four-signal confirmation in a large, liquid company."
-    },
-    {
-      "action": "BUY",
-      "ticker": "PCG",
-      "conviction": "medium",
-      "reasoning": "A utility adds sector diversification, with rising MACD momentum and price above its 20-day average, though an RSI of 68.8 and no volume surge limit conviction."
-    },
-    {
-      "action": "BUY",
-      "ticker": "TXG",
-      "conviction": "low",
-      "reasoning": "RSI of 59.6 leaves room before overbought, with rising MACD and price about 4% above its 20-day average, but no volume surge means a smaller position."
-    }
-  ],
+  "trades": [],
   "outcomes": {
     "total_value": 15357.43507528305,
     "cash": 281.0025267601013,

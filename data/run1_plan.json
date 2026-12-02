@@ -1,38 +1,19 @@
 {
-  "saved_at": "2026-12-02T16:00:49.742254+00:00",
+  "saved_at": "2026-12-02T17:00:41.371648+00:00",
   "market_direction": "neutral",
   "decisions": {
-    "trades": [
-      {
-        "action": "BUY",
-        "ticker": "AMZN",
-        "conviction": "high",
-        "reasoning": "RSI of 65.4, a bullish MACD, price above the 20-day average and a volume surge give full four-signal confirmation in a large, liquid company."
-      },
-      {
-        "action": "BUY",
-        "ticker": "PCG",
-        "conviction": "medium",
-        "reasoning": "A utility adds sector diversification, with rising MACD momentum and price above its 20-day average, though an RSI of 68.8 and no volume surge limit conviction."
-      },
-      {
-        "action": "BUY",
-        "ticker": "TXG",
-        "conviction": "low",
-        "reasoning": "RSI of 59.6 leaves room before overbought, with rising MACD and price about 4% above its 20-day average, but no volume surge means a smaller position."
-      }
-    ],
+    "trades": [],
     "skip_new_buys": false,
-    "briefing": "Markets slipped slightly, with the NASDAQ down 0.6% and the S&P 500 down 0.1%, which is a normal quiet day rather than a warning sign. We are putting spare cash to work in Amazon, PG&E and 10x Genomics, passing over stocks that have already run up too far, and skipping AES and DoubleVerify because their prices are sitting almost exactly on their 20-day averages. Existing holdings stay in place because no current prices were provided for them, and their automatic stop-loss and profit-target rules still apply.",
+    "briefing": "The market was mixed and neutral today, with the NASDAQ down 0.5% and the S&P 500 up 0.1%. With only $281 in cash, below the $500 level for new buys, and no strong upward market signal, we are holding all 8 positions. Stop-losses and profit targets stay in place to manage risk automatically.",
     "market_education": {
-      "summary_en": "The NASDAQ fell 0.6% while the S&P 500 slipped only 0.1%, so the tech-heavy index lagged the broader market. No news headlines were supplied today, so the cause of the move cannot be confirmed. On the screen, NVIDIA traded below its 20-day average on heavy volume while Amazon held above its own on a volume surge, showing a mixed picture within large technology-related stocks.",
-      "summary_zh": "\u7d0d\u6307\u4e0b\u8dcc0.6%\uff0c\u6a19\u666e500\u6307\u6578\u50c5\u5fae\u8dcc0.1%\uff0c\u53cd\u6620\u79d1\u6280\u80a1\u6bd4\u91cd\u8f03\u9ad8\u7684\u6307\u6578\u8dd1\u8f38\u5927\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u8cc7\u6599\uff0c\u66ab\u6642\u7121\u6cd5\u78ba\u5b9a\u8dcc\u5e02\u6210\u56e0\u3002\u5f9e\u7be9\u9078\u540d\u55ae\u6240\u898b\uff0c\u8f1d\u9054\uff08NVIDIA\uff09\u653e\u91cf\u4e26\u4f4e\u65bc20\u5929\u79fb\u52d5\u5e73\u5747\u7dda\uff0c\u4e9e\u99ac\u905c\u5247\u5728\u6210\u4ea4\u6025\u589e\u4e0b\u4f01\u7a6920\u5929\u7dda\u4e4b\u4e0a\uff0c\u53ef\u898b\u5927\u578b\u79d1\u6280\u76f8\u95dc\u80a1\u8d70\u52e2\u5404\u7570\u3002",
+      "summary_en": "The NASDAQ fell 0.5% while the S&P 500 edged up 0.1%, so the technology-heavy index lagged the broader market. No news headlines were provided today, so the specific cause of the move cannot be confirmed. Among the screened stocks, NVDA is below its 20-day average and MRVL and INTC show bearish MACD readings, while AMZN, AES and TXG still show bullish momentum, which points to a mixed picture.",
+      "summary_zh": "\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.5%\uff0c\u6a19\u666e500\u6307\u6578\u5247\u5fae\u53470.1%\uff0c\u79d1\u6280\u80a1\u6bd4\u91cd\u8f03\u9ad8\u7684\u7d0d\u6307\u8dd1\u8f38\u5927\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u6d88\u606f\uff0c\u672a\u80fd\u78ba\u8a8d\u5e02\u6cc1\u8b8a\u52d5\u7684\u5177\u9ad4\u539f\u56e0\u3002\u5f9e\u7be9\u9078\u540d\u55ae\u770b\uff0cNVDA\u5931\u5b8820\u65e5\u7dda\uff0cMRVL\u53caINTC\u7684MACD\u5448\u6de1\u53cb\u8a0a\u865f\uff0c\u4f46AMZN\u3001AES\u53caTXG\u4ecd\u7dad\u6301\u5411\u597d\u52d5\u80fd\uff0c\u53cd\u6620\u500b\u80a1\u8d70\u52e2\u5206\u5316\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Volume Confirmation",
-      "explanation_en": "Volume is the number of shares traded, and a price trend is usually more convincing when volume is unusually high. Today Amazon had positive trend signals plus volume more than 1.5 times its 20-day average, so it got our highest conviction. High volume can also accompany weakness, as with NVIDIA today, so it should always be read together with price direction.",
-      "explanation_zh": "\u6210\u4ea4\u91cf\u662f\u6307\u80a1\u4efd\u7684\u8cb7\u8ce3\u6578\u91cf\uff0c\u7576\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u50f9\u683c\u8d70\u52e2\u901a\u5e38\u8f03\u5177\u8aaa\u670d\u529b\u3002\u4eca\u65e5\u4e9e\u99ac\u905c\u9664\u6280\u8853\u8a0a\u865f\u5411\u597d\u5916\uff0c\u6210\u4ea4\u91cf\u66f4\u8d85\u904e20\u5929\u5e73\u5747\u76841.5\u500d\uff0c\u56e0\u6b64\u7372\u5f97\u6211\u5011\u6700\u9ad8\u7684\u4fe1\u5fc3\u8a55\u7d1a\u3002\u4e0d\u904e\uff0c\u653e\u91cf\u4ea6\u53ef\u4f34\u96a8\u5f31\u52e2\uff0c\u4f8b\u5982\u4eca\u65e5\u7684\u8f1d\u9054\uff0c\u6240\u4ee5\u5fc5\u9808\u7d50\u5408\u80a1\u50f9\u65b9\u5411\u4e00\u4f75\u5224\u65b7\u3002"
+      "term": "Market Divergence",
+      "explanation_en": "Market divergence happens when major indexes move in different directions, as when the NASDAQ fell 0.5% today while the S&P 500 rose 0.1%. Because the indexes hold different mixes of companies, one can weaken while another holds steady. Mixed signals like this give no clear market direction, so waiting for a stronger signal can be sensible.",
+      "explanation_zh": "\u5e02\u5834\u80cc\u99b3\u662f\u6307\u4e3b\u8981\u6307\u6578\u8d70\u52e2\u4e0d\u4e00\uff0c\u4f8b\u5982\u4eca\u65e5\u7d0d\u6307\u8dcc0.5%\uff0c\u6a19\u666e500\u6307\u6578\u537b\u53470.1%\u3002\u7531\u65bc\u5404\u6307\u6578\u7684\u6210\u5206\u80a1\u7d44\u5408\u4e0d\u540c\uff0c\u5176\u4e2d\u4e00\u500b\u8f49\u5f31\u6642\uff0c\u53e6\u4e00\u500b\u4ecd\u53ef\u80fd\u4f01\u7a69\u3002\u9019\u985e\u597d\u6de1\u8a0a\u865f\u4e26\u5b58\u7684\u5e02\u6cc1\u65b9\u5411\u672a\u660e\uff0c\u6295\u8cc7\u8005\u53ef\u8003\u616e\u5148\u89c0\u671b\uff0c\u5f85\u8a0a\u865f\u66f4\u6e05\u6670\u624d\u90e8\u7f72\u3002"
     }
   }
 }
