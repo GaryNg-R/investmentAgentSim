@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "briefing": "The market was mixed, with the NASDAQ down 0.3% and the S&P 500 up 0.2%, and cash of $281 is below the $500 level for new buys, so we made no trades and left the stop-losses and profit targets in place. TXG is about 2.8% above our cost and still has strong momentum; ELVN and LYCA are the top watchlist names if cash frees up on a stronger day. The reported $15,357 total nearly equals cash plus the purchase cost of our holdings, so it may not reflect current prices and should be checked.",
+  "briefing": "The market was mixed today, with the NASDAQ down 0.4% and the S&P 500 up 0.1%. With only $281 in cash, below the $500 level for filling open slots, we made no new buys. We are holding all 8 positions and letting the automatic stop-losses and profit targets manage exits.",
   "daily_lesson": {
-    "term": "Market Divergence",
-    "explanation_en": "Market divergence happens when major indexes move in different directions, as today when the NASDAQ fell 0.3% while the S&P 500 rose 0.2%. The NASDAQ is more heavily weighted toward technology, so a gap can appear when tech stocks perform differently from the wider market. A small one-day gap is usually a weak signal, so it is not a reason to trade by itself.",
-    "explanation_zh": "市場背馳是指主要指數走勢不一，例如今日納指跌0.3%，標普500指數卻升0.2%。納指的科技股比重較高，當科技股與整體大市表現不同，兩者便可能出現差距。單日的輕微分歧通常只是較弱的訊號，不足以單獨作為買賣理由。"
+    "term": "Dry Powder",
+    "explanation_en": "Dry powder is cash an investor keeps available to buy when a good opportunity appears. Today the portfolio had only $281 left and the market gave no clear direction, so we kept it rather than forcing a small purchase. Holding too little cash limits your choices, while holding too much can mean missing out on gains.",
+    "explanation_zh": "「備用資金」（Dry Powder）是指投資者預留的現金，以便在良機出現時入市。今日組合僅餘281美元現金，加上大市方向未明，因此我們選擇保留資金，而非勉強作小額買入。現金過少會限制操作空間，過多則可能錯失升幅，關鍵在於取得平衡。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ slipped 0.3% while the S&P 500 rose 0.2%, a small split that left the overall market neutral. No news headlines were supplied today, so the cause of the move cannot be confirmed. In our screened list, NVDA was slightly below its 20-day average on heavy volume while AMZN and MRVL stayed above theirs, so large technology-related names were mixed.",
-    "summary_zh": "納斯達克指數微跌0.3%，標普500指數則小升0.2%，兩者走勢輕微分歧，大市整體中性。由於今日未獲提供任何新聞標題，暫時無法確認市況變動的原因。在篩選名單中，NVDA放量並略低於20天平均線，AMZN與MRVL則企穩於20天線之上，反映大型科技相關股份表現個別發展。",
+    "summary_en": "The NASDAQ slipped 0.4% while the S&P 500 edged up 0.1%, so the tech-heavy index lagged the broader market. No news headlines were provided today, so the specific cause of the move cannot be confirmed. Within the screened list, NVDA sat slightly below its 20-day average and INTC and MRVL had bearish MACD readings, which shows softer momentum in some chip stocks but does not prove why the index fell.",
+    "summary_zh": "納指今日下跌0.4%，標普500指數則微升0.1%，反映科技股比重較高的納指表現落後大市。由於今日未有提供新聞資料，現階段無法確認市況變動的具體原因。從篩選名單所見，NVDA略低於20天平均線，INTC及MRVL的MACD亦呈偏淡訊號，顯示部分晶片股動能轉弱，但不足以證明這是拖累指數的主因。",
     "sources": []
   },
   "trades": [],
