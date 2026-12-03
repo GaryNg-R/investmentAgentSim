@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "briefing": "It was a quiet day: the NASDAQ rose 0.5% and the S&P 500 barely moved at +0.1%. Cash is only $281, below the $500 minimum for a new position, so I held all 8 positions and left the 2 open slots empty. Most screened stocks also look stretched, with RSI above 70, so waiting for a pullback or a clear risk-on day suits our past lessons better than forcing a buy.",
+  "briefing": "Markets were flat today: the NASDAQ rose 0.1% and the S&P 500 slipped 0.1%, with no clear direction. We have only $281 in cash, which is under the $500 minimum for a new buy, so we are holding all 8 positions and letting the automatic stop-loss and profit-target rules do their work. Strong candidates like RBRK, LSCC and OKTA are on the watchlist for the next clear risk-on day.",
   "daily_lesson": {
-    "term": "Overbought (RSI)",
-    "explanation_en": "RSI (Relative Strength Index) is a score from 0 to 100 that shows how fast and how far a stock has risen or fallen recently. A reading above 70 is called 'overbought': the stock has run up quickly and often pauses or pulls back. Many of today's candidates have RSI above 80, so buying them now means paying a stretched price, and waiting for a cool-off is often the better trade.",
-    "explanation_zh": "相對強弱指數（RSI）是一個介乎0至100的指標，用以衡量股價近期升跌的速度與幅度。當RSI高於70，即屬「超買」，代表股價短期升得太急，往往會出現整固或回調。今日不少候選股份的RSI已超過80，此時追入等同以偏高價格買貨，耐心等待回落再部署，通常是較穩健的做法。"
+    "term": "Dry Powder",
+    "explanation_en": "Dry powder is cash an investor keeps on hand so they can buy when a good opportunity comes. On a flat, directionless day like today, holding that cash instead of forcing a trade means you can buy with conviction when the market shows clear strength. Patience counts as a strategy too, because not every day calls for a trade.",
+    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者預留在手、隨時可以入市的現金。在今日這種大市橫行、方向不明的交易日，與其勉強入貨，不如保留現金，待市場出現明確的強勢訊號時才果斷出擊。耐心本身亦是一種策略，並非每個交易日都需要出手。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted slightly higher today, with tech doing a little better than the broader market: the NASDAQ rose 0.5% and the S&P 500 rose 0.1%. Strength was concentrated in software and cybersecurity names. Several of them, including PANW, ZS, CRWD, FTNT and NET, are trading well above their 20-day averages with very high RSI readings, which suggests buying has been heavy and may cool off. No news headlines were provided for today's session, so no specific news event can be named as the cause of today's move.",
-    "summary_zh": "美股今日窄幅偏好，科技股表現略勝大市：納斯達克指數上升0.5%，標普500指數則僅微升0.1%。升勢主要集中於軟件及網絡安全板塊，PANW、ZS、CRWD、FTNT及NET等股份均遠高於20日平均線，RSI亦處於極高水平，反映資金追捧過度，短線或有降溫壓力。由於今日未有提供相關新聞標題，暫未能將市況變動歸因於特定消息。",
+    "summary_en": "Major indexes barely moved today, with the NASDAQ up 0.1% and the S&P 500 down 0.1%, which points to a consolidation day rather than a decisive move either way. Momentum is still concentrated in cybersecurity and software names such as PANW, CRWD, ZS and NET, but most of them now have RSI readings above 80, a sign they are overbought and may pause. No news headlines were provided for today's session, so this read is based only on price and technical data rather than any specific catalyst.",
+    "summary_zh": "主要指數今日窄幅上落，納指微升0.1%，標普500則微跌0.1%，大市明顯處於整固格局，未見明確方向。資金仍集中於網絡安全及軟件股，PANW、CRWD、ZS及NET等走勢強勁，惟多隻個股RSI已升穿80，技術上處於超買區，短線或需喘息。由於今日未有提供相關新聞標題，以上分析僅基於價格及技術指標，並無引述特定消息催化因素。",
     "sources": []
   },
   "trades": [],
