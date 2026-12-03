@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "briefing": "Markets were flat today: the S&P 500 was unchanged and the NASDAQ slipped 0.4%, a neutral day with no clear direction. Cash is only $281, below the $500 buy threshold, so we are holding all 8 positions and saving the cash for a stronger risk-on day. ELVN and AES, which scored 100 on all momentum signals, stay on the watchlist as the first buys once cash and market conditions allow.",
+  "daily_lesson": {
+    "term": "Dry Powder",
+    "explanation_en": "Dry powder is the cash an investor keeps on hand, ready to buy when a good opportunity comes up. On a flat, directionless day it often makes sense to hold that cash instead of forcing a trade. You can then use it on a day when the market and the signals clearly line up.",
+    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者手上預留、隨時可以出擊的現金。在大市窄幅上落、方向未明的日子，與其勉強入市，不如按兵不動，保留現金。待大市氣氛轉強、技術訊號明確時才出手，往往能取得更佳的風險回報。"
+  },
+  "market_education": {
+    "summary_en": "Today's input contained no news headlines, so we cannot tie the move to any specific event. The S&P 500 finished flat and the NASDAQ dipped 0.4%, which points to mild profit-taking in tech rather than a broad sell-off. Momentum stayed strong in some names, with several screened stocks showing volume surges, even though the overall indexes went nowhere.",
+    "summary_zh": "今日的資料中沒有新聞標題，因此無法將大市走勢歸因於特定消息。標普500指數收市持平，納斯達克指數則微跌0.4%，看來是科技股輕微獲利回吐，而非全面拋售。雖然大市指數原地踏步，但個股動能依然分化，篩選名單中有多隻股份錄得成交量急增。",
+    "sources": []
+  },
+  "trades": [],
+  "outcomes": {
+    "total_value": 15357.43507528305,
+    "cash": 281.0025267601013,
+    "pnl_dollar": 5357.4350752830505,
+    "pnl_pct": 53.574350752830505,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "MU",
+        "shares": 2.0,
+        "avg_cost": 685.75
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      }
+    ]
+  }
+}
