@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "briefing": "Markets were flat today: NASDAQ rose 0.3% and the S&P 500 rose 0.1%. We have two open slots, but only $281 in cash, which is below the $500 needed to open a position. Following our lesson about not forcing buys on neutral days, we are holding all eight positions and letting the automatic stop-losses and profit targets do their job. Strong candidates like LYCA and SAIC, which show all four buy signals, stay on the watchlist for a clear risk-on day or for when cash frees up.",
+  "briefing": "Markets were flat today: the NASDAQ rose 0.3% and the S&P 500 rose 0.1%, so there was no clear direction. The portfolio has only $281 in cash, which is below the $500 minimum for a new buy, so I am holding all 8 positions and leaving the 2 open slots empty. LYCA and SAIC each score 95 and pass all four buy checks, so they are first in line when cash frees up or the market turns clearly positive.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the small loss in returns that comes from holding cash instead of investing it. With only $281 idle out of about $15,357, our cash drag is tiny (under 2% of the portfolio). Forcing a trade on a directionless day just to put that cash to work would usually add more risk than it's worth.",
-    "explanation_zh": "「現金拖累」是指投資組合因持有閒置現金而未有投入市場，令整體回報略為受損。目前約15,357美元的組合中只有281美元現金，佔比不足2%，拖累影響輕微。在方向未明的市況下，若單純為了動用這筆資金而勉強入市，所承受的風險往往大於潛在得益。"
+    "term": "Dry Powder",
+    "explanation_en": "Dry powder is cash an investor keeps on hand so they can buy when a good opportunity appears. Today the portfolio's cash was too small for a sensible new position and the market had no clear direction, so keeping the cash was the disciplined choice. Patient investors save their dry powder for days when the market is clearly positive and they feel more confident.",
+    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者預留的現金，以便在出現良好機會時隨時入市。今日組合可用現金不足以建立合理倉位，加上大市方向未明，保留現金正是有紀律的做法。耐心的投資者會把這些資金留待市場明確轉強、勝算較高時才出手。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted slightly higher, with the NASDAQ up 0.3% and the S&P 500 up 0.1%, in a quiet session without a clear direction. No specific news headlines were available today, so we cannot point to one event behind the move. Underneath the calm surface, cybersecurity names like ZS, CRWD, PANW and FTNT, along with quantum computing names like IONQ and RGTI, pushed into overbought territory, which suggests money is moving between sectors rather than into or out of the market as a whole.",
-    "summary_zh": "美股今日窄幅偏好，納斯達克指數上升0.3%，標普500指數微升0.1%，整體交投缺乏明確方向。今日未有具體新聞頭條可供引用，因此難以將市場走勢歸因於單一事件。不過大市平靜之下，網絡安全股如ZS、CRWD、PANW及FTNT，以及量子運算股如IONQ和RGTI均已升至超買區域，反映資金主要在板塊之間輪動，而非整體流入或流出股市。",
+    "summary_en": "US stocks barely moved today: the NASDAQ gained 0.3% and the S&P 500 gained 0.1%. No headlines were provided today, so this move can't be tied to any specific news. Small gains on both indexes usually mean investors are waiting for the next big piece of economic news before committing.",
+    "summary_zh": "美股今日窄幅上落，納斯達克指數微升0.3%，標普500指數僅升0.1%。今日未有提供相關新聞資料，因此難以將走勢歸因於特定消息。兩大指數同步小幅上升，通常反映投資者在下一個重要經濟數據公布前傾向觀望，暫未大舉入市。",
     "sources": []
   },
   "trades": [],
