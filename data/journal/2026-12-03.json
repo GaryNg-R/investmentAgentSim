@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "briefing": "Markets were flat today: the NASDAQ rose 0.1% and the S&P 500 slipped 0.1%, with no clear direction. We have only $281 in cash, which is under the $500 minimum for a new buy, so we are holding all 8 positions and letting the automatic stop-loss and profit-target rules do their work. Strong candidates like RBRK, LSCC and OKTA are on the watchlist for the next clear risk-on day.",
+  "briefing": "Markets were flat today: NASDAQ was unchanged and the S&P 500 slipped 0.1%. We have only $281 in cash, which is below the $500 minimum for a new buy, so we are holding all 8 positions and leaving the 2 open slots empty for now. Several candidates (RBRK, NBIS, OKTA, SNDK) look technically strong, but a quiet day is not a reason to force a trade, so we wait for a clear risk-on day or for exits to free up cash.",
   "daily_lesson": {
     "term": "Dry Powder",
-    "explanation_en": "Dry powder is cash an investor keeps on hand so they can buy when a good opportunity comes. On a flat, directionless day like today, holding that cash instead of forcing a trade means you can buy with conviction when the market shows clear strength. Patience counts as a strategy too, because not every day calls for a trade.",
-    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者預留在手、隨時可以入市的現金。在今日這種大市橫行、方向不明的交易日，與其勉強入貨，不如保留現金，待市場出現明確的強勢訊號時才果斷出擊。耐心本身亦是一種策略，並非每個交易日都需要出手。"
+    "explanation_en": "Dry powder is cash an investor keeps on hand, ready to use when a good opportunity comes along. We hold some back on flat, directionless days so we can buy with conviction on a strong risk-on day, instead of spreading money thinly when the setup is weak. Holding is a deliberate choice, not a missed opportunity.",
+    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者手上預留、隨時可以動用的現金，用來把握合適的入市時機。在大市方向不明的日子，我們刻意保留資金，等到市場明顯轉向風險偏好時才果斷出手，避免在形勢一般時零碎分散投入。按兵不動本身就是一種策略，而不是錯失機會。"
   },
   "market_education": {
-    "summary_en": "Major indexes barely moved today, with the NASDAQ up 0.1% and the S&P 500 down 0.1%, which points to a consolidation day rather than a decisive move either way. Momentum is still concentrated in cybersecurity and software names such as PANW, CRWD, ZS and NET, but most of them now have RSI readings above 80, a sign they are overbought and may pause. No news headlines were provided for today's session, so this read is based only on price and technical data rather than any specific catalyst.",
-    "summary_zh": "主要指數今日窄幅上落，納指微升0.1%，標普500則微跌0.1%，大市明顯處於整固格局，未見明確方向。資金仍集中於網絡安全及軟件股，PANW、CRWD、ZS及NET等走勢強勁，惟多隻個股RSI已升穿80，技術上處於超買區，短線或需喘息。由於今日未有提供相關新聞標題，以上分析僅基於價格及技術指標，並無引述特定消息催化因素。",
+    "summary_en": "Major US indexes barely moved today: the NASDAQ was unchanged and the S&P 500 dipped 0.1%, so buyers and sellers were roughly balanced. No news headlines came with today's data, so we cannot tie the flat session to a specific event. Days like this often mean traders are waiting for the next catalyst, such as economic data or central bank commentary.",
+    "summary_zh": "美股主要指數今日窄幅橫行，納斯達克指數收平，標普500指數微跌0.1%，反映買賣雙方力量大致均衡。由於今日資料未附相關新聞標題，暫時難以將大市靠穩歸因於個別消息。這類淡靜的交易日，往往代表市場正在觀望下一個催化因素，例如經濟數據公布或央行官員表態。",
     "sources": []
   },
   "trades": [],
