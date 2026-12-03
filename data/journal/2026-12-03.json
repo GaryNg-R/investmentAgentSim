@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "briefing": "Markets were flat today: the S&P 500 was unchanged and the NASDAQ slipped 0.4%, a neutral day with no clear direction. Cash is only $281, below the $500 buy threshold, so we are holding all 8 positions and saving the cash for a stronger risk-on day. ELVN and AES, which scored 100 on all momentum signals, stay on the watchlist as the first buys once cash and market conditions allow.",
+  "briefing": "Stocks dipped slightly today. The NASDAQ fell 0.2% and the S&P 500 fell 0.4%, so it was a neutral day without a clear direction. We have only $281 in cash, which is below the $500 minimum for a new buy, so we are holding all 8 positions and saving cash for a stronger day. MU is up about 9% from our buy price and is getting close to its +12% profit target. Most of today's top-scoring stocks are overbought, so we have even less reason to chase them now.",
   "daily_lesson": {
-    "term": "Dry Powder",
-    "explanation_en": "Dry powder is the cash an investor keeps on hand, ready to buy when a good opportunity comes up. On a flat, directionless day it often makes sense to hold that cash instead of forcing a trade. You can then use it on a day when the market and the signals clearly line up.",
-    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者手上預留、隨時可以出擊的現金。在大市窄幅上落、方向未明的日子，與其勉強入市，不如按兵不動，保留現金。待大市氣氛轉強、技術訊號明確時才出手，往往能取得更佳的風險回報。"
+    "term": "Overbought (RSI above 70)",
+    "explanation_en": "RSI (Relative Strength Index) is a gauge from 0 to 100 that shows how fast and how far a stock's price has moved recently. A reading above 70 is called overbought: the stock has climbed so quickly that buyers may be running out of steam, and a pullback becomes more likely. Today many top-scoring stocks had RSI readings above 80, so buying them now would mean paying a high price after a big run-up.",
+    "explanation_zh": "相對強弱指數（RSI）是一項介乎0至100的技術指標，用來衡量股價近期升跌的速度與幅度。當RSI高於70，即屬「超買」，代表股價短期升勢過急，買盤或已見疲態，回吐風險隨之上升。今日不少高評分股份的RSI已高於80，此時入市等同於在大幅急升後高位追貨，風險回報並不吸引。"
   },
   "market_education": {
-    "summary_en": "Today's input contained no news headlines, so we cannot tie the move to any specific event. The S&P 500 finished flat and the NASDAQ dipped 0.4%, which points to mild profit-taking in tech rather than a broad sell-off. Momentum stayed strong in some names, with several screened stocks showing volume surges, even though the overall indexes went nowhere.",
-    "summary_zh": "今日的資料中沒有新聞標題，因此無法將大市走勢歸因於特定消息。標普500指數收市持平，納斯達克指數則微跌0.4%，看來是科技股輕微獲利回吐，而非全面拋售。雖然大市指數原地踏步，但個股動能依然分化，篩選名單中有多隻股份錄得成交量急增。",
+    "summary_en": "Major indexes ended slightly lower, with the S&P 500 down 0.4% and the NASDAQ down 0.2%. That looks like a quiet pause, not a broad sell-off. No news headlines were provided today, so we can't tie the move to a specific event. Under the surface, investors kept buying cybersecurity and networking stocks such as PANW, ZS, CRWD, FTNT and NET, which pushed many of them into overbought territory. At the same time, crypto-linked names like COIN, MSTR and CRCL kept falling, which shows money moving out of speculative assets.",
+    "summary_zh": "美股主要指數今日小幅收低，標普500指數跌0.4%，納斯達克指數跌0.2%，整體屬於整固格局，未見全面拋售。由於今日未有相關新聞資料，暫時無法將走勢歸因於單一事件。板塊方面，資金持續追捧網絡安全及網絡基建股，PANW、ZS、CRWD、FTNT及NET等相對強弱指數普遍升穿超買水平；反觀COIN、MSTR及CRCL等加密貨幣概念股則持續受壓，反映資金正撤出高投機性資產。",
     "sources": []
   },
   "trades": [],
