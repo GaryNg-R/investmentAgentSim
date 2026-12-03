@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "briefing": "Stocks dipped slightly today. The NASDAQ fell 0.2% and the S&P 500 fell 0.4%, so it was a neutral day without a clear direction. We have only $281 in cash, which is below the $500 minimum for a new buy, so we are holding all 8 positions and saving cash for a stronger day. MU is up about 9% from our buy price and is getting close to its +12% profit target. Most of today's top-scoring stocks are overbought, so we have even less reason to chase them now.",
+  "briefing": "The market was flat to mixed today: the NASDAQ rose 0.2% and the S&P 500 fell 0.3%. With only $281 in cash, below the $500 buy threshold, and no clear risk-on signal, I made no trades. All 8 positions stay open, and their automatic stop-loss and profit-target rules stay in place. Many of the top candidates are overbought (RSI above 85), so this is a poor time to chase them; I'm keeping the cash ready for a stronger setup.",
   "daily_lesson": {
     "term": "Overbought (RSI above 70)",
-    "explanation_en": "RSI (Relative Strength Index) is a gauge from 0 to 100 that shows how fast and how far a stock's price has moved recently. A reading above 70 is called overbought: the stock has climbed so quickly that buyers may be running out of steam, and a pullback becomes more likely. Today many top-scoring stocks had RSI readings above 80, so buying them now would mean paying a high price after a big run-up.",
-    "explanation_zh": "相對強弱指數（RSI）是一項介乎0至100的技術指標，用來衡量股價近期升跌的速度與幅度。當RSI高於70，即屬「超買」，代表股價短期升勢過急，買盤或已見疲態，回吐風險隨之上升。今日不少高評分股份的RSI已高於80，此時入市等同於在大幅急升後高位追貨，風險回報並不吸引。"
+    "explanation_en": "The Relative Strength Index (RSI) measures how fast a stock's price has been rising or falling, on a scale from 0 to 100. A reading above 70 means the stock is 'overbought': it has gone up so fast that buyers may be running out of steam, and a pause or drop is more likely. Today many top-scoring stocks had RSI readings above 85, so buying them now would mean chasing a move that may already be stretched.",
+    "explanation_zh": "相對強弱指數（RSI）以0至100衡量股價升跌的速度。當RSI高於70，代表股票處於「超買」狀態，即升勢過急，買盤可能後繼乏力，出現整固或回調的機會隨之增加。今日多隻高分股份的RSI超過85，此時入市等同追高，風險回報並不吸引。"
   },
   "market_education": {
-    "summary_en": "Major indexes ended slightly lower, with the S&P 500 down 0.4% and the NASDAQ down 0.2%. That looks like a quiet pause, not a broad sell-off. No news headlines were provided today, so we can't tie the move to a specific event. Under the surface, investors kept buying cybersecurity and networking stocks such as PANW, ZS, CRWD, FTNT and NET, which pushed many of them into overbought territory. At the same time, crypto-linked names like COIN, MSTR and CRCL kept falling, which shows money moving out of speculative assets.",
-    "summary_zh": "美股主要指數今日小幅收低，標普500指數跌0.4%，納斯達克指數跌0.2%，整體屬於整固格局，未見全面拋售。由於今日未有相關新聞資料，暫時無法將走勢歸因於單一事件。板塊方面，資金持續追捧網絡安全及網絡基建股，PANW、ZS、CRWD、FTNT及NET等相對強弱指數普遍升穿超買水平；反觀COIN、MSTR及CRCL等加密貨幣概念股則持續受壓，反映資金正撤出高投機性資產。",
+    "summary_en": "No news headlines were provided today, so this explanation uses only price and technical data. Tech-heavy stocks edged higher (NASDAQ +0.2%) while the broader S&P 500 slipped 0.3%, which suggests investors are rotating between sectors rather than all buying or all selling. Cybersecurity and quantum-computing names on the screen (PANW, ZS, CRWD, FTNT, IONQ, RGTI, QBTS) have run up sharply, with RSI readings in the mid-to-high 80s, which often comes before a pause or pullback.",
+    "summary_zh": "今日未有新聞資料提供，以下分析僅根據價格及技術指標。科技股為主的納指微升0.2%，而標普500則回落0.3%，反映資金在不同板塊之間輪動，而非整體同步買入或沽出。篩選名單中的網絡安全及量子運算股（PANW、ZS、CRWD、FTNT、IONQ、RGTI、QBTS）近期急升，RSI普遍處於85以上的超買區，短期出現整固或回調的機會較高。",
     "sources": []
   },
   "trades": [],
