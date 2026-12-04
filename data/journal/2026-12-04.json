@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "briefing": "Stocks fell broadly today. The NASDAQ dropped 2.4% and the S&P 500 fell 1.4%, so the screener returned no buy candidates. We are making no trades: cash is only $281, which is below the $500 buy threshold. The automatic stop-losses and profit targets still protect our 8 open positions, and we will look to put cash to work on the next clear risk-on day.",
+  "briefing": "It was a risk-off day: the NASDAQ fell 2.4% and the S&P 500 fell 1.5%. The screener returned no candidates and cash is only $281, so no new buys were possible or advisable. All 8 positions are held as they are, and the automatic stop-losses and profit targets will handle exits.",
   "daily_lesson": {
     "term": "Risk-Off",
-    "explanation_en": "A risk-off day is when investors get nervous and sell riskier assets like tech and growth stocks, often moving money into safer places such as cash or bonds. On these days, buying new stocks often means catching a falling knife. Many disciplined investors wait on the sidelines until the selling calms down.",
-    "explanation_zh": "「避險情緒」（Risk-Off）指投資者信心轉弱，紛紛沽售科技股、成長股等高風險資產，並將資金轉往現金或債券等較安全的避風港。在這類日子貿然入市，往往有「接飛刀」的風險。因此不少紀律嚴謹的投資者會選擇先行觀望，待沽壓緩和後再部署。"
+    "explanation_en": "Risk-off is when investors get nervous and move money out of riskier assets like growth stocks and into safer places like cash or bonds. On these days most stocks fall together, so buying new positions is riskier than usual. Disciplined investors often stop new buys and let their existing stop-losses protect them.",
+    "explanation_zh": "「避險情緒」(Risk-Off)是指投資者轉趨審慎，將資金撤出成長股等高風險資產，轉投現金或債券等較穩陣的資產。在這種市況下，大部分股票往往同步下跌，此時建立新倉位的風險會比平時高。有紀律的投資者通常會暫停買入，由現有的止蝕機制保護持倉。"
   },
   "market_education": {
-    "summary_en": "Stocks sold off across the board today, and tech-heavy names fell hardest: the NASDAQ dropped 2.4% while the S&P 500 lost 1.4%. When growth and tech stocks fall more than the wider market, investors are usually cutting risk and moving toward safer assets. No news headlines came with today's data, so we can't name a specific cause and are reporting only the price moves.",
-    "summary_zh": "今日美股全面受壓，科技股跌幅尤其明顯：納斯達克指數下挫2.4%，標普500指數則回落1.4%。科技及成長股跌幅明顯大於大市，通常反映資金正在降低風險、轉向較穩健的資產。由於今日未有相關新聞資料，暫時無法確定觸發沽壓的具體消息，以上僅就指數走勢作出說明。",
+    "summary_en": "US stocks sold off broadly today, with the tech-heavy NASDAQ falling 2.4% against 1.5% for the S&P 500. When the NASDAQ drops more than the wider market, investors are usually cutting back on growth and technology stocks. No news headlines were provided for today, so this summary describes only the price action and does not name a specific cause.",
+    "summary_zh": "美股今日全面受壓，以科技股為主的納斯達克指數下挫2.4%，跌幅大於標普500指數的1.5%。納指跌幅大於大市，通常反映資金正撤出成長股及科技股。由於今日未有相關新聞標題可供參考，本摘要只描述價格走勢，不指明具體觸發原因。",
     "sources": []
   },
   "trades": [],
