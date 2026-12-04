@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "briefing": "Markets barely moved today: the NASDAQ rose 0.3% and the S&P 500 rose 0.1%, which is a neutral day. Cash is only $281, below the $500 buying threshold, so I made no new buys. LYCA and SAIC both scored 95 with full four-signal confirmation, but there isn't enough cash to buy either. All 8 positions stay open, and their stop-losses and profit targets will continue to manage exits automatically.",
+  "briefing": "Stocks fell broadly today, with the NASDAQ down 2.1% and the S&P 500 down 1.0%. Tech and growth names led the decline, so the market is in risk-off mode. The screener found no candidates and cash is only $281, so I am holding all 8 positions and leaving the automatic stop-losses and profit targets to manage exits.",
   "daily_lesson": {
-    "term": "Dry Powder (Cash Reserve)",
-    "explanation_en": "Dry powder is cash an investor keeps on hand, ready to use when a good opportunity comes along. Today the portfolio held only $281, which is too little to open a sensibly sized new position, so the right move was to wait. Buying something on a flat day just to put cash to work often leads to weaker entries than waiting for a clearly strong market day.",
-    "explanation_zh": "「乾火藥」是指投資者預留的現金，用來在出現理想機會時隨時入市。今日組合只餘下281美元現金，不足以建立合理規模的新倉位，所以耐心等候才是正確做法。在市況平淡的日子為了用盡現金而勉強入市，入場點往往不及等待明確向好的交易日理想。"
+    "term": "Risk-Off",
+    "explanation_en": "\"Risk-off\" describes a day when investors get nervous and sell riskier assets, such as fast-growing tech stocks, and move toward safer ones. When this happens, a disciplined investor usually stops opening new positions and lets the stop-losses already in place protect existing holdings, rather than trying to buy into a falling market.",
+    "explanation_zh": "「避險模式」（Risk-Off）是指投資者情緒轉趨謹慎，紛紛拋售高增長科技股等風險較高的資產，轉投較穩健的投資。遇上這種市況，有紀律的投資者一般會暫停開新倉，交由已設定的止蝕位保護現有持倉，而不是在跌市中逆勢入市。"
   },
   "market_education": {
-    "summary_en": "Stocks moved only slightly today: the NASDAQ was up 0.3% and the S&P 500 was up 0.1%, showing no clear direction. No news headlines were included in today's data, so this move can't be linked to a specific event. Even so, the strongest names on the screener were in cybersecurity and defense IT (for example ZS, FTNT, SAIC and QLYS), which suggests money is moving between sectors rather than broad buying or selling.",
-    "summary_zh": "今日大市窄幅上落：納斯達克升0.3%，標普500指數僅升0.1%，走勢未見明確方向。今日數據未有附帶新聞標題，因此難以將市況歸因於個別事件。不過篩選結果顯示，網絡安全及國防IT板塊（例如ZS、FTNT、SAIC、QLYS）表現最強，反映資金主要在板塊之間輪動，而非整體大市同步入市或沽售。",
+    "summary_en": "The NASDAQ fell 2.1%, about twice as much as the S&P 500's 1.0% drop, which shows investors were selling higher-risk growth and tech stocks hardest. When the tech-heavy index falls much more than the broader market, it usually means traders are taking profits or moving away from expensive, high-valuation stocks. No news headlines were included in today's data, so I can't link this move to a specific event.",
+    "summary_zh": "納斯達克指數今日下跌2.1%，跌幅約為標普500指數（跌1.0%）的兩倍，反映資金主要從高風險的成長股及科技股撤出。科技股比重較高的指數跌幅明顯大於大市時，通常代表市場正在獲利了結，或者避開估值偏高的板塊。由於今日數據未附帶新聞標題，暫時無法確定是哪一宗事件引發這次下跌。",
     "sources": []
   },
   "trades": [],
