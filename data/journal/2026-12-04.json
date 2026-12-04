@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "briefing": "Markets barely moved today: the NASDAQ rose 0.3% and the S&P 500 rose 0.1%, which is a neutral day. Cash is only $281, below the $500 buying threshold, so I made no new buys. LYCA and SAIC both scored 95 with full four-signal confirmation, but there isn't enough cash to buy either. All 8 positions stay open, and their stop-losses and profit targets will continue to manage exits automatically.",
+  "daily_lesson": {
+    "term": "Dry Powder (Cash Reserve)",
+    "explanation_en": "Dry powder is cash an investor keeps on hand, ready to use when a good opportunity comes along. Today the portfolio held only $281, which is too little to open a sensibly sized new position, so the right move was to wait. Buying something on a flat day just to put cash to work often leads to weaker entries than waiting for a clearly strong market day.",
+    "explanation_zh": "「乾火藥」是指投資者預留的現金，用來在出現理想機會時隨時入市。今日組合只餘下281美元現金，不足以建立合理規模的新倉位，所以耐心等候才是正確做法。在市況平淡的日子為了用盡現金而勉強入市，入場點往往不及等待明確向好的交易日理想。"
+  },
+  "market_education": {
+    "summary_en": "Stocks moved only slightly today: the NASDAQ was up 0.3% and the S&P 500 was up 0.1%, showing no clear direction. No news headlines were included in today's data, so this move can't be linked to a specific event. Even so, the strongest names on the screener were in cybersecurity and defense IT (for example ZS, FTNT, SAIC and QLYS), which suggests money is moving between sectors rather than broad buying or selling.",
+    "summary_zh": "今日大市窄幅上落：納斯達克升0.3%，標普500指數僅升0.1%，走勢未見明確方向。今日數據未有附帶新聞標題，因此難以將市況歸因於個別事件。不過篩選結果顯示，網絡安全及國防IT板塊（例如ZS、FTNT、SAIC、QLYS）表現最強，反映資金主要在板塊之間輪動，而非整體大市同步入市或沽售。",
+    "sources": []
+  },
+  "trades": [],
+  "outcomes": {
+    "total_value": 15357.43507528305,
+    "cash": 281.0025267601013,
+    "pnl_dollar": 5357.4350752830505,
+    "pnl_pct": 53.574350752830505,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "MU",
+        "shares": 2.0,
+        "avg_cost": 685.75
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      }
+    ]
+  }
+}
