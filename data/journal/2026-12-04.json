@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "briefing": "Markets fell broadly today. The NASDAQ dropped 1.8% and the S&P 500 lost 1.0%, so this is a risk-off day. The screener returned no candidates, and with only $281 in cash we are below the $500 buy threshold, so we are making no new buys. All 8 positions stay as they are, and the automatic stop-losses and profit targets will handle exits.",
+  "briefing": "Markets fell broadly today: the NASDAQ dropped 2.3% and the S&P 500 fell 1.4%, and the screener returned no candidates. We are making no trades. Cash is only $281, which is below the $500 buy threshold, and each holding stays protected by its automatic stop-loss (-7%) and profit target (+12%). The portfolio is still up 53.6% overall, and we will wait for a clear risk-on day before using the two open slots.",
   "daily_lesson": {
     "term": "Risk-Off",
-    "explanation_en": "A risk-off day is when investors get nervous and sell riskier assets like growth and tech stocks, often moving into safer holdings instead. On days like this, it is usually smarter to hold what you have and keep cash on hand than to buy into falling prices without a clear signal. Stop-losses protect existing positions if declines go further.",
-    "explanation_zh": "「避險情緒」(Risk-Off) 是指投資者轉趨審慎，拋售成長股、科技股等高風險資產，並把資金轉向較穩健的投資。在這類交易日，與其在缺乏明確訊號下逆市接貨，不如按兵不動、保留現金。若跌勢延續，止蝕機制會自動保護現有持倉。"
+    "explanation_en": "A 'risk-off' day is when investors get nervous and sell riskier assets like growth and tech stocks, usually moving money into safer places. On days like this a disciplined investor avoids opening new positions and lets existing safeguards, such as stop-loss orders, protect the portfolio instead of panic-selling.",
+    "explanation_zh": "「避險模式」（Risk-Off）是指投資者情緒轉趨謹慎，紛紛拋售成長股、科技股等較高風險的資產，並把資金轉往較安全的地方。遇上這類日子，有紀律的投資者會暫停建立新倉，讓止蝕盤等既有的風險控制機制保護組合，而不是恐慌性沽貨。"
   },
   "market_education": {
-    "summary_en": "Stocks sold off today, and technology-heavy names took the biggest hit: the NASDAQ fell 1.8% while the broader S&P 500 fell 1.0%. When the NASDAQ drops harder than the S&P 500, investors are usually pulling money out of higher-growth, higher-valuation stocks and moving toward safer positions. No specific news headlines were provided today, so this explanation is based only on index performance rather than a particular catalyst.",
-    "summary_zh": "今日美股全面回落，科技股跌幅尤其明顯：納斯達克指數下跌1.8%，標普500指數則下跌1.0%。納指跌幅大於標普，通常代表資金正從估值較高的成長股撤出，市場轉趨避險。由於今日未有具體新聞標題可供引用，以上分析僅根據指數表現，而非單一消息觸發。",
+    "summary_en": "US stocks sold off today: the tech-heavy NASDAQ fell 2.3% and the broader S&P 500 dropped 1.4%. The NASDAQ fell further than the S&P 500, which suggests investors pulled money out of growth and technology stocks and moved toward safer assets. No news headlines came with today's data, so we can't name a specific cause, and we treat this as a general risk-off move rather than a reaction to one event.",
+    "summary_zh": "美股今日全面回吐，科技股比重較高的納斯達克指數下跌2.3%，標普500指數亦跌1.4%。納指跌幅明顯大於標普，反映資金從成長股及科技股撤出，轉投較穩健的資產，市場避險情緒升溫。由於今日數據並未附帶相關新聞，暫難確定觸發拋售的單一因素，宜視為整體風險偏好下降，而非針對個別事件的反應。",
     "sources": []
   },
   "trades": [],
