@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-16",
+  "briefing": "Stocks rose broadly today: the NASDAQ gained 1.5% and the S&P 500 gained 1.2%, with chip and hardware stocks leading. We are selling our whole TXG position because it is well past the 12% profit target and looks overheated. We are putting the money into Twist Bioscience (TWST), which has strong momentum on every signal we track and spreads our risk beyond chip stocks. The second open slot stays empty for now because cash is too low to fill it well without selling another holding.",
+  "daily_lesson": {
+    "term": "Profit Target (Taking Profits)",
+    "explanation_en": "A profit target is a price you set in advance where you sell a winning stock to lock in the gain. Without one, a gain on paper can disappear if the stock pulls back. TXG climbed about 19% above our purchase price and looks overheated, so selling now turns that paper gain into real money we can put into a new opportunity.",
+    "explanation_zh": "獲利目標是指投資者預先設定的賣出價位，當股價升至該水平便沽出持倉，鎖定利潤。若沒有預設目標，帳面上的盈利隨時可能因股價回調而蒸發。今日TXG較我們的買入成本上升約19%，技術指標亦顯示超買，因此現在獲利了結，把帳面盈利轉為實際回報，並將資金調配至新的投資機會。"
+  },
+  "market_education": {
+    "summary_en": "US stocks rose on a broad risk-on day: the NASDAQ gained 1.5% and the S&P 500 gained 1.2%. Our screener shows the strength was concentrated in semiconductors, memory and storage (ENTG, SITM, STX, WDC, SNDK), and many of these stocks traded on above-average volume, which suggests large institutions were buying. No news headlines came with today's data, so this explanation is based only on price and volume, not on a specific news event.",
+    "summary_zh": "美股今日普遍造好，市場風險胃納明顯回升：納斯達克指數升1.5%，標普500指數升1.2%。從篩選數據可見，升勢主要集中在半導體、記憶體及儲存概念股，如ENTG、SITM、STX、WDC及SNDK，其中不少個股成交量高於平均水平，顯示有大型機構資金入市。由於今日數據未附帶相關新聞標題，以上分析僅基於股價及成交量走勢，並未對應特定新聞事件。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "SELL",
+      "ticker": "TXG",
+      "shares": 17,
+      "reasoning": "TXG is about 18.7% above our average cost, past the +12% profit target, and its RSI of 79 is overbought, so we sell to lock in the gain before a likely pullback."
+    },
+    {
+      "action": "BUY",
+      "ticker": "TWST",
+      "conviction": "high",
+      "reasoning": "TWST has all four confirmation signals (RSI 68.9 under 70, a bullish MACD crossover with a rising histogram, price above the 20-day average, and a volume surge), and it spreads risk beyond our heavy semiconductor exposure."
+    }
+  ],
+  "outcomes": {
+    "total_value": 15357.43507528305,
+    "cash": 281.0025267601013,
+    "pnl_dollar": 5357.4350752830505,
+    "pnl_pct": 53.574350752830505,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "MU",
+        "shares": 2.0,
+        "avg_cost": 685.75
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      }
+    ]
+  }
+}
