@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "briefing": "Stocks rallied hard today: the NASDAQ rose 3.6% and the S&P 500 rose 2.7%. The portfolio is already almost fully invested, with only $51.58 in cash. That is well below the $500 minimum for a new buy, so we are holding all 8 positions. We are not selling holdings to chase new names like NVTS. Our current positions should benefit from the rally, and the automatic +12% profit targets and -7% stop-losses stay in place.",
+  "briefing": "Stocks rallied hard today: the NASDAQ rose 3.8% and the S&P 500 rose 2.9%, a clear risk-on day. The portfolio is almost fully invested, with only $51.58 in cash. That is well below the $500 needed for a new buy, so the 2 open slots stay empty today. All 8 positions are held and left to their automatic profit targets and stop-losses. ASTS is still a top-scoring candidate and is only slightly below its average cost, so keeping it fits the strategy.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "A 'risk-on' day is when investors feel confident and move money into riskier assets like growth stocks, chip makers and crypto-linked companies, so those stocks rise faster than the overall market. You usually see it when the NASDAQ, which is full of tech companies, rises more than the broader S&P 500, as it did today (+3.6% vs +2.7%). Being already invested before a day like this is how a portfolio captures the gains. Trying to buy after the jump often means paying higher prices.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，資金湧向成長股、晶片股及加密貨幣概念股等較高風險的資產，令這些股份跑贏大市。常見的跡象是以科技股為主的納斯達克升幅大於標普500，正如今日納指升3.6%、標普升2.7%。在這類日子之前已經持倉，才能充分受惠於升勢；若等大升後才追入，往往要付出更高的價錢。"
+    "term": "Fully Invested (Cash Drag vs. Dry Powder)",
+    "explanation_en": "A portfolio is fully invested when almost all of its money is already in stocks and very little cash is left. That works well on big up days like today, because every dollar rises with the market, but it also means you have no spare cash (called 'dry powder') to buy new chances. Investors try to balance the two: too much idle cash holds back returns, which is called cash drag, while too little leaves you no room to act.",
+    "explanation_zh": "「全倉」是指投資組合的資金幾乎已全數投入股票，手上現金所剩無幾。在今日這類大升市中，全倉的好處是每一分錢都能受惠於升勢；但代價是缺乏「彈藥」（後備現金）捕捉新機會。投資者須在兩者之間取得平衡：閒置現金過多會拖累回報，即所謂「現金拖累」；現金過少則令操作缺乏彈性。"
   },
   "market_education": {
-    "summary_en": "US stocks rose sharply across the board today. The NASDAQ gained 3.6% and the S&P 500 gained 2.7%, and the screened list is full of strong momentum signals in semiconductors (MU, NVDA, ARM, CRDO), AI infrastructure (NBIS, CRWV, APLD, IREN) and crypto-linked stocks (CIFR, GLXY, BMNR, MSTR). No news headlines came with today's data, so we can't name a specific cause, but this pattern fits investors shifting into growth and higher-risk sectors. Many leaders now have RSI readings above 70, which means part of the move may be stretched in the short term.",
-    "summary_zh": "美股今日全線急升，納斯達克指數漲3.6%，標普500指數漲2.7%。篩選名單中，半導體（MU、NVDA、ARM、CRDO）、AI基建（NBIS、CRWV、APLD、IREN）及加密貨幣相關股（CIFR、GLXY、BMNR、MSTR）普遍出現強勁動能訊號。由於今日數據未附新聞標題，暫時無法確定具體催化因素，但盤面反映資金明顯流向成長股及高風險板塊。不過不少領漲股的RSI已高於70，短線或有過熱跡象，需留意回吐風險。",
+    "summary_en": "US stocks rallied broadly today, with the tech-heavy NASDAQ up 3.8% and the S&P 500 up 2.9%. The gains spread widely across semiconductors (MU, NVDA, ARM, INTC), banks and fintech (BAC, SOFI, NU) and crypto-linked miners (IREN, WULF, CIFR), which points to a broad risk-on move rather than one sector driving the market. No news headlines were in today's data, so this explanation comes only from price action and technical signals, and the specific trigger for the rally can't be confirmed.",
+    "summary_zh": "美股今日全面造好，以科技股為主的納指急升3.8%，標普500指數亦漲2.9%。升勢遍及半導體（美光、輝達、ARM、英特爾）、銀行及金融科技股（美銀、SoFi、Nu），以至加密貨幣相關礦企（IREN、WULF、CIFR），屬全面性的風險偏好回升，而非單一板塊獨力推升大市。由於今日數據並未附帶新聞標題，以上分析僅基於價格走勢及技術指標，未能確認觸發升市的具體消息。",
     "sources": []
   },
   "trades": [],
