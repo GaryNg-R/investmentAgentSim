@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-17",
+  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.5% and the S&P 500 up 1.2%, a clear risk-on day. We sold all of TXG to lock in a gain of about 19%, since it is past our +12% profit target and looks overbought. The cash from that sale, plus our idle cash, goes into Entegris (ENTG), which shows all four buy signals. The other positions stay as they are, and one portfolio slot remains open for the next strong setup.",
+  "daily_lesson": {
+    "term": "Profit Target",
+    "explanation_en": "A profit target is a price where you decide in advance to sell a stock and lock in your gain. TXG rose about 19% above what we paid, past our +12% target, so we sold it before a pullback could erase the profit. Setting targets ahead of time stops greed from turning a winning trade into a losing one.",
+    "explanation_zh": "止賺位（Profit Target）是指投資者預先設定的賣出價位，股價一旦觸及便沽出，確保利潤落袋。今次TXG較我們的平均成本上升約19%，已超過預設的12%止賺位，因此我們在股價回調前全數沽出。預先訂立止賺位，可以避免因貪念而令賺錢的交易最終變成虧損。"
+  },
+  "market_education": {
+    "summary_en": "Buyers favored growth and technology stocks today, so the NASDAQ (+1.5%) rose more than the S&P 500 (+1.2%). Semiconductor and data-storage names led the move, and many of them broke above their 20-day averages on heavy volume, a sign that large investors were buying. No news headlines came with today's data, so we can't tie the rally to a specific event and are describing it from price and volume alone.",
+    "summary_zh": "今日資金明顯流向成長及科技股，納斯達克升1.5%，跑贏標普500指數的1.2%。半導體及數據儲存板塊領漲，多隻個股帶量突破20日均線，反映大型投資者正積極入市。由於今日數據並無附帶新聞標題，我們未能將升勢歸因於特定事件，以上分析僅根據價格及成交量作出。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "SELL",
+      "ticker": "TXG",
+      "shares": 17,
+      "reasoning": "TXG is about 18.7% above its $60.37 average cost, past the +12% profit target, and its RSI of 79 is overbought, so this locks in the gain before it can pull back."
+    },
+    {
+      "action": "BUY",
+      "ticker": "ENTG",
+      "conviction": "high",
+      "reasoning": "ENTG shows all four confirmation signals: a MACD bullish crossover with a rising histogram, RSI of 66.5 below overbought, price above its 20-day average and a volume surge, which fits a strong risk-on day."
+    }
+  ],
+  "outcomes": {
+    "total_value": 15357.43507528305,
+    "cash": 281.0025267601013,
+    "pnl_dollar": 5357.4350752830505,
+    "pnl_pct": 53.574350752830505,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "MU",
+        "shares": 2.0,
+        "avg_cost": 685.75
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      }
+    ]
+  }
+}
