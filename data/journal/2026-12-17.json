@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "briefing": "Stocks rallied hard today: the NASDAQ rose 4.1% and the S&P 500 rose 3.1%. The portfolio is fully invested with only $51.58 in cash, so I can't fund a new position even though 2 slots are open. I'm holding all 8 positions and letting the automatic profit targets and stop-losses manage exits, rather than selling a holding just to chase one of today's candidates.",
+  "briefing": "Stocks rallied hard today: the NASDAQ rose 4.1% and the S&P 500 rose 3.2%. The portfolio is up 56.3% overall and almost fully invested. Two position slots are open, but only $51.58 is in cash, which is well below the $500 minimum for a new buy. Selling a strong holding on a big up day just to rotate into another momentum name would add churn without adding conviction, so I'm holding all eight positions and letting the automatic profit targets and stop-losses work.",
   "daily_lesson": {
-    "term": "Fully Invested (Cash Drag vs. Dry Powder)",
-    "explanation_en": "Being fully invested means almost all of your money is already in stocks. On a big up day like today that pays off, because your holdings rise with the market. The trade-off is that you have no spare cash (often called 'dry powder') to buy new opportunities without first selling something you already own.",
-    "explanation_zh": "「滿倉」是指資金幾乎全數投放於股票之中。在今日這類大升市，滿倉的好處是持股可隨大市一同上揚。代價是手上欠缺可動用的現金（俗稱「彈藥」），如要買入新機會，便須先沽出現有持倉。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech stocks, so those assets rise more than the broader market. Today was a clear example: the tech-heavy NASDAQ gained 4.1% while the S&P 500 gained 3.2%. If you are already fully invested on a day like this, you benefit from the rally without having to chase prices higher.",
+    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，願意把資金轉投科技股等較高風險、增長較快的資產，令這類資產跑贏大市。今日正是典型例子：以科技股為主的納指升4.1%，高於標普500的3.2%。如果在這類日子之前已經滿倉，便能直接受惠於升勢，毋須在高位追貨。"
   },
   "market_education": {
-    "summary_en": "US stocks rallied broadly today. The NASDAQ gained 4.1% and the S&P 500 gained 3.1%, with tech and growth names leading. Many semiconductor and AI-infrastructure stocks were among the strongest movers (NVDA, MU, STX, CRDO and ALAB all have RSI above 70), but no news headlines were provided today, so the specific trigger can't be confirmed.",
-    "summary_zh": "美股今日全面大漲，納斯達克指數升4.1%，標普500指數升3.1%，科技及成長股領漲。半導體及AI基建股表現尤其突出，NVDA、MU、STX、CRDO、ALAB等個股的RSI已升至70以上，進入超買區。由於今日未有提供新聞標題，暫時未能確認觸發升市的具體消息。",
+    "summary_en": "Big US companies rallied broadly today. Technology led the way, with the NASDAQ up 4.1% against 3.2% for the S&P 500, which shows investors were willing to take on more risk. Many semiconductor and AI-hardware names (MU, AMD, ARM, MPWR, STX) pushed into overbought territory on heavy trading volume, a sign that large institutions were buying. No news headlines came with today's data, so this explanation is based only on price and volume signals, not on a specific news event.",
+    "summary_zh": "美股今日全面造好，科技股領漲，納指急升4.1%，標普500指數亦升3.2%，市場風險胃納明顯回升。半導體及AI硬件股如美光、AMD、ARM、MPWR及希捷普遍放量上攻，RSI升穿超買水平，反映機構資金積極入市。由於今日數據未附帶相關新聞標題，以上分析僅根據價格及成交量訊號，並非針對個別消息事件。",
     "sources": []
   },
   "trades": [],
