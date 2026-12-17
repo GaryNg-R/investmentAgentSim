@@ -1,38 +1,19 @@
 {
-  "saved_at": "2026-12-17T15:00:45.736946+00:00",
+  "saved_at": "2026-12-17T16:00:42.383949+00:00",
   "market_direction": "risk_on",
   "decisions": {
-    "trades": [
-      {
-        "action": "SELL",
-        "ticker": "MU",
-        "shares": 2,
-        "reasoning": "MU is at about $820, roughly 20% above our $685.75 average cost and past the +12% profit target, so we sell to lock in the gain and free up about $1,640 in cash."
-      },
-      {
-        "action": "BUY",
-        "ticker": "INTC",
-        "conviction": "high",
-        "reasoning": "INTC shows all four confirmation signals: a MACD crossover with a rising histogram, RSI of 67.6 (below 70), price above its 20-day average and a volume surge. It is also a large, liquid stock that lowers risk next to our smaller holdings."
-      },
-      {
-        "action": "BUY",
-        "ticker": "ASTS",
-        "conviction": "medium",
-        "reasoning": "ASTS has a perfect momentum score with all four signals confirmed, about 13% above its 20-day average, but its RSI of 68.5 is near overbought, so we size it as medium conviction."
-      }
-    ],
+    "trades": [],
     "skip_new_buys": false,
-    "briefing": "Stocks rose strongly today: the NASDAQ gained 2.8% and the S&P 500 gained 2.0%. MU has run well past its profit target, so we are selling it to lock in the gain. We are using that cash, plus about $281 already on hand, to fill the two open slots with INTC and ASTS, both of which have all four signals confirmed. This follows our rule of deploying cash on a strong risk-on day.",
+    "briefing": "Stocks rallied hard today: the NASDAQ rose 3.0% and the S&P 500 rose 2.2%, with momentum broad across chips, crypto-linked names and large caps. The portfolio is already almost fully invested, with only $51.58 in cash, so there isn't enough money to open a new position in the two empty slots. We are holding all 8 positions and letting the automatic profit targets and stop-losses do their work.",
     "market_education": {
-      "summary_en": "US stocks moved up broadly today. The NASDAQ rose 2.8% and the S&P 500 rose 2.0%, with technology and growth stocks leading. Strength was concentrated in semiconductors, AI infrastructure and crypto-linked names, many of which traded on unusually high volume, which suggests big institutions were buying. No specific news headlines were provided for today, so this summary relies only on price and volume data.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5168\u9762\u4e0a\u63da\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53472.8%\uff0c\u6a19\u666e500\u6307\u6578\u53472.0%\uff0c\u79d1\u6280\u53ca\u589e\u9577\u80a1\u9818\u6f32\u3002\u5347\u52e2\u4e3b\u8981\u96c6\u4e2d\u65bc\u534a\u5c0e\u9ad4\u3001AI\u57fa\u5efa\u53ca\u52a0\u5bc6\u8ca8\u5e63\u76f8\u95dc\u80a1\u4efd\uff0c\u591a\u96bb\u80a1\u4efd\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u53cd\u6620\u6a5f\u69cb\u8cc7\u91d1\u7a4d\u6975\u5165\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u5177\u9ad4\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u50f9\u683c\u53ca\u6210\u4ea4\u91cf\u6578\u64da\u3002",
+      "summary_en": "US stocks rose sharply today, led by technology, with the NASDAQ up 3.0% and the S&P 500 up 2.2%. Strength was broad: memory and chip stocks (MU, SNDK, INTC, NVDA), crypto and AI-infrastructure names (IREN, WULF, GLXY, APLD) and large caps like AMZN and BAC all showed bullish MACD crossovers and prices above their 20-day averages. No news headlines came with today's data, so this explanation relies only on price and technical signals rather than a specific news event.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5927\u5e45\u4e0a\u63da\uff0c\u79d1\u6280\u80a1\u9818\u6f32\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53473.0%\uff0c\u6a19\u666e500\u6307\u6578\u53472.2%\u3002\u5347\u52e2\u76f8\u7576\u5ee3\u6cdb\uff1a\u8a18\u61b6\u9ad4\u53ca\u534a\u5c0e\u9ad4\u80a1\uff08MU\u3001SNDK\u3001INTC\u3001NVDA\uff09\u3001\u52a0\u5bc6\u8ca8\u5e63\u53caAI\u57fa\u5efa\u6982\u5ff5\u80a1\uff08IREN\u3001WULF\u3001GLXY\u3001APLD\uff09\uff0c\u4ee5\u81f3AMZN\u3001BAC\u7b49\u5927\u578b\u80a1\uff0c\u5747\u51fa\u73feMACD\u9ec3\u91d1\u4ea4\u53c9\uff0c\u80a1\u50f9\u4ea6\u4f01\u7a6920\u65e5\u5747\u7dda\u4e4b\u4e0a\u3002\u7531\u65bc\u4eca\u65e5\u8cc7\u6599\u672a\u9644\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u4f9d\u64da\u50f9\u683c\u8d70\u52e2\u53ca\u6280\u8853\u6307\u6a19\uff0c\u672a\u80fd\u6b78\u56e0\u65bc\u7279\u5b9a\u6d88\u606f\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Profit Target (Taking Profits)",
-      "explanation_en": "A profit target is a price you set in advance at which you sell a stock to lock in a gain. Today MU was about 20% above what we paid, well past our 12% target, so we sold it and moved the money into new opportunities. Selling at a target stops a big paper gain from disappearing if the stock suddenly reverses.",
-      "explanation_zh": "\u6b62\u8cfa\u4f4d\u662f\u6307\u6295\u8cc7\u8005\u9810\u5148\u8a2d\u5b9a\u7684\u8ce3\u51fa\u50f9\u4f4d\uff0c\u80a1\u50f9\u4e00\u65e6\u5230\u9054\u4fbf\u6cbd\u51fa\u9396\u5b9a\u5229\u6f64\u3002\u4eca\u65e5\u7f8e\u5149\uff08MU\uff09\u80a1\u50f9\u8f03\u6211\u5011\u7684\u5e73\u5747\u6210\u672c\u9ad8\u7d0420%\uff0c\u9060\u8d8512%\u7684\u6b62\u8cfa\u76ee\u6a19\uff0c\u56e0\u6b64\u6211\u5011\u6cbd\u51fa\u6301\u5009\u4e26\u628a\u8cc7\u91d1\u8f49\u6295\u65b0\u6a5f\u6703\u3002\u6309\u7d00\u5f8b\u6b62\u8cfa\u53ef\u4ee5\u907f\u514d\u80a1\u50f9\u7a81\u7136\u56de\u843d\u6642\uff0c\u5e33\u9762\u5229\u6f64\u5316\u70ba\u70cf\u6709\u3002"
+      "term": "Fully Invested (Cash Position)",
+      "explanation_en": "Being fully invested means almost all of your money is already in stocks, with very little cash left over. On a strong up day like today, that's good, because your holdings rise with the market. The trade-off is that you have no spare cash to buy new opportunities, so the only way to add a new stock is to sell an existing one first.",
+      "explanation_zh": "\u300c\u5168\u5009\u6295\u8cc7\u300d\u662f\u6307\u8cc7\u91d1\u5e7e\u4e4e\u5168\u90e8\u6295\u653e\u5728\u80a1\u7968\u4e0a\uff0c\u624b\u982d\u73fe\u91d1\u6240\u5269\u7121\u5e7e\u3002\u5728\u4eca\u65e5\u9019\u985e\u5927\u5347\u5e02\u4e2d\uff0c\u9019\u662f\u597d\u4e8b\uff0c\u56e0\u70ba\u6301\u5009\u6703\u96a8\u5927\u5e02\u4e0a\u6f32\u3002\u4e0d\u904e\u4ee3\u50f9\u662f\u7f3a\u4e4f\u5f8c\u5099\u73fe\u91d1\u6355\u6349\u65b0\u6a5f\u6703\uff1b\u82e5\u60f3\u52a0\u5165\u65b0\u80a1\u4efd\uff0c\u5c31\u5fc5\u9808\u5148\u6cbd\u51fa\u73fe\u6709\u6301\u5009\u9a30\u51fa\u8cc7\u91d1\u3002"
     }
   }
 }
