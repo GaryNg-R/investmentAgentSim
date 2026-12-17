@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "briefing": "Stocks rallied hard today: the NASDAQ rose 3.8% and the S&P 500 rose 2.9%, a clear risk-on day. The portfolio is almost fully invested, with only $51.58 in cash. That is well below the $500 needed for a new buy, so the 2 open slots stay empty today. All 8 positions are held and left to their automatic profit targets and stop-losses. ASTS is still a top-scoring candidate and is only slightly below its average cost, so keeping it fits the strategy.",
+  "briefing": "Stocks rallied hard today. The NASDAQ rose 3.9% and the S&P 500 rose 2.9%, a clear risk-on day. The portfolio is almost fully invested, with only $51.58 in cash. That is too little for a new position, so we are holding all 8 positions and leaving the 2 open slots empty. ASTS still scores well at 90 and sits just below its average cost, so we keep it. The automatic stop-losses and profit targets stay in place.",
   "daily_lesson": {
-    "term": "Fully Invested (Cash Drag vs. Dry Powder)",
-    "explanation_en": "A portfolio is fully invested when almost all of its money is already in stocks and very little cash is left. That works well on big up days like today, because every dollar rises with the market, but it also means you have no spare cash (called 'dry powder') to buy new chances. Investors try to balance the two: too much idle cash holds back returns, which is called cash drag, while too little leaves you no room to act.",
-    "explanation_zh": "「全倉」是指投資組合的資金幾乎已全數投入股票，手上現金所剩無幾。在今日這類大升市中，全倉的好處是每一分錢都能受惠於升勢；但代價是缺乏「彈藥」（後備現金）捕捉新機會。投資者須在兩者之間取得平衡：閒置現金過多會拖累回報，即所謂「現金拖累」；現金過少則令操作缺乏彈性。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech stocks, so major indexes rise together. Today was a strong risk-on day, but a portfolio that is already fully invested can't add new positions. It still benefits because the stocks it already owns rise with the market.",
+    "explanation_zh": "「風險偏好」（Risk-On）指投資者情緒樂觀，資金湧向科技股等較高風險、高增長的資產，主要指數因而齊齊上揚。今日正是典型的Risk-On市況。不過，倉位已近乎滿倉的組合未能再開新倉，但仍可受惠於現有持股隨大市上升。"
   },
   "market_education": {
-    "summary_en": "US stocks rallied broadly today, with the tech-heavy NASDAQ up 3.8% and the S&P 500 up 2.9%. The gains spread widely across semiconductors (MU, NVDA, ARM, INTC), banks and fintech (BAC, SOFI, NU) and crypto-linked miners (IREN, WULF, CIFR), which points to a broad risk-on move rather than one sector driving the market. No news headlines were in today's data, so this explanation comes only from price action and technical signals, and the specific trigger for the rally can't be confirmed.",
-    "summary_zh": "美股今日全面造好，以科技股為主的納指急升3.8%，標普500指數亦漲2.9%。升勢遍及半導體（美光、輝達、ARM、英特爾）、銀行及金融科技股（美銀、SoFi、Nu），以至加密貨幣相關礦企（IREN、WULF、CIFR），屬全面性的風險偏好回升，而非單一板塊獨力推升大市。由於今日數據並未附帶新聞標題，以上分析僅基於價格走勢及技術指標，未能確認觸發升市的具體消息。",
+    "summary_en": "Big tech led a broad rally: the NASDAQ gained 3.9% and the S&P 500 gained 2.9%. Many stocks in chips, AI infrastructure and crypto-linked names (MU, SNDK, AAOI, IREN, WULF, BMNR) show bullish MACD crossovers and are trading above their 20-day averages, so investors are buying growth and riskier assets. No headlines were provided today, so we cannot name a specific news cause for the move; the signals point to strong, widespread buying across sectors rather than a single news event.",
+    "summary_zh": "大市今日全面造好，以科技股為首，納指急升3.9%，標普500指數亦升2.9%。半導體、AI基建以及加密貨幣概念股（如MU、SNDK、AAOI、IREN、WULF、BMNR）普遍出現MACD黃金交叉，股價企穩20天線之上，反映資金積極追捧增長及高風險資產。由於今日未有相關新聞資料，暫未能確定觸發升市的具體消息；從技術訊號看，今次升勢屬廣泛的資金流入，而非單一事件帶動。",
     "sources": []
   },
   "trades": [],
