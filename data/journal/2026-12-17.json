@@ -1,35 +1,41 @@
 {
   "date": "2026-12-17",
-  "briefing": "Stocks rose broadly today, with the NASDAQ up 1.5% and the S&P 500 up 1.2%, a clear risk-on day. We sold all of TXG to lock in a gain of about 19%, since it is past our +12% profit target and looks overbought. The cash from that sale, plus our idle cash, goes into Entegris (ENTG), which shows all four buy signals. The other positions stay as they are, and one portfolio slot remains open for the next strong setup.",
+  "briefing": "Stocks rose strongly today: the NASDAQ gained 2.8% and the S&P 500 gained 2.0%. MU has run well past its profit target, so we are selling it to lock in the gain. We are using that cash, plus about $281 already on hand, to fill the two open slots with INTC and ASTS, both of which have all four signals confirmed. This follows our rule of deploying cash on a strong risk-on day.",
   "daily_lesson": {
-    "term": "Profit Target",
-    "explanation_en": "A profit target is a price where you decide in advance to sell a stock and lock in your gain. TXG rose about 19% above what we paid, past our +12% target, so we sold it before a pullback could erase the profit. Setting targets ahead of time stops greed from turning a winning trade into a losing one.",
-    "explanation_zh": "止賺位（Profit Target）是指投資者預先設定的賣出價位，股價一旦觸及便沽出，確保利潤落袋。今次TXG較我們的平均成本上升約19%，已超過預設的12%止賺位，因此我們在股價回調前全數沽出。預先訂立止賺位，可以避免因貪念而令賺錢的交易最終變成虧損。"
+    "term": "Profit Target (Taking Profits)",
+    "explanation_en": "A profit target is a price you set in advance at which you sell a stock to lock in a gain. Today MU was about 20% above what we paid, well past our 12% target, so we sold it and moved the money into new opportunities. Selling at a target stops a big paper gain from disappearing if the stock suddenly reverses.",
+    "explanation_zh": "止賺位是指投資者預先設定的賣出價位，股價一旦到達便沽出鎖定利潤。今日美光（MU）股價較我們的平均成本高約20%，遠超12%的止賺目標，因此我們沽出持倉並把資金轉投新機會。按紀律止賺可以避免股價突然回落時，帳面利潤化為烏有。"
   },
   "market_education": {
-    "summary_en": "Buyers favored growth and technology stocks today, so the NASDAQ (+1.5%) rose more than the S&P 500 (+1.2%). Semiconductor and data-storage names led the move, and many of them broke above their 20-day averages on heavy volume, a sign that large investors were buying. No news headlines came with today's data, so we can't tie the rally to a specific event and are describing it from price and volume alone.",
-    "summary_zh": "今日資金明顯流向成長及科技股，納斯達克升1.5%，跑贏標普500指數的1.2%。半導體及數據儲存板塊領漲，多隻個股帶量突破20日均線，反映大型投資者正積極入市。由於今日數據並無附帶新聞標題，我們未能將升勢歸因於特定事件，以上分析僅根據價格及成交量作出。",
+    "summary_en": "US stocks moved up broadly today. The NASDAQ rose 2.8% and the S&P 500 rose 2.0%, with technology and growth stocks leading. Strength was concentrated in semiconductors, AI infrastructure and crypto-linked names, many of which traded on unusually high volume, which suggests big institutions were buying. No specific news headlines were provided for today, so this summary relies only on price and volume data.",
+    "summary_zh": "美股今日全面上揚，納斯達克指數升2.8%，標普500指數升2.0%，科技及增長股領漲。升勢主要集中於半導體、AI基建及加密貨幣相關股份，多隻股份成交量明顯放大，反映機構資金積極入市。由於今日未有提供具體新聞標題，以上分析僅根據價格及成交量數據。",
     "sources": []
   },
   "trades": [
     {
       "action": "SELL",
-      "ticker": "TXG",
-      "shares": 17,
-      "reasoning": "TXG is about 18.7% above its $60.37 average cost, past the +12% profit target, and its RSI of 79 is overbought, so this locks in the gain before it can pull back."
+      "ticker": "MU",
+      "shares": 2,
+      "reasoning": "MU is at about $820, roughly 20% above our $685.75 average cost and past the +12% profit target, so we sell to lock in the gain and free up about $1,640 in cash."
     },
     {
       "action": "BUY",
-      "ticker": "ENTG",
+      "ticker": "INTC",
       "conviction": "high",
-      "reasoning": "ENTG shows all four confirmation signals: a MACD bullish crossover with a rising histogram, RSI of 66.5 below overbought, price above its 20-day average and a volume surge, which fits a strong risk-on day."
+      "reasoning": "INTC shows all four confirmation signals: a MACD crossover with a rising histogram, RSI of 67.6 (below 70), price above its 20-day average and a volume surge. It is also a large, liquid stock that lowers risk next to our smaller holdings."
+    },
+    {
+      "action": "BUY",
+      "ticker": "ASTS",
+      "conviction": "medium",
+      "reasoning": "ASTS has a perfect momentum score with all four signals confirmed, about 13% above its 20-day average, but its RSI of 68.5 is near overbought, so we size it as medium conviction."
     }
   ],
   "outcomes": {
-    "total_value": 15357.43507528305,
-    "cash": 281.0025267601013,
-    "pnl_dollar": 5357.4350752830505,
-    "pnl_pct": 53.574350752830505,
+    "total_value": 15627.075089931488,
+    "cash": 51.58257436752319,
+    "pnl_dollar": 5627.075089931488,
+    "pnl_pct": 56.27075089931488,
     "positions": [
       {
         "ticker": "QQQ",
@@ -62,14 +68,14 @@
         "avg_cost": 111.44999694824219
       },
       {
-        "ticker": "MU",
-        "shares": 2.0,
-        "avg_cost": 685.75
-      },
-      {
         "ticker": "TXG",
         "shares": 17.0,
         "avg_cost": 60.372501373291016
+      },
+      {
+        "ticker": "ASTS",
+        "shares": 72.0,
+        "avg_cost": 25.979999542236328
       }
     ]
   }

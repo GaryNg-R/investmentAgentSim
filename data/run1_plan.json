@@ -1,32 +1,38 @@
 {
-  "saved_at": "2026-12-17T14:00:43.342889+00:00",
+  "saved_at": "2026-12-17T15:00:45.736946+00:00",
   "market_direction": "risk_on",
   "decisions": {
     "trades": [
       {
         "action": "SELL",
-        "ticker": "TXG",
-        "shares": 17,
-        "reasoning": "TXG is about 18.7% above its $60.37 average cost, past the +12% profit target, and its RSI of 79 is overbought, so this locks in the gain before it can pull back."
+        "ticker": "MU",
+        "shares": 2,
+        "reasoning": "MU is at about $820, roughly 20% above our $685.75 average cost and past the +12% profit target, so we sell to lock in the gain and free up about $1,640 in cash."
       },
       {
         "action": "BUY",
-        "ticker": "ENTG",
+        "ticker": "INTC",
         "conviction": "high",
-        "reasoning": "ENTG shows all four confirmation signals: a MACD bullish crossover with a rising histogram, RSI of 66.5 below overbought, price above its 20-day average and a volume surge, which fits a strong risk-on day."
+        "reasoning": "INTC shows all four confirmation signals: a MACD crossover with a rising histogram, RSI of 67.6 (below 70), price above its 20-day average and a volume surge. It is also a large, liquid stock that lowers risk next to our smaller holdings."
+      },
+      {
+        "action": "BUY",
+        "ticker": "ASTS",
+        "conviction": "medium",
+        "reasoning": "ASTS has a perfect momentum score with all four signals confirmed, about 13% above its 20-day average, but its RSI of 68.5 is near overbought, so we size it as medium conviction."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Stocks rose broadly today, with the NASDAQ up 1.5% and the S&P 500 up 1.2%, a clear risk-on day. We sold all of TXG to lock in a gain of about 19%, since it is past our +12% profit target and looks overbought. The cash from that sale, plus our idle cash, goes into Entegris (ENTG), which shows all four buy signals. The other positions stay as they are, and one portfolio slot remains open for the next strong setup.",
+    "briefing": "Stocks rose strongly today: the NASDAQ gained 2.8% and the S&P 500 gained 2.0%. MU has run well past its profit target, so we are selling it to lock in the gain. We are using that cash, plus about $281 already on hand, to fill the two open slots with INTC and ASTS, both of which have all four signals confirmed. This follows our rule of deploying cash on a strong risk-on day.",
     "market_education": {
-      "summary_en": "Buyers favored growth and technology stocks today, so the NASDAQ (+1.5%) rose more than the S&P 500 (+1.2%). Semiconductor and data-storage names led the move, and many of them broke above their 20-day averages on heavy volume, a sign that large investors were buying. No news headlines came with today's data, so we can't tie the rally to a specific event and are describing it from price and volume alone.",
-      "summary_zh": "\u4eca\u65e5\u8cc7\u91d1\u660e\u986f\u6d41\u5411\u6210\u9577\u53ca\u79d1\u6280\u80a1\uff0c\u7d0d\u65af\u9054\u514b\u53471.5%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u6307\u6578\u76841.2%\u3002\u534a\u5c0e\u9ad4\u53ca\u6578\u64da\u5132\u5b58\u677f\u584a\u9818\u6f32\uff0c\u591a\u96bb\u500b\u80a1\u5e36\u91cf\u7a81\u783420\u65e5\u5747\u7dda\uff0c\u53cd\u6620\u5927\u578b\u6295\u8cc7\u8005\u6b63\u7a4d\u6975\u5165\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u4e26\u7121\u9644\u5e36\u65b0\u805e\u6a19\u984c\uff0c\u6211\u5011\u672a\u80fd\u5c07\u5347\u52e2\u6b78\u56e0\u65bc\u7279\u5b9a\u4e8b\u4ef6\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u50f9\u683c\u53ca\u6210\u4ea4\u91cf\u4f5c\u51fa\u3002",
+      "summary_en": "US stocks moved up broadly today. The NASDAQ rose 2.8% and the S&P 500 rose 2.0%, with technology and growth stocks leading. Strength was concentrated in semiconductors, AI infrastructure and crypto-linked names, many of which traded on unusually high volume, which suggests big institutions were buying. No specific news headlines were provided for today, so this summary relies only on price and volume data.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5168\u9762\u4e0a\u63da\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53472.8%\uff0c\u6a19\u666e500\u6307\u6578\u53472.0%\uff0c\u79d1\u6280\u53ca\u589e\u9577\u80a1\u9818\u6f32\u3002\u5347\u52e2\u4e3b\u8981\u96c6\u4e2d\u65bc\u534a\u5c0e\u9ad4\u3001AI\u57fa\u5efa\u53ca\u52a0\u5bc6\u8ca8\u5e63\u76f8\u95dc\u80a1\u4efd\uff0c\u591a\u96bb\u80a1\u4efd\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u53cd\u6620\u6a5f\u69cb\u8cc7\u91d1\u7a4d\u6975\u5165\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u5177\u9ad4\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u50f9\u683c\u53ca\u6210\u4ea4\u91cf\u6578\u64da\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Profit Target",
-      "explanation_en": "A profit target is a price where you decide in advance to sell a stock and lock in your gain. TXG rose about 19% above what we paid, past our +12% target, so we sold it before a pullback could erase the profit. Setting targets ahead of time stops greed from turning a winning trade into a losing one.",
-      "explanation_zh": "\u6b62\u8cfa\u4f4d\uff08Profit Target\uff09\u662f\u6307\u6295\u8cc7\u8005\u9810\u5148\u8a2d\u5b9a\u7684\u8ce3\u51fa\u50f9\u4f4d\uff0c\u80a1\u50f9\u4e00\u65e6\u89f8\u53ca\u4fbf\u6cbd\u51fa\uff0c\u78ba\u4fdd\u5229\u6f64\u843d\u888b\u3002\u4eca\u6b21TXG\u8f03\u6211\u5011\u7684\u5e73\u5747\u6210\u672c\u4e0a\u5347\u7d0419%\uff0c\u5df2\u8d85\u904e\u9810\u8a2d\u768412%\u6b62\u8cfa\u4f4d\uff0c\u56e0\u6b64\u6211\u5011\u5728\u80a1\u50f9\u56de\u8abf\u524d\u5168\u6578\u6cbd\u51fa\u3002\u9810\u5148\u8a02\u7acb\u6b62\u8cfa\u4f4d\uff0c\u53ef\u4ee5\u907f\u514d\u56e0\u8caa\u5ff5\u800c\u4ee4\u8cfa\u9322\u7684\u4ea4\u6613\u6700\u7d42\u8b8a\u6210\u8667\u640d\u3002"
+      "term": "Profit Target (Taking Profits)",
+      "explanation_en": "A profit target is a price you set in advance at which you sell a stock to lock in a gain. Today MU was about 20% above what we paid, well past our 12% target, so we sold it and moved the money into new opportunities. Selling at a target stops a big paper gain from disappearing if the stock suddenly reverses.",
+      "explanation_zh": "\u6b62\u8cfa\u4f4d\u662f\u6307\u6295\u8cc7\u8005\u9810\u5148\u8a2d\u5b9a\u7684\u8ce3\u51fa\u50f9\u4f4d\uff0c\u80a1\u50f9\u4e00\u65e6\u5230\u9054\u4fbf\u6cbd\u51fa\u9396\u5b9a\u5229\u6f64\u3002\u4eca\u65e5\u7f8e\u5149\uff08MU\uff09\u80a1\u50f9\u8f03\u6211\u5011\u7684\u5e73\u5747\u6210\u672c\u9ad8\u7d0420%\uff0c\u9060\u8d8512%\u7684\u6b62\u8cfa\u76ee\u6a19\uff0c\u56e0\u6b64\u6211\u5011\u6cbd\u51fa\u6301\u5009\u4e26\u628a\u8cc7\u91d1\u8f49\u6295\u65b0\u6a5f\u6703\u3002\u6309\u7d00\u5f8b\u6b62\u8cfa\u53ef\u4ee5\u907f\u514d\u80a1\u50f9\u7a81\u7136\u56de\u843d\u6642\uff0c\u5e33\u9762\u5229\u6f64\u5316\u70ba\u70cf\u6709\u3002"
     }
   }
 }
