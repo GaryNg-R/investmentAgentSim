@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "briefing": "Stocks rallied hard today: the NASDAQ rose 4.1% and the S&P 500 rose 3.2%. The portfolio is up 56.3% overall and almost fully invested. Two position slots are open, but only $51.58 is in cash, which is well below the $500 minimum for a new buy. Selling a strong holding on a big up day just to rotate into another momentum name would add churn without adding conviction, so I'm holding all eight positions and letting the automatic profit targets and stop-losses work.",
+  "briefing": "Stocks rallied hard today: the NASDAQ rose 4.1% and the S&P 500 rose 3.2%. The portfolio is almost fully invested, with only $51.58 in cash, which is too little to buy anything new even though two slots are open. All eight positions are held, and the automatic profit targets and stop-losses will handle exits. ASTS is also in today's top candidates, which supports keeping it.",
   "daily_lesson": {
     "term": "Risk-On",
-    "explanation_en": "A risk-on day is when investors feel confident and move money into riskier, faster-growing assets like tech stocks, so those assets rise more than the broader market. Today was a clear example: the tech-heavy NASDAQ gained 4.1% while the S&P 500 gained 3.2%. If you are already fully invested on a day like this, you benefit from the rally without having to chase prices higher.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，願意把資金轉投科技股等較高風險、增長較快的資產，令這類資產跑贏大市。今日正是典型例子：以科技股為主的納指升4.1%，高於標普500的3.2%。如果在這類日子之前已經滿倉，便能直接受惠於升勢，毋須在高位追貨。"
+    "explanation_en": "A 'risk-on' day is when investors feel confident and buy riskier assets such as growth stocks, tech and crypto-related shares, which pushes indexes like the NASDAQ up sharply. Being already invested before a day like this matters, because you capture the gains instead of chasing prices after they have jumped. That is why this portfolio, almost entirely invested, benefits fully from today's rally.",
+    "explanation_zh": "所謂「風險偏好」（Risk-On）市況，是指投資者信心充足，積極買入增長股、科技股及加密貨幣相關股份等較高風險資產，帶動納指等指數大幅上揚。在這類日子來臨前已經持倉十分重要，因為你能直接受惠於升幅，而非在股價急漲後才追入。這正是本組合今日接近滿倉、能充分分享升勢的原因。"
   },
   "market_education": {
-    "summary_en": "Big US companies rallied broadly today. Technology led the way, with the NASDAQ up 4.1% against 3.2% for the S&P 500, which shows investors were willing to take on more risk. Many semiconductor and AI-hardware names (MU, AMD, ARM, MPWR, STX) pushed into overbought territory on heavy trading volume, a sign that large institutions were buying. No news headlines came with today's data, so this explanation is based only on price and volume signals, not on a specific news event.",
-    "summary_zh": "美股今日全面造好，科技股領漲，納指急升4.1%，標普500指數亦升3.2%，市場風險胃納明顯回升。半導體及AI硬件股如美光、AMD、ARM、MPWR及希捷普遍放量上攻，RSI升穿超買水平，反映機構資金積極入市。由於今日數據未附帶相關新聞標題，以上分析僅根據價格及成交量訊號，並非針對個別消息事件。",
+    "summary_en": "US stocks rose broadly today. The NASDAQ gained 4.1% and the S&P 500 gained 3.2%, and the screened candidates show strong momentum signals in semiconductors, AI hardware, crypto miners and fintech. Rallies this broad usually mean investors are more willing to take risk, with money moving into high-growth sectors like chips and data infrastructure. No news headlines came with today's data, so this summary rests on price and technical signals alone and does not name a specific cause.",
+    "summary_zh": "美股今日全面走高，納指急升4.1%，標普500指數亦漲3.2%。從篩選名單可見，半導體、AI硬件、加密貨幣礦企及金融科技股的動能訊號普遍轉強。如此廣泛的升勢，通常反映投資者風險胃納回升，資金流入晶片及數據基建等高增長板塊。由於今日數據未附新聞標題，以上分析只依據股價及技術訊號，未有指出具體觸發因素。",
     "sources": []
   },
   "trades": [],
