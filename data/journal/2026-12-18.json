@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "briefing": "Stocks rose strongly today, with the NASDAQ up 1.9% and the S&P 500 up 1.5%. The portfolio is almost fully invested with only $51.58 in cash, so there is no room for a meaningful new purchase even though two slots are open. I am holding all eight positions, including ASTS, which is up about 8% but looks stretched, and letting the automatic profit targets and stop-losses manage exits.",
+  "briefing": "The market rose strongly today, with the NASDAQ up 1.9% and the S&P 500 up 1.5%. We are holding all 8 positions and making no trades: only $51.58 in cash is left, and selling a holding just to chase a new name isn't justified, especially as most holdings have no fresh price or signal data today. ASTS is up about 8% from our cost and looks stretched, but the automatic +12% profit target and -7% stop-loss already cover it; note that the reported portfolio value appears to count holdings at purchase cost, so the true total may differ.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "Risk-on describes a market mood in which investors feel confident and move money into assets with higher potential returns, such as growth and technology stocks. Today's 1.9% NASDAQ gain, ahead of the S&P 500's 1.5%, fits that pattern. These moods can reverse quickly, so limits on position size and stop-losses still matter on strong days.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心較強，願意將資金投入潛在回報較高的資產，例如增長股及科技股。納指今日升1.9%，跑贏標普500指數的1.5%升幅，正符合這種市況特徵。不過市場情緒可以迅速逆轉，因此即使大市向好，仍須控制持倉比重並設定止蝕位。"
+    "term": "Fully Invested",
+    "explanation_en": "Being fully invested means nearly all of your money is already in stocks, with very little cash left over. This helps you benefit when the market rises, as it did today, but it also means you cannot buy new opportunities without selling something first. It also leaves less of a cushion if prices fall, so limits such as stop-losses become more important.",
+    "explanation_zh": "「滿倉」是指投資者已將絕大部分資金投入股市，手頭僅餘少量現金。在今日這類升市中，滿倉有助捕捉升幅，但若要買入新股份，便須先沽出現有持倉。同時，一旦市況逆轉，現金緩衝亦較少，因此止蝕等風險管理措施更為重要。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ rose 1.9% and the S&P 500 gained 1.5%, but no news headlines were supplied for today, so the specific cause of the rally cannot be confirmed. The NASDAQ's lead over the S&P 500 suggests that technology and growth shares did better than the broader market. Many screened stocks, including NVDA, IONQ and RGTI, now have RSI readings above 70, which shows strong buying momentum but also a higher risk of a short-term pullback.",
-    "summary_zh": "納指今日升1.9%，標普500指數升1.5%，惟今日未有提供相關新聞資料，故未能確定升市的具體原因。納指表現領先標普500，反映科技股及增長股或跑贏大市。篩選名單中不少股份，包括NVDA、IONQ及RGTI，RSI已升穿70的超買水平，顯示買盤動力強勁，但短線回調風險亦隨之增加。",
+    "summary_en": "The NASDAQ rose 1.9% and the S&P 500 rose 1.5% today, a broad risk-on session in which technology-heavy stocks led. No news headlines were supplied for today, so the specific cause of the rally cannot be confirmed here. The screened list does show strong momentum in technology names such as NVDA, APP and CSCO, but many are now overbought (RSI above 70), which can raise the risk of a short-term pullback.",
+    "summary_zh": "納斯達克指數今日上升1.9%，標普500指數升1.5%，市場風險偏好升溫，科技股佔比較高的納指領漲。由於今日未有提供相關新聞，本文無法確認推動升勢的具體原因。從篩選名單可見，NVDA、APP及CSCO等科技股動能強勁，但不少個股的RSI已升穿70，進入超買區，短線回調風險或會增加。",
     "sources": []
   },
   "trades": [],
