@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "briefing": "The market rose strongly today, with the NASDAQ and S&P 500 both up about 1.5%, but we made no trades because only $51.58 of cash is left, well below the $500 level for opening a new position. We kept all 8 holdings: the data provided has no current prices or signals for them, so there was no sound basis for selling one to fund a candidate such as QBTS or QLYS. The reported portfolio value almost exactly equals cash plus what we paid for the holdings, so they may be valued at cost rather than live prices; check this before relying on the +56.3% gain or the automatic stop-loss and profit-target triggers.",
+  "briefing": "The market rose strongly today, with the NASDAQ and S&P 500 both up about 1.4%. We made no trades: only $51.58 in cash is left, and we have no current prices or signals for our 8 holdings to justify selling one to fund a new buy. The reported portfolio value roughly equals cash plus what we paid for the holdings, so the +56.3% gain may not reflect their current market prices.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "Risk-on describes a market mood in which investors feel confident and move money into assets with higher potential returns, such as growth stocks. Today's roughly 1.5% gains in both the NASDAQ and S&P 500 fit that pattern. You need spare cash to add new positions on days like this, but a portfolio that is already almost fully invested can still benefit if its holdings rise.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心較強，願意把資金投入增長股等潛在回報較高的資產。今日納指與標普500指數同步上漲約1.5%，正符合這種市況。要在這類日子增建新倉，手上須預留現金；不過，若投資組合已接近滿倉，只要持股上升，同樣可以受惠。"
+    "term": "Fully Invested",
+    "explanation_en": "Being fully invested means nearly all of your money is already in stocks, with very little cash left over. You benefit more when the market rises, as it did today, but you cannot buy new opportunities without selling something first. It also leaves less of a cushion if prices fall.",
+    "explanation_zh": "「滿倉」是指資金幾乎全數投入股票，手頭僅餘極少現金。當大市如今日般上揚時，滿倉可更充分受惠於升勢，但若要把握新的投資機會，便須先沽出部分持股。同時，一旦股價下跌，可作緩衝的現金亦相對較少。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ and S&P 500 both gained about 1.5% today, a risk-on session in which investors favored stocks. No news headlines were supplied for this run, so the specific cause of the rally cannot be confirmed. The screened list does show strong momentum in cybersecurity names such as FTNT, CRWD and ZS and quantum computing names such as QBTS, RGTI and IONQ, although many have an RSI above 70, meaning they have risen quickly and could be prone to a pullback.",
-    "summary_zh": "納斯達克指數與標普500指數今日同步上漲約1.5%，市場風險偏好升溫，資金流入股市。由於今次未獲提供任何新聞標題，暫時無法確認推動升勢的具體原因。從篩選名單可見，網絡安全股（如FTNT、CRWD、ZS）及量子運算股（如QBTS、RGTI、IONQ）動能強勁，惟不少個股RSI已突破70，屬超買水平，短線須留意回調風險。",
+    "summary_en": "The NASDAQ and S&P 500 each rose about 1.4% today, but no news headlines were provided, so the specific cause cannot be confirmed. The matching gains suggest the strength was not limited to technology, and the screened list shows upward momentum in names as varied as Apple, Amazon, Carnival, Ford and Darden. Many of these stocks now have RSI readings above 70, which means they have risen quickly and may be more prone to a short-term pullback.",
+    "summary_zh": "納斯達克指數與標普500指數今日同步上漲約1.4%，惟本次未獲提供新聞資料，無法確認具體的上漲原因。兩大指數漲幅相若，顯示升勢或不限於科技股，篩選名單中蘋果、亞馬遜、嘉年華郵輪、福特及達登餐飲等不同行業的個股均呈現上升動能。不過，當中不少個股的RSI已升穿70，反映短線升勢過急，需留意回調壓力。",
     "sources": []
   },
   "trades": [],
