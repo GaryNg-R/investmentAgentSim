@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "briefing": "The market rose sharply today, with the NASDAQ up 4.1% and the S&P 500 up 3.2%. We are almost fully invested across 8 positions with only $51.58 in cash, so there is no room for a meaningful new purchase. We decided to keep all current holdings rather than sell one to chase stocks that have already jumped, and to let the automatic profit targets and stop-losses do their job.",
+  "briefing": "The market was quiet today, with the NASDAQ up 0.1% and the S&P 500 up 0.3%. We have two open slots but only $51.58 in cash, well below the $500 needed for a meaningful new position, so we made no trades. We are keeping all 8 holdings because nothing in today's data justifies selling one to fund a swap, and the automatic -7% stop-loss and +12% profit target remain in place.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "Risk-on describes a market mood in which investors feel confident and move money into assets with higher potential returns, such as technology and other growth stocks. Today's 4.1% NASDAQ gain, ahead of the S&P 500's 3.2%, is a typical example. The mood can reverse quickly, so it still pays to keep positions diversified and stop-losses in place.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心較強，願意將資金投入潛在回報較高的資產，例如科技股及其他增長股。今日納指升4.1%，跑贏標普500指數的3.2%，正是典型例子。然而市場情緒可以迅速逆轉，因此仍應分散持倉，並嚴守止蝕紀律。"
+    "term": "Dry Powder",
+    "explanation_en": "Dry powder is cash an investor keeps available to buy when good opportunities appear. Today several stocks had strong signals, but with only $51.58 in cash the portfolio could not open a meaningful new position. Being almost fully invested helps when your holdings rise, but it leaves less flexibility to act on new ideas.",
+    "explanation_zh": "「Dry Powder」即備用資金，指投資者預留在手、待機會出現時可隨時入市的現金。今日有多隻股份發出強勢訊號，但組合僅餘51.58美元現金，不足以建立具規模的新倉位。接近滿倉雖有助在持股上升時擴大收益，但遇上新機會時，調動空間亦相對有限。"
   },
   "market_education": {
-    "summary_en": "US stocks rallied broadly today, with the NASDAQ up 4.1% and the S&P 500 up 3.2%, but no news headlines were supplied for this session, so the specific cause cannot be confirmed. The screener shows strength concentrated in semiconductor and AI-related names such as NVDA, AMD, ARM and MPWR, along with crypto-linked stocks such as GLXY, CIFR and IREN, a pattern consistent with investors favouring higher-risk growth stocks. Many of these names now have an RSI above 70, which means they have risen quickly and could be prone to a short-term pullback.",
-    "summary_zh": "美股今日全面上揚，納斯達克指數急升4.1%，標普500指數漲3.2%，惟本次未獲提供相關新聞，故未能確認升市的具體原因。從選股名單可見，強勢股集中於半導體及AI概念股，如NVDA、AMD、ARM及MPWR，加密貨幣相關股份如GLXY、CIFR及IREN亦表現強勁，反映資金傾向追捧風險較高的增長股。不過，當中不少股份的RSI已升穿70，顯示短線升勢過急，或有回調壓力。",
+    "summary_en": "The NASDAQ rose 0.1% and the S&P 500 rose 0.3%, a small move that gives no clear direction. No news headlines were supplied for today's run, so the cause of the move cannot be confirmed and no sources are cited. In the screened list, many cybersecurity stocks such as FTNT, PANW, CRWD and ZS are trading above their 20-day averages with RSI above 70, which shows strong momentum but also a higher risk of a short-term pullback.",
+    "summary_zh": "納指微升0.1%，標普500指數上升0.3%，升幅輕微，大市方向未明。今日系統未有提供新聞標題，故無法確認升市成因，亦不引述任何消息來源。從篩選名單所見，FTNT、PANW、CRWD及ZS等多隻網絡安全股企於20日線之上，RSI更突破70，反映動能強勁，但短線回吐風險亦隨之上升。",
     "sources": []
   },
   "trades": [],
