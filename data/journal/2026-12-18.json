@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "briefing": "The market was quiet today, with the NASDAQ up 0.1% and the S&P 500 up 0.3%. We have two open slots but only $51.58 in cash, well below the $500 needed for a meaningful new position, so we made no trades. We are keeping all 8 holdings because nothing in today's data justifies selling one to fund a swap, and the automatic -7% stop-loss and +12% profit target remain in place.",
+  "briefing": "The market rose today, with the NASDAQ up 1.0% and the S&P 500 up 1.2%, but we have only $51.58 in cash, well below the $500 needed for a new position. We made no trades: no current prices were supplied for our eight holdings, so there was no evidence to justify selling one to fund a new buy, and the automatic stop-loss and profit targets stay in place. The reported total value almost exactly matches what we paid for the holdings plus cash, so it may not reflect current market prices and should be checked.",
   "daily_lesson": {
     "term": "Dry Powder",
-    "explanation_en": "Dry powder is cash an investor keeps available to buy when good opportunities appear. Today several stocks had strong signals, but with only $51.58 in cash the portfolio could not open a meaningful new position. Being almost fully invested helps when your holdings rise, but it leaves less flexibility to act on new ideas.",
-    "explanation_zh": "「Dry Powder」即備用資金，指投資者預留在手、待機會出現時可隨時入市的現金。今日有多隻股份發出強勢訊號，但組合僅餘51.58美元現金，不足以建立具規模的新倉位。接近滿倉雖有助在持股上升時擴大收益，但遇上新機會時，調動空間亦相對有限。"
+    "explanation_en": "Dry powder is cash kept available so an investor can act when good opportunities appear. Today the market was rising and several stocks showed strong signals, but with only $51.58 in cash we could not open a new position. Being almost fully invested lets you benefit when your holdings rise, but it leaves less flexibility to buy something new.",
+    "explanation_zh": "「Dry Powder」（備用資金）是指投資者預留的現金，以便在機會出現時迅速入市。今日大市上升，多隻股份亦發出強勢訊號，但組合僅餘51.58美元現金，無法開立新倉。接近滿倉可在持股上升時充分受惠，但代價是再作部署的靈活性較低。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ rose 0.1% and the S&P 500 rose 0.3%, a small move that gives no clear direction. No news headlines were supplied for today's run, so the cause of the move cannot be confirmed and no sources are cited. In the screened list, many cybersecurity stocks such as FTNT, PANW, CRWD and ZS are trading above their 20-day averages with RSI above 70, which shows strong momentum but also a higher risk of a short-term pullback.",
-    "summary_zh": "納指微升0.1%，標普500指數上升0.3%，升幅輕微，大市方向未明。今日系統未有提供新聞標題，故無法確認升市成因，亦不引述任何消息來源。從篩選名單所見，FTNT、PANW、CRWD及ZS等多隻網絡安全股企於20日線之上，RSI更突破70，反映動能強勁，但短線回吐風險亦隨之上升。",
+    "summary_en": "The S&P 500 rose 1.2% and the NASDAQ gained 1.0%, but no news headlines were supplied today, so the cause of the move cannot be confirmed. The screened list shows strong momentum in cybersecurity names such as PANW, FTNT, CRWD and ZS, as well as quantum computing names such as IONQ and RGTI, although all six have an RSI above 70, a sign they may be overbought. Weakness remained in memory-related names MU and SNDK, which are trading below their 20-day averages, so the strength was not shared by every stock on the list.",
+    "summary_zh": "標普500指數上漲1.2%，納斯達克指數上升1.0%，惟今日未獲提供任何新聞標題，故無法確認帶動大市上升的原因。從篩選名單可見，PANW、FTNT、CRWD及ZS等網絡安全股，以及IONQ、RGTI等量子運算股動能強勁，但六者的RSI均已升穿70，反映短線或已超買。記憶體相關股份MU及SNDK則表現偏弱，股價仍低於20日均線，可見名單上的個股並非全面走強。",
     "sources": []
   },
   "trades": [],
