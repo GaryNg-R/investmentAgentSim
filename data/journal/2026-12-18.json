@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "briefing": "The market rose strongly today, with the NASDAQ and S&P 500 both up about 1.4%. We made no trades: only $51.58 in cash is left, and we have no current prices or signals for our 8 holdings to justify selling one to fund a new buy. The reported portfolio value roughly equals cash plus what we paid for the holdings, so the +56.3% gain may not reflect their current market prices.",
+  "briefing": "The market had a strong day, with the NASDAQ up 1.6% and the S&P 500 up 1.4%. We have only $51.58 in cash, well below the $500 level for new buys, so we are holding all 8 positions and making no trades. No current prices or signals were provided for our holdings, so there was no clear case for selling one to fund a new pick, and the automatic stop-loss and profit targets remain in place.",
   "daily_lesson": {
     "term": "Fully Invested",
-    "explanation_en": "Being fully invested means nearly all of your money is already in stocks, with very little cash left over. You benefit more when the market rises, as it did today, but you cannot buy new opportunities without selling something first. It also leaves less of a cushion if prices fall.",
-    "explanation_zh": "「滿倉」是指資金幾乎全數投入股票，手頭僅餘極少現金。當大市如今日般上揚時，滿倉可更充分受惠於升勢，但若要把握新的投資機會，便須先沽出部分持股。同時，一旦股價下跌，可作緩衝的現金亦相對較少。"
+    "explanation_en": "Being fully invested means nearly all of your money is in stocks, with very little cash left over. This helps you benefit when the market rises, as it did today, but it also means you cannot buy new opportunities without selling something first. It also leaves less of a cushion if the market falls.",
+    "explanation_zh": "「滿倉」是指絕大部分資金已投入股票，手頭只剩極少現金。大市上升時（例如今日），滿倉有助充分受惠於升勢，但若想買入新的股票，便須先沽出現有持倉。此外，一旦大市回落，可作緩衝的現金亦較少。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ and S&P 500 each rose about 1.4% today, but no news headlines were provided, so the specific cause cannot be confirmed. The matching gains suggest the strength was not limited to technology, and the screened list shows upward momentum in names as varied as Apple, Amazon, Carnival, Ford and Darden. Many of these stocks now have RSI readings above 70, which means they have risen quickly and may be more prone to a short-term pullback.",
-    "summary_zh": "納斯達克指數與標普500指數今日同步上漲約1.4%，惟本次未獲提供新聞資料，無法確認具體的上漲原因。兩大指數漲幅相若，顯示升勢或不限於科技股，篩選名單中蘋果、亞馬遜、嘉年華郵輪、福特及達登餐飲等不同行業的個股均呈現上升動能。不過，當中不少個股的RSI已升穿70，反映短線升勢過急，需留意回調壓力。",
+    "summary_en": "The NASDAQ rose 1.6% and the S&P 500 rose 1.4% today, a risk-on session in which technology-heavy shares led slightly. No news headlines were supplied for today's run, so the specific cause of the move cannot be confirmed here. The screened list shows strong momentum in areas such as quantum computing, crypto mining and data centers, and cruise lines, but many of these names have an RSI above 70, meaning they have risen quickly and may be prone to a pullback.",
+    "summary_zh": "納斯達克指數今日升1.6%，標普500指數升1.4%，市場風險偏好回升，科技股比重較高的納指稍為領先。由於今次未有提供相關新聞標題，現階段無法確認推動大市上升的具體原因。從篩選名單所見，量子運算、加密貨幣挖礦及數據中心、郵輪等板塊動能強勁，但不少個股的RSI已突破70，反映短線升勢過急，需留意回調風險。",
     "sources": []
   },
   "trades": [],
