@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "briefing": "The market rose today, with the NASDAQ up 1.0% and the S&P 500 up 1.2%, but we have only $51.58 in cash, well below the $500 needed for a new position. We made no trades: no current prices were supplied for our eight holdings, so there was no evidence to justify selling one to fund a new buy, and the automatic stop-loss and profit targets stay in place. The reported total value almost exactly matches what we paid for the holdings plus cash, so it may not reflect current market prices and should be checked.",
+  "briefing": "The market rose strongly today, with the NASDAQ and S&P 500 both up about 1.5%, but we made no trades because only $51.58 of cash is left, well below the $500 level for opening a new position. We kept all 8 holdings: the data provided has no current prices or signals for them, so there was no sound basis for selling one to fund a candidate such as QBTS or QLYS. The reported portfolio value almost exactly equals cash plus what we paid for the holdings, so they may be valued at cost rather than live prices; check this before relying on the +56.3% gain or the automatic stop-loss and profit-target triggers.",
   "daily_lesson": {
-    "term": "Dry Powder",
-    "explanation_en": "Dry powder is cash kept available so an investor can act when good opportunities appear. Today the market was rising and several stocks showed strong signals, but with only $51.58 in cash we could not open a new position. Being almost fully invested lets you benefit when your holdings rise, but it leaves less flexibility to buy something new.",
-    "explanation_zh": "「Dry Powder」（備用資金）是指投資者預留的現金，以便在機會出現時迅速入市。今日大市上升，多隻股份亦發出強勢訊號，但組合僅餘51.58美元現金，無法開立新倉。接近滿倉可在持股上升時充分受惠，但代價是再作部署的靈活性較低。"
+    "term": "Risk-On",
+    "explanation_en": "Risk-on describes a market mood in which investors feel confident and move money into assets with higher potential returns, such as growth stocks. Today's roughly 1.5% gains in both the NASDAQ and S&P 500 fit that pattern. You need spare cash to add new positions on days like this, but a portfolio that is already almost fully invested can still benefit if its holdings rise.",
+    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心較強，願意把資金投入增長股等潛在回報較高的資產。今日納指與標普500指數同步上漲約1.5%，正符合這種市況。要在這類日子增建新倉，手上須預留現金；不過，若投資組合已接近滿倉，只要持股上升，同樣可以受惠。"
   },
   "market_education": {
-    "summary_en": "The S&P 500 rose 1.2% and the NASDAQ gained 1.0%, but no news headlines were supplied today, so the cause of the move cannot be confirmed. The screened list shows strong momentum in cybersecurity names such as PANW, FTNT, CRWD and ZS, as well as quantum computing names such as IONQ and RGTI, although all six have an RSI above 70, a sign they may be overbought. Weakness remained in memory-related names MU and SNDK, which are trading below their 20-day averages, so the strength was not shared by every stock on the list.",
-    "summary_zh": "標普500指數上漲1.2%，納斯達克指數上升1.0%，惟今日未獲提供任何新聞標題，故無法確認帶動大市上升的原因。從篩選名單可見，PANW、FTNT、CRWD及ZS等網絡安全股，以及IONQ、RGTI等量子運算股動能強勁，但六者的RSI均已升穿70，反映短線或已超買。記憶體相關股份MU及SNDK則表現偏弱，股價仍低於20日均線，可見名單上的個股並非全面走強。",
+    "summary_en": "The NASDAQ and S&P 500 both gained about 1.5% today, a risk-on session in which investors favored stocks. No news headlines were supplied for this run, so the specific cause of the rally cannot be confirmed. The screened list does show strong momentum in cybersecurity names such as FTNT, CRWD and ZS and quantum computing names such as QBTS, RGTI and IONQ, although many have an RSI above 70, meaning they have risen quickly and could be prone to a pullback.",
+    "summary_zh": "納斯達克指數與標普500指數今日同步上漲約1.5%，市場風險偏好升溫，資金流入股市。由於今次未獲提供任何新聞標題，暫時無法確認推動升勢的具體原因。從篩選名單可見，網絡安全股（如FTNT、CRWD、ZS）及量子運算股（如QBTS、RGTI、IONQ）動能強勁，惟不少個股RSI已突破70，屬超買水平，短線須留意回調風險。",
     "sources": []
   },
   "trades": [],
