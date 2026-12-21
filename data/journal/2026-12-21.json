@@ -1,28 +1,22 @@
 {
   "date": "2026-12-21",
-  "briefing": "Stocks rose modestly today (S&P 500 +0.7%, NASDAQ +0.5%) and the portfolio is up 62.9% overall. With $648 in cash and two open slots, I'm adding GTX and CAI, the top-scored names whose RSI is still below 70. I'm passing on the many overbought candidates (RSI above 70) and the 69.3 RSI on CHWY, because they risk pulling back. All 8 current positions stay as they are, with their stop-losses and profit targets in place.",
+  "briefing": "The market was flat to slightly up today, with the S&P 500 up 0.3% and NASDAQ up 0.1%. We have two empty slots and more than $500 in cash, so we are adding one medium-conviction position in CHWY, which has strong momentum without being overbought. We are holding all 8 current positions and letting the automatic stop-losses and profit targets do their job.",
   "daily_lesson": {
-    "term": "Overbought (RSI above 70)",
-    "explanation_en": "RSI (Relative Strength Index) is a 0–100 score of how fast and how far a stock has risen recently. A reading above 70 is called 'overbought': the stock has climbed so quickly that a pause or pullback is more likely. Today more than 20 candidates had RSI above 70, so we chose stocks in the 55–70 range, which still have upward momentum and more room to rise.",
-    "explanation_zh": "相對強弱指數（RSI）是一個0至100的指標，量度股票近期升勢的速度和幅度。RSI高於70稱為「超買」，代表股價短期升得太急，隨時可能回吐或整固。今日有超過20隻候選股RSI高於70，因此我們選擇RSI在55至70之間的股票，它們仍有上升動能，亦保留了較多上升空間。"
+    "term": "Neutral Market",
+    "explanation_en": "A neutral market is when the major indexes barely move, so there's no clear sign of whether prices are heading up or down. On days like this, investors usually stay put and avoid big bets. They only add a new position when one stock shows unusually strong signals of its own.",
+    "explanation_zh": "所謂「中性市況」，是指主要指數升跌幅極小，市場沒有明確方向。在這類交易日，投資者一般按兵不動，避免大手押注；只有當個別股份本身出現特別強勁的訊號時，才會考慮建立新倉位。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly today, with the S&P 500 up 0.7% and the NASDAQ up 0.5%, so the day counts as risk-on. Gains were wide across the screened names: dozens of stocks, including large caps like NVDA and GOOGL, are trading above their 20-day averages with bullish MACD crossovers. No news headlines were provided today, so this explanation relies only on price and momentum data, not specific news.",
-    "summary_zh": "美股今日普遍走高，標普500指數升0.7%，納斯達克指數升0.5%，市場情緒偏向積極（risk-on）。升勢相當廣泛：篩選名單中數十隻股票，包括NVDA、GOOGL等大型股，股價都高於20日均線，MACD亦出現看漲交叉。由於今日沒有提供新聞標題，以上分析只依據價格及動能數據，並未引用具體消息。",
+    "summary_en": "US stocks were nearly flat today: the S&P 500 rose 0.3% and the NASDAQ rose 0.1%, so the market had no clear direction. No news headlines were supplied with today's data, so we can't pin the move on any specific event. Volume tends to thin out in the run-up to the holidays, and quiet sessions like this are common in late December.",
+    "summary_zh": "美股今日窄幅上落，標普500指數微升0.3%，納斯達克指數僅升0.1%，大市方向未明。由於今日數據未附相關新聞標題，暫時難以把升跌歸因於單一事件。臨近年底假期，成交量往往轉淡，十二月下旬出現這類平靜交易日並不罕見。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "GTX",
+      "ticker": "CHWY",
       "conviction": "medium",
-      "reasoning": "Score 95 with RSI 64.6 in the healthy bullish range, a bullish MACD crossover with a rising histogram, and price above SMA-20; there is no volume surge, so it misses full high-conviction confirmation."
-    },
-    {
-      "action": "BUY",
-      "ticker": "CAI",
-      "conviction": "medium",
-      "reasoning": "Score 95 with RSI 61.0 and room to run, MACD momentum rising and price above SMA-20, which makes it a good fit for the last open slot; there is no volume surge, so conviction stays medium."
+      "reasoning": "CHWY scores 95 with three bullish signals: RSI at 65.6 (strong but not overbought), MACD above its signal line with a rising histogram, and price above its 20-day average. Its low share price also lets us use most of the $648 in spare cash to fill an open slot."
     }
   ],
   "outcomes": {
