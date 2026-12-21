@@ -1,22 +1,22 @@
 {
   "date": "2026-12-21",
-  "briefing": "Markets edged higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. That is a steady, neutral day, neither strongly risk-on nor risk-off. The portfolio is up 62.9% overall and has $648 in cash with two open slots, so we're putting that cash into one medium-conviction position in MRCY rather than leaving it idle. All existing holdings stay in place and will be managed by their stop-losses and profit targets.",
+  "briefing": "Stocks rose modestly today: the S&P 500 gained 0.7% and the NASDAQ 0.5%, which counts as a neutral day. Cash is above the $500 threshold and 2 slots are open, so I'm adding one medium-sized position in Roblox (RBLX). It has clean momentum signals and is not overbought, unlike most of today's list. All 8 current positions stay as they are, and their automatic stop-loss and profit-target rules keep running.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the return you lose by leaving money uninvested while the market rises. Our cash was over $500 and we had empty slots, so we put it to work in a carefully chosen stock instead of letting it sit idle. This is a balance: you shouldn't chase every move, but too much idle cash can quietly drag down long-term returns.",
-    "explanation_zh": "「現金拖累」是指在市場上升時，資金閒置未有投資而錯失的回報。今日組合現金超過500美元，而且仍有空置持倉名額，因此我們選擇審慎地將資金投入一隻股票，而非任由現金閒置。投資要取得平衡：不應盲目追逐每一次波動，但長期持有過多現金亦會悄悄拖低整體回報。"
+    "term": "Overbought (RSI > 70)",
+    "explanation_en": "The Relative Strength Index (RSI) is a score from 0 to 100 that shows how fast and how far a stock's price has moved recently. A reading above 70 is called 'overbought': the stock has risen so quickly that it often pauses or pulls back soon after. That's why today's buy went to a stock with an RSI in the 55–70 range rather than one of the many names above 70.",
+    "explanation_zh": "相對強弱指數（RSI）是一個介乎0至100的指標，用以衡量股價近期升跌的速度與幅度。當RSI高於70，即屬「超買」，代表股價短時間內升得太急，之後往往會出現整固或回吐。因此今日選擇買入RSI處於55至70區間的股票，而非名單上眾多RSI已逾70的個股。"
   },
   "market_education": {
-    "summary_en": "US stocks closed modestly higher, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. Gains were spread out rather than driven by one big theme, and many mid-cap and industrial names kept their recent upward momentum. No news headlines were provided today, so we can't link the move to a specific news event.",
-    "summary_zh": "美股今日溫和收高，標普500指數上漲0.5%，納斯達克指數上漲0.3%。漲勢分佈較廣，並非由單一主題推動，不少中型股及工業股延續近期的上升動能。由於今日未有提供新聞資料，暫未能將市況走勢歸因於特定消息。",
+    "summary_en": "Stocks rose broadly but modestly today: the S&P 500 gained 0.7% and the NASDAQ 0.5%, so this was a steady advance rather than a strong rally. Many stocks on the screened list are now overbought (RSI above 70), including GM, F, RIVN and CALX. That suggests the recent rally is getting stretched in the short term. No news headlines came with today's data, so I can't link the move to a specific event.",
+    "summary_zh": "今日美股普遍溫和走高，標普500指數升0.7%，納斯達克升0.5%，屬穩步上揚而非強勢急升。篩選名單中不少個股已進入超買區（RSI高於70），包括GM、F、RIVN及CALX，反映近期升勢短線或已偏急。由於今日數據未附相關新聞標題，暫無法將升勢歸因於特定事件。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "MRCY",
+      "ticker": "RBLX",
       "conviction": "medium",
-      "reasoning": "MRCY has one of the top momentum scores (95). Its MACD is above the signal line, the MACD histogram is rising and the price is above its 20-day average, but there is no volume surge and RSI is near overbought at 68.9, so conviction is medium."
+      "reasoning": "RBLX is tied for the top score (90). Its RSI of 66.7 is bullish but not yet overbought, its MACD has crossed above the signal line, and its price is about 5% above the SMA-20. There is no volume surge, so conviction is medium, not high."
     }
   ],
   "outcomes": {

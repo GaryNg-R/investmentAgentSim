@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-21T20:00:43.453675+00:00",
+  "saved_at": "2026-12-21T21:00:45.291986+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "MRCY",
+        "ticker": "RBLX",
         "conviction": "medium",
-        "reasoning": "MRCY has one of the top momentum scores (95). Its MACD is above the signal line, the MACD histogram is rising and the price is above its 20-day average, but there is no volume surge and RSI is near overbought at 68.9, so conviction is medium."
+        "reasoning": "RBLX is tied for the top score (90). Its RSI of 66.7 is bullish but not yet overbought, its MACD has crossed above the signal line, and its price is about 5% above the SMA-20. There is no volume surge, so conviction is medium, not high."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets edged higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. That is a steady, neutral day, neither strongly risk-on nor risk-off. The portfolio is up 62.9% overall and has $648 in cash with two open slots, so we're putting that cash into one medium-conviction position in MRCY rather than leaving it idle. All existing holdings stay in place and will be managed by their stop-losses and profit targets.",
+    "briefing": "Stocks rose modestly today: the S&P 500 gained 0.7% and the NASDAQ 0.5%, which counts as a neutral day. Cash is above the $500 threshold and 2 slots are open, so I'm adding one medium-sized position in Roblox (RBLX). It has clean momentum signals and is not overbought, unlike most of today's list. All 8 current positions stay as they are, and their automatic stop-loss and profit-target rules keep running.",
     "market_education": {
-      "summary_en": "US stocks closed modestly higher, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. Gains were spread out rather than driven by one big theme, and many mid-cap and industrial names kept their recent upward momentum. No news headlines were provided today, so we can't link the move to a specific news event.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u6eab\u548c\u6536\u9ad8\uff0c\u6a19\u666e500\u6307\u6578\u4e0a\u6f320.5%\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0a\u6f320.3%\u3002\u6f32\u52e2\u5206\u4f48\u8f03\u5ee3\uff0c\u4e26\u975e\u7531\u55ae\u4e00\u4e3b\u984c\u63a8\u52d5\uff0c\u4e0d\u5c11\u4e2d\u578b\u80a1\u53ca\u5de5\u696d\u80a1\u5ef6\u7e8c\u8fd1\u671f\u7684\u4e0a\u5347\u52d5\u80fd\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u8cc7\u6599\uff0c\u66ab\u672a\u80fd\u5c07\u5e02\u6cc1\u8d70\u52e2\u6b78\u56e0\u65bc\u7279\u5b9a\u6d88\u606f\u3002",
+      "summary_en": "Stocks rose broadly but modestly today: the S&P 500 gained 0.7% and the NASDAQ 0.5%, so this was a steady advance rather than a strong rally. Many stocks on the screened list are now overbought (RSI above 70), including GM, F, RIVN and CALX. That suggests the recent rally is getting stretched in the short term. No news headlines came with today's data, so I can't link the move to a specific event.",
+      "summary_zh": "\u4eca\u65e5\u7f8e\u80a1\u666e\u904d\u6eab\u548c\u8d70\u9ad8\uff0c\u6a19\u666e500\u6307\u6578\u53470.7%\uff0c\u7d0d\u65af\u9054\u514b\u53470.5%\uff0c\u5c6c\u7a69\u6b65\u4e0a\u63da\u800c\u975e\u5f37\u52e2\u6025\u5347\u3002\u7be9\u9078\u540d\u55ae\u4e2d\u4e0d\u5c11\u500b\u80a1\u5df2\u9032\u5165\u8d85\u8cb7\u5340\uff08RSI\u9ad8\u65bc70\uff09\uff0c\u5305\u62ecGM\u3001F\u3001RIVN\u53caCALX\uff0c\u53cd\u6620\u8fd1\u671f\u5347\u52e2\u77ed\u7dda\u6216\u5df2\u504f\u6025\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u66ab\u7121\u6cd5\u5c07\u5347\u52e2\u6b78\u56e0\u65bc\u7279\u5b9a\u4e8b\u4ef6\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Cash Drag",
-      "explanation_en": "Cash drag is the return you lose by leaving money uninvested while the market rises. Our cash was over $500 and we had empty slots, so we put it to work in a carefully chosen stock instead of letting it sit idle. This is a balance: you shouldn't chase every move, but too much idle cash can quietly drag down long-term returns.",
-      "explanation_zh": "\u300c\u73fe\u91d1\u62d6\u7d2f\u300d\u662f\u6307\u5728\u5e02\u5834\u4e0a\u5347\u6642\uff0c\u8cc7\u91d1\u9592\u7f6e\u672a\u6709\u6295\u8cc7\u800c\u932f\u5931\u7684\u56de\u5831\u3002\u4eca\u65e5\u7d44\u5408\u73fe\u91d1\u8d85\u904e500\u7f8e\u5143\uff0c\u800c\u4e14\u4ecd\u6709\u7a7a\u7f6e\u6301\u5009\u540d\u984d\uff0c\u56e0\u6b64\u6211\u5011\u9078\u64c7\u5be9\u614e\u5730\u5c07\u8cc7\u91d1\u6295\u5165\u4e00\u96bb\u80a1\u7968\uff0c\u800c\u975e\u4efb\u7531\u73fe\u91d1\u9592\u7f6e\u3002\u6295\u8cc7\u8981\u53d6\u5f97\u5e73\u8861\uff1a\u4e0d\u61c9\u76f2\u76ee\u8ffd\u9010\u6bcf\u4e00\u6b21\u6ce2\u52d5\uff0c\u4f46\u9577\u671f\u6301\u6709\u904e\u591a\u73fe\u91d1\u4ea6\u6703\u6084\u6084\u62d6\u4f4e\u6574\u9ad4\u56de\u5831\u3002"
+      "term": "Overbought (RSI > 70)",
+      "explanation_en": "The Relative Strength Index (RSI) is a score from 0 to 100 that shows how fast and how far a stock's price has moved recently. A reading above 70 is called 'overbought': the stock has risen so quickly that it often pauses or pulls back soon after. That's why today's buy went to a stock with an RSI in the 55\u201370 range rather than one of the many names above 70.",
+      "explanation_zh": "\u76f8\u5c0d\u5f37\u5f31\u6307\u6578\uff08RSI\uff09\u662f\u4e00\u500b\u4ecb\u4e4e0\u81f3100\u7684\u6307\u6a19\uff0c\u7528\u4ee5\u8861\u91cf\u80a1\u50f9\u8fd1\u671f\u5347\u8dcc\u7684\u901f\u5ea6\u8207\u5e45\u5ea6\u3002\u7576RSI\u9ad8\u65bc70\uff0c\u5373\u5c6c\u300c\u8d85\u8cb7\u300d\uff0c\u4ee3\u8868\u80a1\u50f9\u77ed\u6642\u9593\u5167\u5347\u5f97\u592a\u6025\uff0c\u4e4b\u5f8c\u5f80\u5f80\u6703\u51fa\u73fe\u6574\u56fa\u6216\u56de\u5410\u3002\u56e0\u6b64\u4eca\u65e5\u9078\u64c7\u8cb7\u5165RSI\u8655\u65bc55\u81f370\u5340\u9593\u7684\u80a1\u7968\uff0c\u800c\u975e\u540d\u55ae\u4e0a\u773e\u591aRSI\u5df2\u903e70\u7684\u500b\u80a1\u3002"
     }
   }
 }
