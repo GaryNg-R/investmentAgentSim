@@ -1,22 +1,22 @@
 {
   "date": "2026-12-21",
-  "briefing": "Markets edged higher today. The S&P 500 rose 0.5% and the NASDAQ rose 0.3%, a calm and neutral session. We have $648 in cash and 2 open slots, so we're using the cash on one position: NVDA, the only candidate that meets all four of our confirmation signals. We're keeping all 8 existing holdings and letting the automatic stop-losses and profit targets do their job.",
+  "briefing": "Markets edged higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. That is a steady, neutral day, neither strongly risk-on nor risk-off. The portfolio is up 62.9% overall and has $648 in cash with two open slots, so we're putting that cash into one medium-conviction position in MRCY rather than leaving it idle. All existing holdings stay in place and will be managed by their stop-losses and profit targets.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking that a stock's price move comes with heavier-than-usual trading. When a stock rises on a volume surge, like NVDA trading at more than 1.5 times its 20-day average today, it suggests large investors are buying, not just a handful of small trades. Price moves backed by strong volume are generally more reliable than moves on thin trading.",
-    "explanation_zh": "成交量確認是指在股價變動的同時，檢視成交是否明顯高於平常水平。當股價上升並伴隨成交量急增，例如NVDA今日成交量超過20日平均的1.5倍，往往反映大型機構資金正在入市，而不只是零星的小額買盤。有成交量支持的升勢，一般比淡靜成交下的升勢更為可靠。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the return you lose by leaving money uninvested while the market rises. Our cash was over $500 and we had empty slots, so we put it to work in a carefully chosen stock instead of letting it sit idle. This is a balance: you shouldn't chase every move, but too much idle cash can quietly drag down long-term returns.",
+    "explanation_zh": "「現金拖累」是指在市場上升時，資金閒置未有投資而錯失的回報。今日組合現金超過500美元，而且仍有空置持倉名額，因此我們選擇審慎地將資金投入一隻股票，而非任由現金閒置。投資要取得平衡：不應盲目追逐每一次波動，但長期持有過多現金亦會悄悄拖低整體回報。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted modestly higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%, a calm session with no strong move either way. No news headlines were provided for today, so we can't name a specific cause for the move. Gains this small usually reflect routine positioning, which is common in the quieter, lower-volume trading of the late-December holiday period.",
-    "summary_zh": "美股今日溫和走高，標普500指數升0.5%，納指升0.3%，整體走勢平穩，未見明確方向。由於今日未有提供相關新聞標題，因此無法指出帶動走勢的具體消息。如此輕微的升幅多屬一般倉位調整，在十二月下旬假期前成交較淡的時段亦屬常見。",
+    "summary_en": "US stocks closed modestly higher, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. Gains were spread out rather than driven by one big theme, and many mid-cap and industrial names kept their recent upward momentum. No news headlines were provided today, so we can't link the move to a specific news event.",
+    "summary_zh": "美股今日溫和收高，標普500指數上漲0.5%，納斯達克指數上漲0.3%。漲勢分佈較廣，並非由單一主題推動，不少中型股及工業股延續近期的上升動能。由於今日未有提供新聞資料，暫未能將市況走勢歸因於特定消息。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "MRCY",
       "conviction": "medium",
-      "reasoning": "NVDA is the only top-scored candidate that meets all four confirmation signals (bullish MACD crossover, RSI 69.6 just under overbought, price above SMA-20, and a volume surge above 1.5x average), but its RSI near 70 and a neutral market call for medium conviction."
+      "reasoning": "MRCY has one of the top momentum scores (95). Its MACD is above the signal line, the MACD histogram is rising and the price is above its 20-day average, but there is no volume surge and RSI is near overbought at 68.9, so conviction is medium."
     }
   ],
   "outcomes": {

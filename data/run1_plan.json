@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-21T19:00:41.985864+00:00",
+  "saved_at": "2026-12-21T20:00:43.453675+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "NVDA",
+        "ticker": "MRCY",
         "conviction": "medium",
-        "reasoning": "NVDA is the only top-scored candidate that meets all four confirmation signals (bullish MACD crossover, RSI 69.6 just under overbought, price above SMA-20, and a volume surge above 1.5x average), but its RSI near 70 and a neutral market call for medium conviction."
+        "reasoning": "MRCY has one of the top momentum scores (95). Its MACD is above the signal line, the MACD histogram is rising and the price is above its 20-day average, but there is no volume surge and RSI is near overbought at 68.9, so conviction is medium."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets edged higher today. The S&P 500 rose 0.5% and the NASDAQ rose 0.3%, a calm and neutral session. We have $648 in cash and 2 open slots, so we're using the cash on one position: NVDA, the only candidate that meets all four of our confirmation signals. We're keeping all 8 existing holdings and letting the automatic stop-losses and profit targets do their job.",
+    "briefing": "Markets edged higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. That is a steady, neutral day, neither strongly risk-on nor risk-off. The portfolio is up 62.9% overall and has $648 in cash with two open slots, so we're putting that cash into one medium-conviction position in MRCY rather than leaving it idle. All existing holdings stay in place and will be managed by their stop-losses and profit targets.",
     "market_education": {
-      "summary_en": "US stocks drifted modestly higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%, a calm session with no strong move either way. No news headlines were provided for today, so we can't name a specific cause for the move. Gains this small usually reflect routine positioning, which is common in the quieter, lower-volume trading of the late-December holiday period.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u6eab\u548c\u8d70\u9ad8\uff0c\u6a19\u666e500\u6307\u6578\u53470.5%\uff0c\u7d0d\u6307\u53470.3%\uff0c\u6574\u9ad4\u8d70\u52e2\u5e73\u7a69\uff0c\u672a\u898b\u660e\u78ba\u65b9\u5411\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u56e0\u6b64\u7121\u6cd5\u6307\u51fa\u5e36\u52d5\u8d70\u52e2\u7684\u5177\u9ad4\u6d88\u606f\u3002\u5982\u6b64\u8f15\u5fae\u7684\u5347\u5e45\u591a\u5c6c\u4e00\u822c\u5009\u4f4d\u8abf\u6574\uff0c\u5728\u5341\u4e8c\u6708\u4e0b\u65ec\u5047\u671f\u524d\u6210\u4ea4\u8f03\u6de1\u7684\u6642\u6bb5\u4ea6\u5c6c\u5e38\u898b\u3002",
+      "summary_en": "US stocks closed modestly higher, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. Gains were spread out rather than driven by one big theme, and many mid-cap and industrial names kept their recent upward momentum. No news headlines were provided today, so we can't link the move to a specific news event.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u6eab\u548c\u6536\u9ad8\uff0c\u6a19\u666e500\u6307\u6578\u4e0a\u6f320.5%\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0a\u6f320.3%\u3002\u6f32\u52e2\u5206\u4f48\u8f03\u5ee3\uff0c\u4e26\u975e\u7531\u55ae\u4e00\u4e3b\u984c\u63a8\u52d5\uff0c\u4e0d\u5c11\u4e2d\u578b\u80a1\u53ca\u5de5\u696d\u80a1\u5ef6\u7e8c\u8fd1\u671f\u7684\u4e0a\u5347\u52d5\u80fd\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u8cc7\u6599\uff0c\u66ab\u672a\u80fd\u5c07\u5e02\u6cc1\u8d70\u52e2\u6b78\u56e0\u65bc\u7279\u5b9a\u6d88\u606f\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Volume Confirmation",
-      "explanation_en": "Volume confirmation means checking that a stock's price move comes with heavier-than-usual trading. When a stock rises on a volume surge, like NVDA trading at more than 1.5 times its 20-day average today, it suggests large investors are buying, not just a handful of small trades. Price moves backed by strong volume are generally more reliable than moves on thin trading.",
-      "explanation_zh": "\u6210\u4ea4\u91cf\u78ba\u8a8d\u662f\u6307\u5728\u80a1\u50f9\u8b8a\u52d5\u7684\u540c\u6642\uff0c\u6aa2\u8996\u6210\u4ea4\u662f\u5426\u660e\u986f\u9ad8\u65bc\u5e73\u5e38\u6c34\u5e73\u3002\u7576\u80a1\u50f9\u4e0a\u5347\u4e26\u4f34\u96a8\u6210\u4ea4\u91cf\u6025\u589e\uff0c\u4f8b\u5982NVDA\u4eca\u65e5\u6210\u4ea4\u91cf\u8d85\u904e20\u65e5\u5e73\u5747\u76841.5\u500d\uff0c\u5f80\u5f80\u53cd\u6620\u5927\u578b\u6a5f\u69cb\u8cc7\u91d1\u6b63\u5728\u5165\u5e02\uff0c\u800c\u4e0d\u53ea\u662f\u96f6\u661f\u7684\u5c0f\u984d\u8cb7\u76e4\u3002\u6709\u6210\u4ea4\u91cf\u652f\u6301\u7684\u5347\u52e2\uff0c\u4e00\u822c\u6bd4\u6de1\u975c\u6210\u4ea4\u4e0b\u7684\u5347\u52e2\u66f4\u70ba\u53ef\u9760\u3002"
+      "term": "Cash Drag",
+      "explanation_en": "Cash drag is the return you lose by leaving money uninvested while the market rises. Our cash was over $500 and we had empty slots, so we put it to work in a carefully chosen stock instead of letting it sit idle. This is a balance: you shouldn't chase every move, but too much idle cash can quietly drag down long-term returns.",
+      "explanation_zh": "\u300c\u73fe\u91d1\u62d6\u7d2f\u300d\u662f\u6307\u5728\u5e02\u5834\u4e0a\u5347\u6642\uff0c\u8cc7\u91d1\u9592\u7f6e\u672a\u6709\u6295\u8cc7\u800c\u932f\u5931\u7684\u56de\u5831\u3002\u4eca\u65e5\u7d44\u5408\u73fe\u91d1\u8d85\u904e500\u7f8e\u5143\uff0c\u800c\u4e14\u4ecd\u6709\u7a7a\u7f6e\u6301\u5009\u540d\u984d\uff0c\u56e0\u6b64\u6211\u5011\u9078\u64c7\u5be9\u614e\u5730\u5c07\u8cc7\u91d1\u6295\u5165\u4e00\u96bb\u80a1\u7968\uff0c\u800c\u975e\u4efb\u7531\u73fe\u91d1\u9592\u7f6e\u3002\u6295\u8cc7\u8981\u53d6\u5f97\u5e73\u8861\uff1a\u4e0d\u61c9\u76f2\u76ee\u8ffd\u9010\u6bcf\u4e00\u6b21\u6ce2\u52d5\uff0c\u4f46\u9577\u671f\u6301\u6709\u904e\u591a\u73fe\u91d1\u4ea6\u6703\u6084\u6084\u62d6\u4f4e\u6574\u9ad4\u56de\u5831\u3002"
     }
   }
 }
