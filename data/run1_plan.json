@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-21T17:00:41.316419+00:00",
+  "saved_at": "2026-12-21T18:00:42.140853+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
@@ -7,20 +7,20 @@
         "action": "BUY",
         "ticker": "CHWY",
         "conviction": "medium",
-        "reasoning": "CHWY scores 95 with three bullish signals: RSI at 65.6 (strong but not overbought), MACD above its signal line with a rising histogram, and price above its 20-day average. Its low share price also lets us use most of the $648 in spare cash to fill an open slot."
+        "reasoning": "CHWY is the only candidate showing all four confirmation signals today: RSI 68.5 below overbought, a bullish MACD crossover with a rising histogram, price above the SMA-20, and a volume surge above 1.5x average, which points to institutional buying rather than a random spike."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "The market was flat to slightly up today, with the S&P 500 up 0.3% and NASDAQ up 0.1%. We have two empty slots and more than $500 in cash, so we are adding one medium-conviction position in CHWY, which has strong momentum without being overbought. We are holding all 8 current positions and letting the automatic stop-losses and profit targets do their job.",
+    "briefing": "Stocks edged higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. That is a calm, neutral day rather than a strong rally. We have about $648 in cash and 2 open slots, so we are putting that cash into CHWY, the one candidate that passes every check, and keeping all 8 current positions so their automatic stop-losses and profit targets can do their job. We are skipping the many candidates with RSI above 70 because they look overextended, and chasing them late carries higher drawdown risk.",
     "market_education": {
-      "summary_en": "US stocks were nearly flat today: the S&P 500 rose 0.3% and the NASDAQ rose 0.1%, so the market had no clear direction. No news headlines were supplied with today's data, so we can't pin the move on any specific event. Volume tends to thin out in the run-up to the holidays, and quiet sessions like this are common in late December.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u7a84\u5e45\u4e0a\u843d\uff0c\u6a19\u666e500\u6307\u6578\u5fae\u53470.3%\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u50c5\u53470.1%\uff0c\u5927\u5e02\u65b9\u5411\u672a\u660e\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u66ab\u6642\u96e3\u4ee5\u628a\u5347\u8dcc\u6b78\u56e0\u65bc\u55ae\u4e00\u4e8b\u4ef6\u3002\u81e8\u8fd1\u5e74\u5e95\u5047\u671f\uff0c\u6210\u4ea4\u91cf\u5f80\u5f80\u8f49\u6de1\uff0c\u5341\u4e8c\u6708\u4e0b\u65ec\u51fa\u73fe\u9019\u985e\u5e73\u975c\u4ea4\u6613\u65e5\u4e26\u4e0d\u7f55\u898b\u3002",
+      "summary_en": "US stocks rose modestly today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%, a calm session without a clear market-wide catalyst. Large-cap stocks outside tech did slightly better, and many smaller momentum names such as HSAI, U and VST pushed further into overbought territory. With no headline news supplied for today, the move looks like steady late-December positioning rather than a reaction to a specific event.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u6eab\u548c\u4e0a\u63da\uff0c\u6a19\u666e500\u6307\u6578\u53470.5%\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53470.3%\uff0c\u5168\u65e5\u8d70\u52e2\u5e73\u7a69\uff0c\u4e26\u7121\u660e\u78ba\u7684\u5e02\u5834\u50ac\u5316\u56e0\u7d20\u3002\u79d1\u6280\u80a1\u4ee5\u5916\u7684\u5927\u578b\u80a1\u8868\u73fe\u7565\u52dd\u4e00\u7c4c\uff0c\u800cHSAI\u3001U\u53caVST\u7b49\u4e2d\u5c0f\u578b\u52d5\u80fd\u80a1\u5247\u9032\u4e00\u6b65\u5347\u5165\u8d85\u8cb7\u5340\u9593\u3002\u7531\u65bc\u4eca\u65e5\u4e26\u7121\u76f8\u95dc\u65b0\u805e\u982d\u689d\u53ef\u4f9b\u53c3\u8003\uff0c\u5927\u5e02\u5347\u52e2\u8f03\u4f3c\u5e74\u5e95\u524d\u7684\u7a69\u6b65\u4f48\u5c40\uff0c\u800c\u975e\u5c0d\u500b\u5225\u6d88\u606f\u7684\u53cd\u61c9\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Neutral Market",
-      "explanation_en": "A neutral market is when the major indexes barely move, so there's no clear sign of whether prices are heading up or down. On days like this, investors usually stay put and avoid big bets. They only add a new position when one stock shows unusually strong signals of its own.",
-      "explanation_zh": "\u6240\u8b02\u300c\u4e2d\u6027\u5e02\u6cc1\u300d\uff0c\u662f\u6307\u4e3b\u8981\u6307\u6578\u5347\u8dcc\u5e45\u6975\u5c0f\uff0c\u5e02\u5834\u6c92\u6709\u660e\u78ba\u65b9\u5411\u3002\u5728\u9019\u985e\u4ea4\u6613\u65e5\uff0c\u6295\u8cc7\u8005\u4e00\u822c\u6309\u5175\u4e0d\u52d5\uff0c\u907f\u514d\u5927\u624b\u62bc\u6ce8\uff1b\u53ea\u6709\u7576\u500b\u5225\u80a1\u4efd\u672c\u8eab\u51fa\u73fe\u7279\u5225\u5f37\u52c1\u7684\u8a0a\u865f\u6642\uff0c\u624d\u6703\u8003\u616e\u5efa\u7acb\u65b0\u5009\u4f4d\u3002"
+      "term": "Signal Confirmation",
+      "explanation_en": "Signal confirmation means waiting for several independent indicators to agree before you buy, instead of acting on just one. Today CHWY had healthy momentum (RSI below 70), a bullish MACD crossover, a price above its 20-day average and unusually high trading volume all at once. That made it a stronger buy than stocks that rose sharply but are already overbought.",
+      "explanation_zh": "\u8a0a\u865f\u78ba\u8a8d\u662f\u6307\u5728\u8cb7\u5165\u524d\uff0c\u5148\u7b49\u5f85\u591a\u500b\u7368\u7acb\u6307\u6a19\u540c\u6642\u767c\u51fa\u4e00\u81f4\u8a0a\u865f\uff0c\u800c\u975e\u55ae\u6191\u4e00\u9805\u6307\u6a19\u4fbf\u5165\u5e02\u3002\u4eca\u65e5CHWY\u540c\u6642\u5177\u5099\u5065\u5eb7\u52d5\u80fd\uff08RSI\u4f4e\u65bc70\uff09\u3001MACD\u9ec3\u91d1\u4ea4\u53c9\u3001\u80a1\u50f9\u4f01\u7a6920\u65e5\u5e73\u5747\u7dda\u4e4b\u4e0a\uff0c\u4ee5\u53ca\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u591a\u9805\u689d\u4ef6\u540c\u6b65\u51fa\u73fe\u3002\u56e0\u6b64\uff0c\u5176\u8cb7\u5165\u7406\u64da\u6bd4\u90a3\u4e9b\u5df2\u5927\u5e45\u4e0a\u5347\u3001\u8655\u65bc\u8d85\u8cb7\u5340\u9593\u7684\u80a1\u7968\u66f4\u70ba\u5145\u5206\u3002"
     }
   }
 }
