@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-21",
+  "briefing": "Stocks rose broadly today: the NASDAQ gained 1.9% and the S&P 500 gained 1.5%, a clear risk-on day. The portfolio is almost fully invested. Only $51.58 is in cash, well below the $500 buy threshold, so we cannot open new positions even with 2 slots free. All 8 holdings stay as they are. The automatic +12% profit targets and -7% stop-losses keep running. ASTS is close to its target at about +8% above our average cost.",
+  "daily_lesson": {
+    "term": "Fully Invested Portfolio",
+    "explanation_en": "A portfolio is fully invested when nearly all of its money is in stocks and very little is left as cash. That works well on strong up days like today, because every dollar benefits from the rise. The trade-off is that there is no spare cash to buy new opportunities when they appear, so you have to wait until a position is sold.",
+    "explanation_zh": "「滿倉」是指投資組合幾乎所有資金都已投入股票，只剩極少現金。在今日這類大升市中，滿倉的好處是每一分錢都能受惠於升幅；但代價是遇上新的投資機會時沒有餘錢入市，須待現有持倉止賺或止蝕沽出、資金回籠後才能再部署。"
+  },
+  "market_education": {
+    "summary_en": "Major U.S. indexes rose broadly today, led by tech: the NASDAQ gained 1.9% and the S&P 500 gained 1.5%. The gains reached past mega-caps like AAPL, AMZN and NVDA into financials (BAC), semiconductors (INTC) and speculative names in quantum computing and space (IONQ, RGTI, ASTS), which points to strong investor appetite for risk. No news headlines were provided in today's data, so we can't name a specific cause. The many volume surges and MACD crossovers suggest institutional buyers are adding exposure into year-end.",
+    "summary_zh": "美股今日全面走高，科技股領漲：納斯達克指數升1.9%，標普500指數升1.5%。升勢不限於蘋果、亞馬遜、輝達等大型股，亦擴散至金融股（美國銀行）、半導體股（英特爾），以及量子運算與太空概念等投機題材股（IONQ、RGTI、ASTS），反映市場風險胃納強勁。由於今日數據未附新聞標題，無法指出具體觸發因素。多隻股份出現成交量急增及MACD黃金交叉，顯示機構資金正於年底前加倉。",
+    "sources": []
+  },
+  "trades": [],
+  "outcomes": {
+    "total_value": 15727.075089931488,
+    "cash": 151.5825743675232,
+    "pnl_dollar": 5727.075089931488,
+    "pnl_pct": 57.27075089931488,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      },
+      {
+        "ticker": "ASTS",
+        "shares": 72.0,
+        "avg_cost": 25.979999542236328
+      }
+    ]
+  }
+}
