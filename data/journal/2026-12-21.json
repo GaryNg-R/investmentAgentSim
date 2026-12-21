@@ -1,22 +1,22 @@
 {
   "date": "2026-12-21",
-  "briefing": "Stocks edged higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%. That is a calm, neutral day rather than a strong rally. We have about $648 in cash and 2 open slots, so we are putting that cash into CHWY, the one candidate that passes every check, and keeping all 8 current positions so their automatic stop-losses and profit targets can do their job. We are skipping the many candidates with RSI above 70 because they look overextended, and chasing them late carries higher drawdown risk.",
+  "briefing": "Markets edged higher today. The S&P 500 rose 0.5% and the NASDAQ rose 0.3%, a calm and neutral session. We have $648 in cash and 2 open slots, so we're using the cash on one position: NVDA, the only candidate that meets all four of our confirmation signals. We're keeping all 8 existing holdings and letting the automatic stop-losses and profit targets do their job.",
   "daily_lesson": {
-    "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting for several independent indicators to agree before you buy, instead of acting on just one. Today CHWY had healthy momentum (RSI below 70), a bullish MACD crossover, a price above its 20-day average and unusually high trading volume all at once. That made it a stronger buy than stocks that rose sharply but are already overbought.",
-    "explanation_zh": "訊號確認是指在買入前，先等待多個獨立指標同時發出一致訊號，而非單憑一項指標便入市。今日CHWY同時具備健康動能（RSI低於70）、MACD黃金交叉、股價企穩20日平均線之上，以及成交量明顯放大，多項條件同步出現。因此，其買入理據比那些已大幅上升、處於超買區間的股票更為充分。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking that a stock's price move comes with heavier-than-usual trading. When a stock rises on a volume surge, like NVDA trading at more than 1.5 times its 20-day average today, it suggests large investors are buying, not just a handful of small trades. Price moves backed by strong volume are generally more reliable than moves on thin trading.",
+    "explanation_zh": "成交量確認是指在股價變動的同時，檢視成交是否明顯高於平常水平。當股價上升並伴隨成交量急增，例如NVDA今日成交量超過20日平均的1.5倍，往往反映大型機構資金正在入市，而不只是零星的小額買盤。有成交量支持的升勢，一般比淡靜成交下的升勢更為可靠。"
   },
   "market_education": {
-    "summary_en": "US stocks rose modestly today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%, a calm session without a clear market-wide catalyst. Large-cap stocks outside tech did slightly better, and many smaller momentum names such as HSAI, U and VST pushed further into overbought territory. With no headline news supplied for today, the move looks like steady late-December positioning rather than a reaction to a specific event.",
-    "summary_zh": "美股今日溫和上揚，標普500指數升0.5%，納斯達克指數升0.3%，全日走勢平穩，並無明確的市場催化因素。科技股以外的大型股表現略勝一籌，而HSAI、U及VST等中小型動能股則進一步升入超買區間。由於今日並無相關新聞頭條可供參考，大市升勢較似年底前的穩步佈局，而非對個別消息的反應。",
+    "summary_en": "US stocks drifted modestly higher today, with the S&P 500 up 0.5% and the NASDAQ up 0.3%, a calm session with no strong move either way. No news headlines were provided for today, so we can't name a specific cause for the move. Gains this small usually reflect routine positioning, which is common in the quieter, lower-volume trading of the late-December holiday period.",
+    "summary_zh": "美股今日溫和走高，標普500指數升0.5%，納指升0.3%，整體走勢平穩，未見明確方向。由於今日未有提供相關新聞標題，因此無法指出帶動走勢的具體消息。如此輕微的升幅多屬一般倉位調整，在十二月下旬假期前成交較淡的時段亦屬常見。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "CHWY",
+      "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "CHWY is the only candidate showing all four confirmation signals today: RSI 68.5 below overbought, a bullish MACD crossover with a rising histogram, price above the SMA-20, and a volume surge above 1.5x average, which points to institutional buying rather than a random spike."
+      "reasoning": "NVDA is the only top-scored candidate that meets all four confirmation signals (bullish MACD crossover, RSI 69.6 just under overbought, price above SMA-20, and a volume surge above 1.5x average), but its RSI near 70 and a neutral market call for medium conviction."
     }
   ],
   "outcomes": {
