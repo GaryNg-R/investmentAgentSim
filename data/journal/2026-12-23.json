@@ -1,14 +1,14 @@
 {
   "date": "2026-12-23",
-  "briefing": "Today's market data was unavailable, so we are treating the day as neutral with no clear direction. The portfolio is up about 62.9% overall and has two open slots and $648 in cash, which is above the $500 buy threshold. We are putting that cash into one NVDA position at medium conviction, holding all eight current positions, and letting the automatic stop-loss and profit-target rules manage exits.",
+  "briefing": "Market data was unavailable today, so the market is treated as neutral with no clear direction. The portfolio is up 62.9% overall, and with about $648 in idle cash and two open slots, we are making one medium-conviction buy of NVDA, a large, stable name with full signal confirmation. All eight existing positions are held, and their automatic stop-losses and profit targets stay in place.",
   "daily_lesson": {
     "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting for several separate indicators to point the same way before buying, instead of trusting just one. Today NVDA showed a bullish MACD crossover, a healthy RSI below 70, a price above its 20-day average, and above-normal trading volume all together. When several signals agree like this, the move is more likely to reflect real buying by large investors than a random one-day jump.",
-    "explanation_zh": "「訊號確認」是指在買入前，先等待多個獨立指標同時指向相同方向，而非單憑一個指標便作決定。今日 NVDA 同時出現 MACD 黃金交叉、RSI 處於 70 以下的健康水平、股價企穩 20 天移動平均線之上，以及成交量明顯放大。多項訊號互相印證時，升勢較大機會來自機構資金的真實買盤，而非單日的隨機波動。"
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before buying, rather than acting on just one. Today NVDA showed rising momentum, healthy RSI, price above its 20-day average, and heavy volume all at once, which suggests big investors are actually buying. When the overall market gives no clear direction, needing several signals to line up helps you avoid trades based on random noise.",
+    "explanation_zh": "訊號確認是指在買入前，等待多項獨立指標同時發出一致訊號，而非單憑一個指標便貿然入市。今日NVDA同時出現動能上升、RSI處於健康水平、股價企穩20日均線之上及成交量明顯放大，反映有機構資金實際參與。當大市方向不明時，要求多重訊號共振，有助避免被隨機波動誤導而作出錯誤交易。"
   },
   "market_education": {
-    "summary_en": "No index data or news headlines came in today, so we cannot say why the market moved or cite any sources. The screener still found many stocks with bullish technical setups, which suggests underlying momentum is holding up in the quiet days before the holidays. Without a clear market signal, we based today's decisions on stock-level technical evidence and kept the position size moderate.",
-    "summary_zh": "今日未能取得指數數據及市場新聞，因此無法判斷大市走勢的成因，亦沒有可引用的消息來源。不過，篩選結果顯示仍有不少個股呈現技術面偏好的形態，反映臨近假期、交投淡靜之際，市場動能仍算穩健。在大市訊號不明朗的情況下，今日的決策主要依據個股技術指標，並以中等注碼入市。",
+    "summary_en": "Index and news data were unavailable for today's session, so there is no confirmed driver for market moves to report. In the holiday-shortened week before Christmas, trading volume is usually light and price moves are often small or exaggerated by thin liquidity. Without a clear signal, the sensible approach is to rely on each stock's own technical setup rather than a market-wide story.",
+    "summary_zh": "今日指數及新聞數據未能取得，因此無法確認市場走勢的具體推動因素。聖誕前的假期週通常交投淡靜，成交量偏低，股價波動往往較小，或因流動性不足而被放大。在缺乏明確方向訊號的情況下，較穩妥的做法是根據個股本身的技術形態作決策，而非追逐整體市場的題材。",
     "sources": []
   },
   "trades": [
@@ -16,7 +16,7 @@
       "action": "BUY",
       "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "NVDA shows all four confirmation signals (MACD crossover with a rising histogram, RSI at 65 which is below overbought, price above SMA-20, and a volume surge), and it is the most liquid, best-established name among the top-scoring candidates."
+      "reasoning": "NVDA shows all four confirmation signals (MACD crossover, rising histogram, RSI 65 below overbought, price above SMA-20, and a volume surge), and as a liquid large cap it is a lower-risk way to put idle cash into an open slot on a day with no clear market direction."
     }
   ],
   "outcomes": {
