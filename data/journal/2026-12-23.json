@@ -1,22 +1,22 @@
 {
   "date": "2026-12-23",
-  "briefing": "We had no market data today, so we're treating the day as neutral. The portfolio is up 62.9% overall, with $648 in cash and 2 open slots. We're putting that cash into PPTA, the cleanest setup with every buy signal confirmed, at medium conviction because we can't see the wider market. We're skipping overbought names like MP, ALM and CLF, and the more volatile all-signal names like MSTR and SMDS (SMDS's RSI is right at the overbought line).",
+  "briefing": "Market data was unavailable today, so we treat conditions as neutral; there is no clear risk-on or risk-off signal. The portfolio is up 62.9% overall with 8 positions, and we are holding all of them so their stop-losses and profit targets can work. With $648 in cash and 2 open slots, we are putting the spare cash into one medium-conviction position in ANT, a strong momentum candidate that is not yet overbought, and keeping the last slot open for a clearer risk-on day.",
   "daily_lesson": {
-    "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting until several separate indicators agree before you buy, instead of acting on just one. PPTA had healthy momentum (RSI), a bullish trend signal (MACD), price above its average, and heavy trading volume all at the same time. When independent signals line up like that, the chance of a false breakout drops.",
-    "explanation_zh": "「訊號確認」是指等待多項獨立指標同時發出一致訊號才入市，而非單憑一個指標就作決定。今日 PPTA 的 RSI 處於健康動能區間、MACD 呈牛市交叉、股價企穩 20 日均線之上，加上成交量顯著放大，多項訊號同步確認，可降低假突破的風險。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the loss of potential returns when part of a portfolio sits in cash instead of being invested. If the market rises while that money sits idle, the portfolio falls behind its benchmark, such as VOO. That is why we put spare cash to work when good candidates appear, while still being picky about which ones we buy.",
+    "explanation_zh": "「現金拖累」是指投資組合中有部分資金閒置為現金、未有投入市場，因而錯失潛在回報。若大市上升而資金仍按兵不動，組合表現便會落後於VOO等基準指數。因此，當出現質素理想的候選股份時，我們會把閒置資金投入市場，但選股時仍須嚴守紀律。"
   },
   "market_education": {
-    "summary_en": "No market index data or news headlines were available today, so we can't say for sure why the market moved. Many stocks are being screened as strong, especially materials and rare-earth names like MP, USAR and MOS, which suggests investors are still buying cyclical and commodity stocks heading into the holidays. Big tech is mixed: names like MSFT, GOOGL and META are above their 20-day averages, but their MACD readings have turned negative.",
-    "summary_zh": "今日未能取得大市指數及新聞資料，因此無法確切判斷市場走勢的成因。從選股結果來看，強勢股集中於原材料及稀土板塊，如 MP、USAR 及 MOS，反映節日前資金仍偏好週期及商品相關股份。大型科技股表現分化，MSFT、GOOGL、META 等雖仍企穩 20 日均線之上，但 MACD 已轉弱。",
+    "summary_en": "Index data and news headlines were not available for today's session, so we cannot say for sure why the market moved. Holiday-week trading around December 23 is often light, with fewer participants and thinner volume, which can make price moves less meaningful. With no clear signal from the broader market, today's decisions rely only on signals from individual stocks rather than on market direction.",
+    "summary_zh": "今日大市指數數據及新聞頭條暫未能取得，因此未能確切解釋市場走勢。十二月二十三日正值聖誕假期周，市場參與者普遍減少、成交偏淡，股價波動的參考價值亦相對較低。在大市缺乏明確方向下，今日的部署主要依據個股的技術訊號，而非整體市場走勢。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "PPTA",
+      "ticker": "ANT",
       "conviction": "medium",
-      "reasoning": "PPTA has all five bullish signals: RSI 64.7 is in the healthy bullish range below overbought, MACD is above its signal line with a rising histogram, price is above its 20-day average, and volume is surging. That suggests real institutional buying."
+      "reasoning": "ANT has a top momentum score of 95, a fresh MACD bullish crossover with a rising histogram, RSI 61 with room before overbought, and its price is above the 20-day average; there is no volume surge yet, so conviction is medium rather than high."
     }
   ],
   "outcomes": {
