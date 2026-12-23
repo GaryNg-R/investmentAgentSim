@@ -1,22 +1,22 @@
 {
   "date": "2026-12-23",
-  "briefing": "Live market data was unavailable today, so the market is treated as neutral with no clear direction. The portfolio is up 62.9% and all 8 current positions are being held; their profit targets and stop-losses stay in place. With $648 in cash and 2 open slots, I am putting that cash into one new position in FTAI, the only candidate with all four buy signals. The second slot stays open until a stronger risk-on day.",
+  "briefing": "Today's market data was unavailable, so the overall direction is treated as neutral with no clear risk-on or risk-off signal. Cash ($648) is above the $500 deployment threshold and 2 slots are open, so I'm adding one medium-conviction position in ANT, the strongest fully confirmed setup. I'm keeping the other slot open for a clearer risk-on day. All 8 existing positions stay in place under their automatic stop-loss and profit-target rules.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking that a price move happens on above-normal trading volume. It suggests large investors such as funds are buying, not just a few small trades. Today FTAI was picked because its bullish signals came with a volume surge, which makes the move more believable.",
-    "explanation_zh": "「成交量確認」是指股價上升時，成交量亦同步高於平日水平，反映基金等大型投資者正在入市，而非只是零星買盤推高股價。今日選擇FTAI，正是因為其多項看好的技術訊號同時伴隨成交量急增，令升勢更具說服力。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several independent indicators to agree before acting, rather than trusting just one. Today ANT showed rising momentum (MACD), healthy but not overheated strength (RSI), a price above its recent average, and heavy trading volume all at once. When these line up, the move is more likely backed by real buyers and less likely to be a false alarm.",
+    "explanation_zh": "訊號確認是指在入市前，等待多個獨立指標同時發出一致訊號，而非單憑一項指標作決定。今日ANT同時出現MACD動能向上、RSI強勢但未見超買、股價企穩於近期均線之上，以及成交量明顯放大。當這些訊號互相印證時，升勢較可能有實質買盤支持，出現假突破的機會亦較低。"
   },
   "market_education": {
-    "summary_en": "No market index data or news headlines were available today, so the market's direction can't be explained by specific events. Late December trading is often light because many investors are away for the holidays, and prices can move with little news behind them. When the overall market signal is missing, it makes sense to rely more on each stock's own chart signals than on the market's direction.",
-    "summary_zh": "今日未能取得大市指數數據及相關新聞，因此無法從具體消息解讀市場走勢。十二月下旬正值假期前後，不少投資者休假，成交普遍偏淡，股價即使沒有重大消息亦可能出現波動。在缺乏大市方向訊號時，宜更側重個股本身的技術訊號，而非單憑大市走向作決定。",
+    "summary_en": "Market index data and news headlines were not available for today's session, so no specific cause for market movement can be cited. With no clear direction, the safest approach is to rely on each stock's own technical signals rather than broad market momentum. Holiday-week trading in late December is often thin and quiet, which can make single-day moves less meaningful.",
+    "summary_zh": "今日未能取得大市指數數據及新聞標題，因此無法引述具體因素解釋市場走勢。在方向未明的情況下，較穩健的做法是依據個股本身的技術訊號作判斷，而非追隨大市動能。十二月底適逢節日假期週，交投往往較為淡靜，單日波動的參考價值亦相對有限。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "FTAI",
+      "ticker": "ANT",
       "conviction": "medium",
-      "reasoning": "FTAI is the only new candidate showing all four signals together (RSI in the bullish zone, a MACD crossover, price above its 20-day average and a volume surge), so it is the best use of the $648 in idle cash and one open slot."
+      "reasoning": "ANT is the only candidate that clears all four confirmation checks (bullish MACD crossover, RSI 63.6 below overbought, price above its 20-day average, and a volume surge), which points to real buying interest rather than a random spike."
     }
   ],
   "outcomes": {
