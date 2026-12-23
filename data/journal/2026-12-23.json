@@ -1,22 +1,22 @@
 {
   "date": "2026-12-23",
-  "briefing": "Market data was unavailable today, so we treat conditions as neutral; there is no clear risk-on or risk-off signal. The portfolio is up 62.9% overall with 8 positions, and we are holding all of them so their stop-losses and profit targets can work. With $648 in cash and 2 open slots, we are putting the spare cash into one medium-conviction position in ANT, a strong momentum candidate that is not yet overbought, and keeping the last slot open for a clearer risk-on day.",
+  "briefing": "Live market data was unavailable today, so the market is treated as neutral with no clear direction. The portfolio is up 62.9% and all 8 current positions are being held; their profit targets and stop-losses stay in place. With $648 in cash and 2 open slots, I am putting that cash into one new position in FTAI, the only candidate with all four buy signals. The second slot stays open until a stronger risk-on day.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the loss of potential returns when part of a portfolio sits in cash instead of being invested. If the market rises while that money sits idle, the portfolio falls behind its benchmark, such as VOO. That is why we put spare cash to work when good candidates appear, while still being picky about which ones we buy.",
-    "explanation_zh": "「現金拖累」是指投資組合中有部分資金閒置為現金、未有投入市場，因而錯失潛在回報。若大市上升而資金仍按兵不動，組合表現便會落後於VOO等基準指數。因此，當出現質素理想的候選股份時，我們會把閒置資金投入市場，但選股時仍須嚴守紀律。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking that a price move happens on above-normal trading volume. It suggests large investors such as funds are buying, not just a few small trades. Today FTAI was picked because its bullish signals came with a volume surge, which makes the move more believable.",
+    "explanation_zh": "「成交量確認」是指股價上升時，成交量亦同步高於平日水平，反映基金等大型投資者正在入市，而非只是零星買盤推高股價。今日選擇FTAI，正是因為其多項看好的技術訊號同時伴隨成交量急增，令升勢更具說服力。"
   },
   "market_education": {
-    "summary_en": "Index data and news headlines were not available for today's session, so we cannot say for sure why the market moved. Holiday-week trading around December 23 is often light, with fewer participants and thinner volume, which can make price moves less meaningful. With no clear signal from the broader market, today's decisions rely only on signals from individual stocks rather than on market direction.",
-    "summary_zh": "今日大市指數數據及新聞頭條暫未能取得，因此未能確切解釋市場走勢。十二月二十三日正值聖誕假期周，市場參與者普遍減少、成交偏淡，股價波動的參考價值亦相對較低。在大市缺乏明確方向下，今日的部署主要依據個股的技術訊號，而非整體市場走勢。",
+    "summary_en": "No market index data or news headlines were available today, so the market's direction can't be explained by specific events. Late December trading is often light because many investors are away for the holidays, and prices can move with little news behind them. When the overall market signal is missing, it makes sense to rely more on each stock's own chart signals than on the market's direction.",
+    "summary_zh": "今日未能取得大市指數數據及相關新聞，因此無法從具體消息解讀市場走勢。十二月下旬正值假期前後，不少投資者休假，成交普遍偏淡，股價即使沒有重大消息亦可能出現波動。在缺乏大市方向訊號時，宜更側重個股本身的技術訊號，而非單憑大市走向作決定。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "ANT",
+      "ticker": "FTAI",
       "conviction": "medium",
-      "reasoning": "ANT has a top momentum score of 95, a fresh MACD bullish crossover with a rising histogram, RSI 61 with room before overbought, and its price is above the 20-day average; there is no volume surge yet, so conviction is medium rather than high."
+      "reasoning": "FTAI is the only new candidate showing all four signals together (RSI in the bullish zone, a MACD crossover, price above its 20-day average and a volume surge), so it is the best use of the $648 in idle cash and one open slot."
     }
   ],
   "outcomes": {

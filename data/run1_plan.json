@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-23T16:00:43.248128+00:00",
+  "saved_at": "2026-12-23T17:00:40.661525+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "ANT",
+        "ticker": "FTAI",
         "conviction": "medium",
-        "reasoning": "ANT has a top momentum score of 95, a fresh MACD bullish crossover with a rising histogram, RSI 61 with room before overbought, and its price is above the 20-day average; there is no volume surge yet, so conviction is medium rather than high."
+        "reasoning": "FTAI is the only new candidate showing all four signals together (RSI in the bullish zone, a MACD crossover, price above its 20-day average and a volume surge), so it is the best use of the $648 in idle cash and one open slot."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Market data was unavailable today, so we treat conditions as neutral; there is no clear risk-on or risk-off signal. The portfolio is up 62.9% overall with 8 positions, and we are holding all of them so their stop-losses and profit targets can work. With $648 in cash and 2 open slots, we are putting the spare cash into one medium-conviction position in ANT, a strong momentum candidate that is not yet overbought, and keeping the last slot open for a clearer risk-on day.",
+    "briefing": "Live market data was unavailable today, so the market is treated as neutral with no clear direction. The portfolio is up 62.9% and all 8 current positions are being held; their profit targets and stop-losses stay in place. With $648 in cash and 2 open slots, I am putting that cash into one new position in FTAI, the only candidate with all four buy signals. The second slot stays open until a stronger risk-on day.",
     "market_education": {
-      "summary_en": "Index data and news headlines were not available for today's session, so we cannot say for sure why the market moved. Holiday-week trading around December 23 is often light, with fewer participants and thinner volume, which can make price moves less meaningful. With no clear signal from the broader market, today's decisions rely only on signals from individual stocks rather than on market direction.",
-      "summary_zh": "\u4eca\u65e5\u5927\u5e02\u6307\u6578\u6578\u64da\u53ca\u65b0\u805e\u982d\u689d\u66ab\u672a\u80fd\u53d6\u5f97\uff0c\u56e0\u6b64\u672a\u80fd\u78ba\u5207\u89e3\u91cb\u5e02\u5834\u8d70\u52e2\u3002\u5341\u4e8c\u6708\u4e8c\u5341\u4e09\u65e5\u6b63\u503c\u8056\u8a95\u5047\u671f\u5468\uff0c\u5e02\u5834\u53c3\u8207\u8005\u666e\u904d\u6e1b\u5c11\u3001\u6210\u4ea4\u504f\u6de1\uff0c\u80a1\u50f9\u6ce2\u52d5\u7684\u53c3\u8003\u50f9\u503c\u4ea6\u76f8\u5c0d\u8f03\u4f4e\u3002\u5728\u5927\u5e02\u7f3a\u4e4f\u660e\u78ba\u65b9\u5411\u4e0b\uff0c\u4eca\u65e5\u7684\u90e8\u7f72\u4e3b\u8981\u4f9d\u64da\u500b\u80a1\u7684\u6280\u8853\u8a0a\u865f\uff0c\u800c\u975e\u6574\u9ad4\u5e02\u5834\u8d70\u52e2\u3002",
+      "summary_en": "No market index data or news headlines were available today, so the market's direction can't be explained by specific events. Late December trading is often light because many investors are away for the holidays, and prices can move with little news behind them. When the overall market signal is missing, it makes sense to rely more on each stock's own chart signals than on the market's direction.",
+      "summary_zh": "\u4eca\u65e5\u672a\u80fd\u53d6\u5f97\u5927\u5e02\u6307\u6578\u6578\u64da\u53ca\u76f8\u95dc\u65b0\u805e\uff0c\u56e0\u6b64\u7121\u6cd5\u5f9e\u5177\u9ad4\u6d88\u606f\u89e3\u8b80\u5e02\u5834\u8d70\u52e2\u3002\u5341\u4e8c\u6708\u4e0b\u65ec\u6b63\u503c\u5047\u671f\u524d\u5f8c\uff0c\u4e0d\u5c11\u6295\u8cc7\u8005\u4f11\u5047\uff0c\u6210\u4ea4\u666e\u904d\u504f\u6de1\uff0c\u80a1\u50f9\u5373\u4f7f\u6c92\u6709\u91cd\u5927\u6d88\u606f\u4ea6\u53ef\u80fd\u51fa\u73fe\u6ce2\u52d5\u3002\u5728\u7f3a\u4e4f\u5927\u5e02\u65b9\u5411\u8a0a\u865f\u6642\uff0c\u5b9c\u66f4\u5074\u91cd\u500b\u80a1\u672c\u8eab\u7684\u6280\u8853\u8a0a\u865f\uff0c\u800c\u975e\u55ae\u6191\u5927\u5e02\u8d70\u5411\u4f5c\u6c7a\u5b9a\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Cash Drag",
-      "explanation_en": "Cash drag is the loss of potential returns when part of a portfolio sits in cash instead of being invested. If the market rises while that money sits idle, the portfolio falls behind its benchmark, such as VOO. That is why we put spare cash to work when good candidates appear, while still being picky about which ones we buy.",
-      "explanation_zh": "\u300c\u73fe\u91d1\u62d6\u7d2f\u300d\u662f\u6307\u6295\u8cc7\u7d44\u5408\u4e2d\u6709\u90e8\u5206\u8cc7\u91d1\u9592\u7f6e\u70ba\u73fe\u91d1\u3001\u672a\u6709\u6295\u5165\u5e02\u5834\uff0c\u56e0\u800c\u932f\u5931\u6f5b\u5728\u56de\u5831\u3002\u82e5\u5927\u5e02\u4e0a\u5347\u800c\u8cc7\u91d1\u4ecd\u6309\u5175\u4e0d\u52d5\uff0c\u7d44\u5408\u8868\u73fe\u4fbf\u6703\u843d\u5f8c\u65bcVOO\u7b49\u57fa\u6e96\u6307\u6578\u3002\u56e0\u6b64\uff0c\u7576\u51fa\u73fe\u8cea\u7d20\u7406\u60f3\u7684\u5019\u9078\u80a1\u4efd\u6642\uff0c\u6211\u5011\u6703\u628a\u9592\u7f6e\u8cc7\u91d1\u6295\u5165\u5e02\u5834\uff0c\u4f46\u9078\u80a1\u6642\u4ecd\u9808\u56b4\u5b88\u7d00\u5f8b\u3002"
+      "term": "Volume Confirmation",
+      "explanation_en": "Volume confirmation means checking that a price move happens on above-normal trading volume. It suggests large investors such as funds are buying, not just a few small trades. Today FTAI was picked because its bullish signals came with a volume surge, which makes the move more believable.",
+      "explanation_zh": "\u300c\u6210\u4ea4\u91cf\u78ba\u8a8d\u300d\u662f\u6307\u80a1\u50f9\u4e0a\u5347\u6642\uff0c\u6210\u4ea4\u91cf\u4ea6\u540c\u6b65\u9ad8\u65bc\u5e73\u65e5\u6c34\u5e73\uff0c\u53cd\u6620\u57fa\u91d1\u7b49\u5927\u578b\u6295\u8cc7\u8005\u6b63\u5728\u5165\u5e02\uff0c\u800c\u975e\u53ea\u662f\u96f6\u661f\u8cb7\u76e4\u63a8\u9ad8\u80a1\u50f9\u3002\u4eca\u65e5\u9078\u64c7FTAI\uff0c\u6b63\u662f\u56e0\u70ba\u5176\u591a\u9805\u770b\u597d\u7684\u6280\u8853\u8a0a\u865f\u540c\u6642\u4f34\u96a8\u6210\u4ea4\u91cf\u6025\u589e\uff0c\u4ee4\u5347\u52e2\u66f4\u5177\u8aaa\u670d\u529b\u3002"
     }
   }
 }
