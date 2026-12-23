@@ -1,22 +1,22 @@
 {
   "date": "2026-12-23",
-  "briefing": "Today's market data was unavailable, so we are treating the day as neutral. The portfolio is up 62.9% overall, and all 8 current holdings stay in place so the automatic stop-loss and profit-target rules can work. We have $648 in cash and 2 open slots, so we are making one moderate buy in Power Integrations (POWI), a stock showing healthy, not overheated momentum.",
+  "briefing": "We have no market data today, so the market is treated as neutral. We'll use our $648 in cash and one of our two open slots to buy MSTR, which has the strongest setup. It is the only stock that passes all four of our checks, including heavy trading volume that suggests big investors are buying. Our current eight positions stay as they are, and the automatic stop-losses and profit targets will handle exits.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the drop in returns that happens when part of a portfolio sits in cash instead of being invested. If the market rises, that idle cash earns almost nothing, which pulls down the portfolio's overall performance against a benchmark like VOO. That is why we put spare cash into a solid candidate when there is an open slot, rather than leaving it unused.",
-    "explanation_zh": "「現金拖累」是指投資組合中有部分資金閒置為現金、未有投入市場，因而拉低整體回報的現象。當大市上升時，閒置現金幾乎沒有收益，令組合相對VOO等基準指數的表現落後。因此，當組合仍有空位時，我們傾向把閒置資金投入質素理想的候選股份，而非讓其長期閒置。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking that a price move comes with more trading than usual. If a stock rises on heavy volume, many buyers, often big institutions, are probably behind it, so the move is more likely to last. If it rises on light volume, the move may fade quickly.",
+    "explanation_zh": "成交量確認是指股價變動時，須同時觀察成交量是否高於平日水平。若股價在成交量顯著放大的情況下上升，反映背後有大量買盤，甚至是機構資金參與，升勢較具持續性；相反，若股價在交投疏落下上升，升勢往往難以持久。"
   },
   "market_education": {
-    "summary_en": "No index data or news headlines came through today, so we can't say for sure why the market moved, and we are treating the day as neutral. In the screened stocks, many mid-cap names in chips, biotech and restaurants show steady momentum: their MACD lines have crossed bullishly and their RSI readings sit in the healthy 55–65 range. Meanwhile, several names that ran up sharply (CLF, BIP, MP) now look overbought, with RSI above 75, which suggests the market is picking among stocks rather than broadly running too hot.",
-    "summary_zh": "今日未能取得指數數據及新聞標題，因此無法確定大市走勢的成因，暫以中性看待。從篩選結果來看，晶片、生物科技及餐飲板塊中不少中型股動能穩健，MACD已出現黃金交叉，RSI亦處於55至65的健康區間。另一方面，CLF、BIP、MP等早前急升的股份RSI已逾75，呈超買狀態，反映資金在個股間作選擇性部署，而非全面過熱。",
+    "summary_en": "Index data and news headlines were unavailable today, so we can't tie the market's move to any specific event. Without that, today's decision relied only on each stock's own price and volume signals. In thin pre-holiday trading like late December, prices can move on light volume, so a volume surge is especially worth noticing.",
+    "summary_zh": "今日未能取得指數數據及新聞資訊，因此無法將市場走勢歸因於特定事件。在缺乏宏觀訊息的情況下，今日決策僅以個股本身的價格及成交量訊號為依據。由於十二月下旬臨近假期，市場交投普遍淡靜，個股若出現成交量急增，更值得投資者留意。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "POWI",
+      "ticker": "MSTR",
       "conviction": "medium",
-      "reasoning": "POWI shows all three trend signals together (MACD bullish crossover, rising histogram, price above SMA-20), its RSI of 58.3 leaves room to rise, and the low share price lets the $648 in idle cash go into one open slot."
+      "reasoning": "MSTR is the only candidate showing all four signals at once: a bullish MACD crossover, RSI of 59 (strong but not overbought), price above its 20-day average, and a volume surge."
     }
   ],
   "outcomes": {
