@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-23",
+  "briefing": "Market data was unavailable today, so the overall direction is treated as neutral. Cash is above the $500 threshold and two slots are open, so I'm adding one medium-conviction position in WIX, which shows all four confirmation signals. I'm skipping the more volatile bitcoin-linked MSTR and keeping all current holdings, letting the stop-losses and profit targets do their job.",
+  "daily_lesson": {
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, rather than acting on just one. For example, a rising MACD, a healthy RSI, a price above its average, and a jump in trading volume together suggest that big investors are actually buying, not that the price moved by chance. This matters most on days when the overall market gives no clear direction.",
+    "explanation_zh": "訊號確認是指在入市前，等待多項獨立指標同時發出一致訊號，而非單憑一項指標便作出決定。舉例來說，MACD 向上、RSI 處於健康水平、股價企穩於均線之上，再加上成交量顯著放大，便反映有機構資金真正入市，而非偶然的價格波動。在大市方向不明朗時，這種多重確認尤其重要。"
+  },
+  "market_education": {
+    "summary_en": "Index data and news headlines were unavailable today, so no specific market move can be explained or tied to a source. With no clear direction, the decision relied only on stock-level technical signals instead of broad market momentum. The week before the holidays often brings lighter trading volume, which can make individual price moves less reliable.",
+    "summary_zh": "今日未能取得指數數據及新聞資訊，因此無法就市場走勢作出具體解讀或引述消息來源。在方向未明的情況下，是次決策僅依據個股技術訊號，而非大市動能。聖誕假期前一週成交通常較為淡靜，個股價格波動的參考價值亦可能相應降低。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "BUY",
+      "ticker": "WIX",
+      "conviction": "medium",
+      "reasoning": "WIX shows every confirmation signal at once (bullish MACD crossover with a rising histogram, RSI 61.6 in the bullish range below 70, price above its 20-day average, and a volume surge), and it is less volatile than MSTR, which scores the same."
+    }
+  ],
+  "outcomes": {
+    "total_value": 16291.555100917816,
+    "cash": 648.2225890159607,
+    "pnl_dollar": 6291.555100917816,
+    "pnl_pct": 62.91555100917816,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      },
+      {
+        "ticker": "IRDM",
+        "shares": 40.0,
+        "avg_cost": 48.459999084472656
+      }
+    ]
+  }
+}
