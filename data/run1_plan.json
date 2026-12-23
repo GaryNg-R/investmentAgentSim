@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-23T14:00:41.772924+00:00",
+  "saved_at": "2026-12-23T15:00:41.717755+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "WIX",
+        "ticker": "PPTA",
         "conviction": "medium",
-        "reasoning": "WIX shows every confirmation signal at once (bullish MACD crossover with a rising histogram, RSI 61.6 in the bullish range below 70, price above its 20-day average, and a volume surge), and it is less volatile than MSTR, which scores the same."
+        "reasoning": "PPTA has all five bullish signals: RSI 64.7 is in the healthy bullish range below overbought, MACD is above its signal line with a rising histogram, price is above its 20-day average, and volume is surging. That suggests real institutional buying."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Market data was unavailable today, so the overall direction is treated as neutral. Cash is above the $500 threshold and two slots are open, so I'm adding one medium-conviction position in WIX, which shows all four confirmation signals. I'm skipping the more volatile bitcoin-linked MSTR and keeping all current holdings, letting the stop-losses and profit targets do their job.",
+    "briefing": "We had no market data today, so we're treating the day as neutral. The portfolio is up 62.9% overall, with $648 in cash and 2 open slots. We're putting that cash into PPTA, the cleanest setup with every buy signal confirmed, at medium conviction because we can't see the wider market. We're skipping overbought names like MP, ALM and CLF, and the more volatile all-signal names like MSTR and SMDS (SMDS's RSI is right at the overbought line).",
     "market_education": {
-      "summary_en": "Index data and news headlines were unavailable today, so no specific market move can be explained or tied to a source. With no clear direction, the decision relied only on stock-level technical signals instead of broad market momentum. The week before the holidays often brings lighter trading volume, which can make individual price moves less reliable.",
-      "summary_zh": "\u4eca\u65e5\u672a\u80fd\u53d6\u5f97\u6307\u6578\u6578\u64da\u53ca\u65b0\u805e\u8cc7\u8a0a\uff0c\u56e0\u6b64\u7121\u6cd5\u5c31\u5e02\u5834\u8d70\u52e2\u4f5c\u51fa\u5177\u9ad4\u89e3\u8b80\u6216\u5f15\u8ff0\u6d88\u606f\u4f86\u6e90\u3002\u5728\u65b9\u5411\u672a\u660e\u7684\u60c5\u6cc1\u4e0b\uff0c\u662f\u6b21\u6c7a\u7b56\u50c5\u4f9d\u64da\u500b\u80a1\u6280\u8853\u8a0a\u865f\uff0c\u800c\u975e\u5927\u5e02\u52d5\u80fd\u3002\u8056\u8a95\u5047\u671f\u524d\u4e00\u9031\u6210\u4ea4\u901a\u5e38\u8f03\u70ba\u6de1\u975c\uff0c\u500b\u80a1\u50f9\u683c\u6ce2\u52d5\u7684\u53c3\u8003\u50f9\u503c\u4ea6\u53ef\u80fd\u76f8\u61c9\u964d\u4f4e\u3002",
+      "summary_en": "No market index data or news headlines were available today, so we can't say for sure why the market moved. Many stocks are being screened as strong, especially materials and rare-earth names like MP, USAR and MOS, which suggests investors are still buying cyclical and commodity stocks heading into the holidays. Big tech is mixed: names like MSFT, GOOGL and META are above their 20-day averages, but their MACD readings have turned negative.",
+      "summary_zh": "\u4eca\u65e5\u672a\u80fd\u53d6\u5f97\u5927\u5e02\u6307\u6578\u53ca\u65b0\u805e\u8cc7\u6599\uff0c\u56e0\u6b64\u7121\u6cd5\u78ba\u5207\u5224\u65b7\u5e02\u5834\u8d70\u52e2\u7684\u6210\u56e0\u3002\u5f9e\u9078\u80a1\u7d50\u679c\u4f86\u770b\uff0c\u5f37\u52e2\u80a1\u96c6\u4e2d\u65bc\u539f\u6750\u6599\u53ca\u7a00\u571f\u677f\u584a\uff0c\u5982 MP\u3001USAR \u53ca MOS\uff0c\u53cd\u6620\u7bc0\u65e5\u524d\u8cc7\u91d1\u4ecd\u504f\u597d\u9031\u671f\u53ca\u5546\u54c1\u76f8\u95dc\u80a1\u4efd\u3002\u5927\u578b\u79d1\u6280\u80a1\u8868\u73fe\u5206\u5316\uff0cMSFT\u3001GOOGL\u3001META \u7b49\u96d6\u4ecd\u4f01\u7a69 20 \u65e5\u5747\u7dda\u4e4b\u4e0a\uff0c\u4f46 MACD \u5df2\u8f49\u5f31\u3002",
       "sources": []
     },
     "daily_lesson": {
       "term": "Signal Confirmation",
-      "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, rather than acting on just one. For example, a rising MACD, a healthy RSI, a price above its average, and a jump in trading volume together suggest that big investors are actually buying, not that the price moved by chance. This matters most on days when the overall market gives no clear direction.",
-      "explanation_zh": "\u8a0a\u865f\u78ba\u8a8d\u662f\u6307\u5728\u5165\u5e02\u524d\uff0c\u7b49\u5f85\u591a\u9805\u7368\u7acb\u6307\u6a19\u540c\u6642\u767c\u51fa\u4e00\u81f4\u8a0a\u865f\uff0c\u800c\u975e\u55ae\u6191\u4e00\u9805\u6307\u6a19\u4fbf\u4f5c\u51fa\u6c7a\u5b9a\u3002\u8209\u4f8b\u4f86\u8aaa\uff0cMACD \u5411\u4e0a\u3001RSI \u8655\u65bc\u5065\u5eb7\u6c34\u5e73\u3001\u80a1\u50f9\u4f01\u7a69\u65bc\u5747\u7dda\u4e4b\u4e0a\uff0c\u518d\u52a0\u4e0a\u6210\u4ea4\u91cf\u986f\u8457\u653e\u5927\uff0c\u4fbf\u53cd\u6620\u6709\u6a5f\u69cb\u8cc7\u91d1\u771f\u6b63\u5165\u5e02\uff0c\u800c\u975e\u5076\u7136\u7684\u50f9\u683c\u6ce2\u52d5\u3002\u5728\u5927\u5e02\u65b9\u5411\u4e0d\u660e\u6717\u6642\uff0c\u9019\u7a2e\u591a\u91cd\u78ba\u8a8d\u5c24\u5176\u91cd\u8981\u3002"
+      "explanation_en": "Signal confirmation means waiting until several separate indicators agree before you buy, instead of acting on just one. PPTA had healthy momentum (RSI), a bullish trend signal (MACD), price above its average, and heavy trading volume all at the same time. When independent signals line up like that, the chance of a false breakout drops.",
+      "explanation_zh": "\u300c\u8a0a\u865f\u78ba\u8a8d\u300d\u662f\u6307\u7b49\u5f85\u591a\u9805\u7368\u7acb\u6307\u6a19\u540c\u6642\u767c\u51fa\u4e00\u81f4\u8a0a\u865f\u624d\u5165\u5e02\uff0c\u800c\u975e\u55ae\u6191\u4e00\u500b\u6307\u6a19\u5c31\u4f5c\u6c7a\u5b9a\u3002\u4eca\u65e5 PPTA \u7684 RSI \u8655\u65bc\u5065\u5eb7\u52d5\u80fd\u5340\u9593\u3001MACD \u5448\u725b\u5e02\u4ea4\u53c9\u3001\u80a1\u50f9\u4f01\u7a69 20 \u65e5\u5747\u7dda\u4e4b\u4e0a\uff0c\u52a0\u4e0a\u6210\u4ea4\u91cf\u986f\u8457\u653e\u5927\uff0c\u591a\u9805\u8a0a\u865f\u540c\u6b65\u78ba\u8a8d\uff0c\u53ef\u964d\u4f4e\u5047\u7a81\u7834\u7684\u98a8\u96aa\u3002"
     }
   }
 }

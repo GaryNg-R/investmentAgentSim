@@ -1,22 +1,22 @@
 {
   "date": "2026-12-23",
-  "briefing": "Market data was unavailable today, so the overall direction is treated as neutral. Cash is above the $500 threshold and two slots are open, so I'm adding one medium-conviction position in WIX, which shows all four confirmation signals. I'm skipping the more volatile bitcoin-linked MSTR and keeping all current holdings, letting the stop-losses and profit targets do their job.",
+  "briefing": "We had no market data today, so we're treating the day as neutral. The portfolio is up 62.9% overall, with $648 in cash and 2 open slots. We're putting that cash into PPTA, the cleanest setup with every buy signal confirmed, at medium conviction because we can't see the wider market. We're skipping overbought names like MP, ALM and CLF, and the more volatile all-signal names like MSTR and SMDS (SMDS's RSI is right at the overbought line).",
   "daily_lesson": {
     "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, rather than acting on just one. For example, a rising MACD, a healthy RSI, a price above its average, and a jump in trading volume together suggest that big investors are actually buying, not that the price moved by chance. This matters most on days when the overall market gives no clear direction.",
-    "explanation_zh": "訊號確認是指在入市前，等待多項獨立指標同時發出一致訊號，而非單憑一項指標便作出決定。舉例來說，MACD 向上、RSI 處於健康水平、股價企穩於均線之上，再加上成交量顯著放大，便反映有機構資金真正入市，而非偶然的價格波動。在大市方向不明朗時，這種多重確認尤其重要。"
+    "explanation_en": "Signal confirmation means waiting until several separate indicators agree before you buy, instead of acting on just one. PPTA had healthy momentum (RSI), a bullish trend signal (MACD), price above its average, and heavy trading volume all at the same time. When independent signals line up like that, the chance of a false breakout drops.",
+    "explanation_zh": "「訊號確認」是指等待多項獨立指標同時發出一致訊號才入市，而非單憑一個指標就作決定。今日 PPTA 的 RSI 處於健康動能區間、MACD 呈牛市交叉、股價企穩 20 日均線之上，加上成交量顯著放大，多項訊號同步確認，可降低假突破的風險。"
   },
   "market_education": {
-    "summary_en": "Index data and news headlines were unavailable today, so no specific market move can be explained or tied to a source. With no clear direction, the decision relied only on stock-level technical signals instead of broad market momentum. The week before the holidays often brings lighter trading volume, which can make individual price moves less reliable.",
-    "summary_zh": "今日未能取得指數數據及新聞資訊，因此無法就市場走勢作出具體解讀或引述消息來源。在方向未明的情況下，是次決策僅依據個股技術訊號，而非大市動能。聖誕假期前一週成交通常較為淡靜，個股價格波動的參考價值亦可能相應降低。",
+    "summary_en": "No market index data or news headlines were available today, so we can't say for sure why the market moved. Many stocks are being screened as strong, especially materials and rare-earth names like MP, USAR and MOS, which suggests investors are still buying cyclical and commodity stocks heading into the holidays. Big tech is mixed: names like MSFT, GOOGL and META are above their 20-day averages, but their MACD readings have turned negative.",
+    "summary_zh": "今日未能取得大市指數及新聞資料，因此無法確切判斷市場走勢的成因。從選股結果來看，強勢股集中於原材料及稀土板塊，如 MP、USAR 及 MOS，反映節日前資金仍偏好週期及商品相關股份。大型科技股表現分化，MSFT、GOOGL、META 等雖仍企穩 20 日均線之上，但 MACD 已轉弱。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "WIX",
+      "ticker": "PPTA",
       "conviction": "medium",
-      "reasoning": "WIX shows every confirmation signal at once (bullish MACD crossover with a rising histogram, RSI 61.6 in the bullish range below 70, price above its 20-day average, and a volume surge), and it is less volatile than MSTR, which scores the same."
+      "reasoning": "PPTA has all five bullish signals: RSI 64.7 is in the healthy bullish range below overbought, MACD is above its signal line with a rising histogram, price is above its 20-day average, and volume is surging. That suggests real institutional buying."
     }
   ],
   "outcomes": {
