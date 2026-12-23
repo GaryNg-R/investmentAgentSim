@@ -1,22 +1,22 @@
 {
   "date": "2026-12-23",
-  "briefing": "We have no market data today, so the market is treated as neutral. We'll use our $648 in cash and one of our two open slots to buy MSTR, which has the strongest setup. It is the only stock that passes all four of our checks, including heavy trading volume that suggests big investors are buying. Our current eight positions stay as they are, and the automatic stop-losses and profit targets will handle exits.",
+  "briefing": "Today's market data was unavailable, so we are treating the day as neutral with no clear direction. The portfolio is up about 62.9% overall and has two open slots and $648 in cash, which is above the $500 buy threshold. We are putting that cash into one NVDA position at medium conviction, holding all eight current positions, and letting the automatic stop-loss and profit-target rules manage exits.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking that a price move comes with more trading than usual. If a stock rises on heavy volume, many buyers, often big institutions, are probably behind it, so the move is more likely to last. If it rises on light volume, the move may fade quickly.",
-    "explanation_zh": "成交量確認是指股價變動時，須同時觀察成交量是否高於平日水平。若股價在成交量顯著放大的情況下上升，反映背後有大量買盤，甚至是機構資金參與，升勢較具持續性；相反，若股價在交投疏落下上升，升勢往往難以持久。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to point the same way before buying, instead of trusting just one. Today NVDA showed a bullish MACD crossover, a healthy RSI below 70, a price above its 20-day average, and above-normal trading volume all together. When several signals agree like this, the move is more likely to reflect real buying by large investors than a random one-day jump.",
+    "explanation_zh": "「訊號確認」是指在買入前，先等待多個獨立指標同時指向相同方向，而非單憑一個指標便作決定。今日 NVDA 同時出現 MACD 黃金交叉、RSI 處於 70 以下的健康水平、股價企穩 20 天移動平均線之上，以及成交量明顯放大。多項訊號互相印證時，升勢較大機會來自機構資金的真實買盤，而非單日的隨機波動。"
   },
   "market_education": {
-    "summary_en": "Index data and news headlines were unavailable today, so we can't tie the market's move to any specific event. Without that, today's decision relied only on each stock's own price and volume signals. In thin pre-holiday trading like late December, prices can move on light volume, so a volume surge is especially worth noticing.",
-    "summary_zh": "今日未能取得指數數據及新聞資訊，因此無法將市場走勢歸因於特定事件。在缺乏宏觀訊息的情況下，今日決策僅以個股本身的價格及成交量訊號為依據。由於十二月下旬臨近假期，市場交投普遍淡靜，個股若出現成交量急增，更值得投資者留意。",
+    "summary_en": "No index data or news headlines came in today, so we cannot say why the market moved or cite any sources. The screener still found many stocks with bullish technical setups, which suggests underlying momentum is holding up in the quiet days before the holidays. Without a clear market signal, we based today's decisions on stock-level technical evidence and kept the position size moderate.",
+    "summary_zh": "今日未能取得指數數據及市場新聞，因此無法判斷大市走勢的成因，亦沒有可引用的消息來源。不過，篩選結果顯示仍有不少個股呈現技術面偏好的形態，反映臨近假期、交投淡靜之際，市場動能仍算穩健。在大市訊號不明朗的情況下，今日的決策主要依據個股技術指標，並以中等注碼入市。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "MSTR",
+      "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "MSTR is the only candidate showing all four signals at once: a bullish MACD crossover, RSI of 59 (strong but not overbought), price above its 20-day average, and a volume surge."
+      "reasoning": "NVDA shows all four confirmation signals (MACD crossover with a rising histogram, RSI at 65 which is below overbought, price above SMA-20, and a volume surge), and it is the most liquid, best-established name among the top-scoring candidates."
     }
   ],
   "outcomes": {
