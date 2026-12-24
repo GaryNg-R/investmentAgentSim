@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-23T22:00:43.953150+00:00",
-  "market_direction": "neutral",
+  "saved_at": "2026-12-24T14:00:42.834355+00:00",
+  "market_direction": "risk_on",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "NVDA",
-        "conviction": "medium",
-        "reasoning": "NVDA shows all four confirmation signals (MACD crossover, rising histogram, RSI 65 below overbought, price above SMA-20, and a volume surge), and as a liquid large cap it is a lower-risk way to put idle cash into an open slot on a day with no clear market direction."
+        "ticker": "POWI",
+        "conviction": "high",
+        "reasoning": "POWI shows all five bullish signals: RSI of 65 (strong but not overbought), a fresh MACD crossover with rising histogram, price about 4% above its 20-day average, and a volume surge suggesting big-fund buying \u2014 a good use of idle cash on a risk-on day."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Market data was unavailable today, so the market is treated as neutral with no clear direction. The portfolio is up 62.9% overall, and with about $648 in idle cash and two open slots, we are making one medium-conviction buy of NVDA, a large, stable name with full signal confirmation. All eight existing positions are held, and their automatic stop-losses and profit targets stay in place.",
+    "briefing": "Stocks rose today, with the NASDAQ up 1.1% and the S&P 500 up 0.8%, in a positive holiday-week session. We have $648 in cash and 2 open slots, so we're putting that cash into Power Integrations (POWI), which passes all of our momentum checks. We keep all 8 current positions and let the automatic stop-loss and profit-target rules manage them.",
     "market_education": {
-      "summary_en": "Index and news data were unavailable for today's session, so there is no confirmed driver for market moves to report. In the holiday-shortened week before Christmas, trading volume is usually light and price moves are often small or exaggerated by thin liquidity. Without a clear signal, the sensible approach is to rely on each stock's own technical setup rather than a market-wide story.",
-      "summary_zh": "\u4eca\u65e5\u6307\u6578\u53ca\u65b0\u805e\u6578\u64da\u672a\u80fd\u53d6\u5f97\uff0c\u56e0\u6b64\u7121\u6cd5\u78ba\u8a8d\u5e02\u5834\u8d70\u52e2\u7684\u5177\u9ad4\u63a8\u52d5\u56e0\u7d20\u3002\u8056\u8a95\u524d\u7684\u5047\u671f\u9031\u901a\u5e38\u4ea4\u6295\u6de1\u975c\uff0c\u6210\u4ea4\u91cf\u504f\u4f4e\uff0c\u80a1\u50f9\u6ce2\u52d5\u5f80\u5f80\u8f03\u5c0f\uff0c\u6216\u56e0\u6d41\u52d5\u6027\u4e0d\u8db3\u800c\u88ab\u653e\u5927\u3002\u5728\u7f3a\u4e4f\u660e\u78ba\u65b9\u5411\u8a0a\u865f\u7684\u60c5\u6cc1\u4e0b\uff0c\u8f03\u7a69\u59a5\u7684\u505a\u6cd5\u662f\u6839\u64da\u500b\u80a1\u672c\u8eab\u7684\u6280\u8853\u5f62\u614b\u4f5c\u6c7a\u7b56\uff0c\u800c\u975e\u8ffd\u9010\u6574\u9ad4\u5e02\u5834\u7684\u984c\u6750\u3002",
+      "summary_en": "US stocks rose broadly today, with the NASDAQ (+1.1%) beating the S&P 500 (+0.8%), which means investors favored growth and tech stocks. Today's scan found many stocks, from chipmakers like NVDA and POWI to biotech and crypto-linked names, crossing into bullish momentum at the same time, which points to broad buying rather than one hot sector. No news headlines were included in today's data, so we can't name a specific cause, though light holiday trading in late December often lets moderate buying push prices up more easily.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u666e\u904d\u9020\u597d\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53471.1%\uff0c\u8dd1\u8d0f\u6a19\u666e500\u6307\u6578\u76840.8%\uff0c\u53cd\u6620\u8cc7\u91d1\u660e\u986f\u504f\u597d\u589e\u9577\u80a1\u53ca\u79d1\u6280\u80a1\u3002\u4eca\u65e5\u7be9\u9078\u7d50\u679c\u986f\u793a\uff0c\u7531\u8f1d\u9054(NVDA)\u3001Power Integrations(POWI)\u7b49\u534a\u5c0e\u9ad4\u80a1\uff0c\u5230\u751f\u7269\u79d1\u6280\u53ca\u52a0\u5bc6\u8ca8\u5e63\u6982\u5ff5\u80a1\uff0c\u5747\u540c\u6b65\u51fa\u73fe\u591a\u982d\u52d5\u80fd\u8a0a\u865f\uff0c\u986f\u793a\u8cb7\u76e4\u5ee3\u6cdb\uff0c\u4e26\u975e\u96c6\u4e2d\u65bc\u55ae\u4e00\u677f\u584a\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u65b0\u805e\u6a19\u984c\uff0c\u66ab\u7121\u6cd5\u78ba\u5b9a\u5177\u9ad4\u50ac\u5316\u56e0\u7d20\uff1b\u4e0d\u904e\uff0c\u5e74\u5e95\u5047\u671f\u524d\u5f8c\u6210\u4ea4\u666e\u904d\u504f\u6de1\uff0c\u6eab\u548c\u7684\u8cb7\u76e4\u5df2\u8db3\u4ee5\u63a8\u9ad8\u80a1\u50f9\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Signal Confirmation",
-      "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before buying, rather than acting on just one. Today NVDA showed rising momentum, healthy RSI, price above its 20-day average, and heavy volume all at once, which suggests big investors are actually buying. When the overall market gives no clear direction, needing several signals to line up helps you avoid trades based on random noise.",
-      "explanation_zh": "\u8a0a\u865f\u78ba\u8a8d\u662f\u6307\u5728\u8cb7\u5165\u524d\uff0c\u7b49\u5f85\u591a\u9805\u7368\u7acb\u6307\u6a19\u540c\u6642\u767c\u51fa\u4e00\u81f4\u8a0a\u865f\uff0c\u800c\u975e\u55ae\u6191\u4e00\u500b\u6307\u6a19\u4fbf\u8cbf\u7136\u5165\u5e02\u3002\u4eca\u65e5NVDA\u540c\u6642\u51fa\u73fe\u52d5\u80fd\u4e0a\u5347\u3001RSI\u8655\u65bc\u5065\u5eb7\u6c34\u5e73\u3001\u80a1\u50f9\u4f01\u7a6920\u65e5\u5747\u7dda\u4e4b\u4e0a\u53ca\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u53cd\u6620\u6709\u6a5f\u69cb\u8cc7\u91d1\u5be6\u969b\u53c3\u8207\u3002\u7576\u5927\u5e02\u65b9\u5411\u4e0d\u660e\u6642\uff0c\u8981\u6c42\u591a\u91cd\u8a0a\u865f\u5171\u632f\uff0c\u6709\u52a9\u907f\u514d\u88ab\u96a8\u6a5f\u6ce2\u52d5\u8aa4\u5c0e\u800c\u4f5c\u51fa\u932f\u8aa4\u4ea4\u6613\u3002"
+      "term": "Market Breadth",
+      "explanation_en": "Market breadth measures how many stocks are taking part in a rally, not just how much the index moved. When many stocks across different industries rise together, like the long list of bullish signals today, the rally is considered healthier and more likely to last than one driven by a few giant companies.",
+      "explanation_zh": "\u5e02\u5834\u5bec\u5ea6\uff08Market Breadth\uff09\u662f\u8861\u91cf\u6709\u591a\u5c11\u80a1\u7968\u53c3\u8207\u5347\u5e02\u7684\u6307\u6a19\uff0c\u800c\u4e0d\u53ea\u770b\u6307\u6578\u5347\u4e86\u591a\u5c11\u3002\u7576\u4e0d\u540c\u884c\u696d\u7684\u5927\u91cf\u80a1\u7968\u540c\u6b65\u4e0a\u63da\uff0c\u4f8b\u5982\u4eca\u65e5\u5927\u6279\u500b\u80a1\u540c\u6642\u51fa\u73fe\u591a\u982d\u8a0a\u865f\uff0c\u4ee3\u8868\u5347\u52e2\u57fa\u790e\u8f03\u70ba\u7a69\u5065\uff0c\u6bd4\u53ea\u9760\u5c11\u6578\u5927\u578b\u80a1\u5e36\u52d5\u7684\u5347\u5e02\u66f4\u5177\u6301\u7e8c\u6027\u3002"
     }
   }
 }

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-24",
+  "briefing": "Stocks rose today, with the NASDAQ up 1.1% and the S&P 500 up 0.8%, in a positive holiday-week session. We have $648 in cash and 2 open slots, so we're putting that cash into Power Integrations (POWI), which passes all of our momentum checks. We keep all 8 current positions and let the automatic stop-loss and profit-target rules manage them.",
+  "daily_lesson": {
+    "term": "Market Breadth",
+    "explanation_en": "Market breadth measures how many stocks are taking part in a rally, not just how much the index moved. When many stocks across different industries rise together, like the long list of bullish signals today, the rally is considered healthier and more likely to last than one driven by a few giant companies.",
+    "explanation_zh": "市場寬度（Market Breadth）是衡量有多少股票參與升市的指標，而不只看指數升了多少。當不同行業的大量股票同步上揚，例如今日大批個股同時出現多頭訊號，代表升勢基礎較為穩健，比只靠少數大型股帶動的升市更具持續性。"
+  },
+  "market_education": {
+    "summary_en": "US stocks rose broadly today, with the NASDAQ (+1.1%) beating the S&P 500 (+0.8%), which means investors favored growth and tech stocks. Today's scan found many stocks, from chipmakers like NVDA and POWI to biotech and crypto-linked names, crossing into bullish momentum at the same time, which points to broad buying rather than one hot sector. No news headlines were included in today's data, so we can't name a specific cause, though light holiday trading in late December often lets moderate buying push prices up more easily.",
+    "summary_zh": "美股今日普遍造好，納斯達克指數升1.1%，跑贏標普500指數的0.8%，反映資金明顯偏好增長股及科技股。今日篩選結果顯示，由輝達(NVDA)、Power Integrations(POWI)等半導體股，到生物科技及加密貨幣概念股，均同步出現多頭動能訊號，顯示買盤廣泛，並非集中於單一板塊。由於今日數據未附新聞標題，暫無法確定具體催化因素；不過，年底假期前後成交普遍偏淡，溫和的買盤已足以推高股價。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "BUY",
+      "ticker": "POWI",
+      "conviction": "high",
+      "reasoning": "POWI shows all five bullish signals: RSI of 65 (strong but not overbought), a fresh MACD crossover with rising histogram, price about 4% above its 20-day average, and a volume surge suggesting big-fund buying — a good use of idle cash on a risk-on day."
+    }
+  ],
+  "outcomes": {
+    "total_value": 16291.555100917816,
+    "cash": 648.2225890159607,
+    "pnl_dollar": 6291.555100917816,
+    "pnl_pct": 62.91555100917816,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      },
+      {
+        "ticker": "IRDM",
+        "shares": 40.0,
+        "avg_cost": 48.459999084472656
+      }
+    ]
+  }
+}
