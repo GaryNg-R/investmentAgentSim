@@ -1,22 +1,22 @@
 {
   "date": "2026-12-24",
-  "briefing": "Stocks rose broadly on Christmas Eve, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. That is a mild positive day, not a strong breakout. With $648 in cash and two open slots, we are putting the spare cash into LYCA, one of the top-scoring candidates. All eight current positions stay as they are, and the automatic stop-losses and profit targets will handle exits.",
+  "briefing": "Stocks rose modestly on Christmas Eve: the S&P 500 gained 0.7% and the NASDAQ 0.6%. With $648 in cash and two open slots, I'm putting the spare cash into Magnite (MGNI), which has strong momentum without being overbought. All eight current positions stay open, and the automatic profit targets and stop-losses keep running.",
   "daily_lesson": {
-    "term": "Holiday Trading (Low-Volume Sessions)",
-    "explanation_en": "Around holidays like Christmas, many traders are away, so fewer shares change hands and the market often closes early. With fewer buyers and sellers, prices can move more easily, so a gain on a quiet day is a weaker signal than the same gain on a busy day. That is why it makes sense to buy cautiously and not chase every move during holiday weeks.",
-    "explanation_zh": "每逢聖誕等長假前後，不少交易員休假，市場成交量明顯萎縮，有時更會提早收市。買賣雙方減少，股價較容易被推高或壓低，因此淡市中的升幅，參考價值不及成交活躍日子的同等升幅。正因如此，假期週份宜審慎入市，切忌追高。"
+    "term": "Santa Claus Rally",
+    "explanation_en": "The 'Santa Claus rally' is the tendency for stocks to rise in the last few trading days of December and the first days of January. People usually put it down to holiday optimism, light trading, and investors adjusting their portfolios for the year end. It happens often but not every year, so treat it as a tendency, not a promise.",
+    "explanation_zh": "「聖誕老人升市」是指股市在12月最後幾個交易日至翌年1月初往往出現上升的現象。一般認為成因包括節日氣氛帶動的樂觀情緒、假期期間交投淡薄，以及投資者在年結前調整持倉。這個現象經常出現，但並非每年都會發生，投資者應視之為一種傾向，而非保證。"
   },
   "market_education": {
-    "summary_en": "US stocks moved modestly higher in the shortened Christmas Eve session, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. No news headlines came with today's data, so we can't name a specific cause. The broad gain fits the usual seasonal pattern: trading is light before the holiday and investors tend to lean positive in the last weeks of the year.",
-    "summary_zh": "美股於聖誕平安夜的半日市溫和上揚，標普500指數升0.7%，納斯達克指數升0.6%。今日資料未附新聞頭條，因此無法指出具體的推動因素。大市普遍上升，符合假期前成交淡靜、年底投資者情緒偏向樂觀的季節性規律。",
+    "summary_en": "US stocks rose broadly in the shortened Christmas Eve session: the S&P 500 gained 0.7% and the NASDAQ 0.6%. Trading on the day before a holiday is often light, and modest gains like this fit the seasonal pattern traders call the 'Santa Claus rally.' No specific news headlines were available today, so this explanation relies on index performance and seasonal patterns rather than a particular news event.",
+    "summary_zh": "美股於聖誕前夕的半日市普遍向上，標普500指數升0.7%，納斯達克指數升0.6%。假期前交投通常較淡薄，今日溫和上揚的走勢與市場所稱的「聖誕老人升市」季節性規律相符。由於今日未有具體新聞頭條可供參考，以上分析主要基於指數表現及季節性因素，而非個別消息觸發。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "LYCA",
+      "ticker": "MGNI",
       "conviction": "medium",
-      "reasoning": "LYCA has a top score of 95, a healthy RSI of 61.5, a fresh MACD crossover with a rising histogram, and a price about 5% above its 20-day average, so it is the best use of the spare cash in an open slot."
+      "reasoning": "MGNI scores 95 on momentum. Its MACD has crossed above the signal line and is still rising, its RSI of 61.8 leaves room before overbought, and the price is above the SMA-20. There is no volume surge, so conviction is medium rather than high."
     }
   ],
   "outcomes": {
