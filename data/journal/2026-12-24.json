@@ -1,22 +1,22 @@
 {
   "date": "2026-12-24",
-  "briefing": "Stocks rose broadly in the shortened Christmas Eve session, with the NASDAQ up 0.8% and the S&P 500 up 0.7%. We have $648 in cash and two open slots, so we're putting it into NVDA, the one stock that passed every confirmation check. All eight current positions stay as they are, and the automatic stop-losses and profit targets will handle exits.",
+  "briefing": "Stocks rose broadly on Christmas Eve, with the S&P 500 up 0.7% and NASDAQ up 0.6%. Trading was thin because of the holiday half-session, so the gains are less meaningful than on a normal day. With $648 in cash and two empty slots, we are putting the cash into one measured-size position in Magnite (MGNI), which has steady momentum and isn't overbought. We are keeping all eight current positions and letting the automatic stop-loss and profit-target rules manage them.",
   "daily_lesson": {
-    "term": "Multi-Signal Confirmation",
-    "explanation_en": "Multi-signal confirmation means only buying a stock when several separate indicators agree, such as rising momentum (MACD), healthy but not overheated strength (RSI below 70), price above its recent average, and unusually high trading volume. One signal alone can be random noise, but when all of them line up, it suggests big investors are really buying. Today NVDA was the only stock on our list to pass all four checks, which is why we picked it.",
-    "explanation_zh": "「多重訊號確認」是指只有在多項獨立指標同時發出買入訊號時才入市，例如動能轉強（MACD）、走勢強勁但未至過熱（RSI低於70）、股價企穩近期平均線之上，以及成交量明顯放大。單一訊號可能只是市場雜音，但多項指標同步出現時，往往反映大型機構資金正在積極吸納。今日名單中只有NVDA同時符合四項條件，因此成為我們唯一的買入選擇。"
+    "term": "Santa Claus Rally",
+    "explanation_en": "A 'Santa Claus rally' is the tendency for stocks to rise in the last few trading days of December and the first days of January. Common explanations include holiday optimism, year-end bonuses being invested, and fewer active traders, which means fewer sellers. Because volume is so low during this stretch, the gains are not a strong signal on their own, so experienced investors size new positions carefully.",
+    "explanation_zh": "「聖誕老人升市」是指股市在十二月最後數個交易日至一月初往往錄得升幅的現象。常見解釋包括節日氣氛帶動樂觀情緒、年終花紅流入股市，以及活躍交易者減少令沽壓減輕。由於此段期間成交量偏低，單憑升勢未必是可靠的訊號，因此有經驗的投資者建立新倉時會控制注碼。"
   },
   "market_education": {
-    "summary_en": "US stocks rose in a quiet, holiday-shortened Christmas Eve session, with the NASDAQ up 0.8% and the S&P 500 up 0.7%. No news headlines came with today's data, so we can't name a specific cause, but trading is usually light before holidays and steady gains often reflect seasonal year-end buying. The screen showed strength across chips, crypto-linked stocks and growth names, and many stocks had bullish MACD crossovers, which points to broad buying rather than a rally led by just a few stocks.",
-    "summary_zh": "美股於聖誕前夕的半日市中溫和造好，納斯達克升0.8%，標普500指數升0.7%。今日數據未有附帶新聞標題，因此無法指出具體催化因素；不過假期前成交一般偏淡，穩步上揚往往反映年末季節性買盤。從篩選結果所見，半導體、加密貨幣相關股及增長股普遍走強，多隻股份MACD出現黃金交叉，顯示升勢由廣泛買盤推動，並非只靠少數個股撐起。",
+    "summary_en": "US stocks rose modestly in the shortened Christmas Eve session, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. Gains were broad across large-cap tech and higher-risk small caps, which fits the seasonal pattern known as the 'Santa Claus rally' that often lifts stocks in the last days of December. Trading volume is usually very light around the holidays, so moves like today's tend to be gentler and carry less weight than the same moves on a normal day.",
+    "summary_zh": "美股於聖誕平安夜半日市温和造好，標普500指數升0.7%，納指升0.6%。大型科技股與高風險小型股普遍上揚，走勢符合歲末常見的「聖誕老人升市」季節性規律。由於假期前後成交極為淡靜，今日升幅的參考價值較一般交易日為低，投資者宜審慎解讀。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
-      "conviction": "high",
-      "reasoning": "NVDA is the only candidate showing all four confirmation signals today: MACD bullish crossover with rising histogram, RSI at 67.3 (below 70), price above its 20-day average, and a volume surge, all on a risk-on day."
+      "ticker": "MGNI",
+      "conviction": "medium",
+      "reasoning": "MGNI has three of the four bullish signals we look for: a MACD crossover with a rising histogram, RSI at 61.8 with room before overbought, and price above its 20-day average. It also isn't in the crypto-mining group, so it adds variety to the portfolio, but there is no volume surge yet, so conviction is medium rather than high."
     }
   ],
   "outcomes": {
