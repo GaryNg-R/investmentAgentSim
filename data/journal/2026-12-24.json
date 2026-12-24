@@ -1,22 +1,22 @@
 {
   "date": "2026-12-24",
-  "briefing": "Stocks rose modestly on Christmas Eve, with the NASDAQ up 0.8% and the S&P 500 up 0.7%, which counts as a mild risk-on day. With $648 in cash and two open slots, I'm putting the cash into one medium-conviction position in Intel. It shows clean momentum signals and isn't overbought. I'm skipping the many candidates with RSI near or above 70. All eight current holdings stay in place, with their stop-losses and profit targets still active.",
+  "briefing": "Stocks rose broadly in the shortened Christmas Eve session, with the NASDAQ up 0.8% and the S&P 500 up 0.7%. We have $648 in cash and two open slots, so we're putting it into NVDA, the one stock that passed every confirmation check. All eight current positions stay as they are, and the automatic stop-losses and profit targets will handle exits.",
   "daily_lesson": {
-    "term": "Santa Claus Rally",
-    "explanation_en": "The 'Santa Claus Rally' is the tendency for stocks to rise during the last five trading days of December and the first two trading days of January. It is often explained by holiday optimism, year-end bonus money flowing into markets, and lighter trading volume while many big investors are on vacation. It's a historical pattern, not a guarantee, so it shouldn't replace careful stock selection and risk management.",
-    "explanation_zh": "「聖誕老人升浪」是指股市往往在12月最後五個交易日及翌年1月首兩個交易日錄得升幅的現象。一般認為成因包括節日氣氛帶動的樂觀情緒、年終花紅資金流入市場，以及大型機構投資者休假令成交轉淡。不過這只是歷史規律，並非必然出現，投資者不應以此取代審慎選股及風險管理。"
+    "term": "Multi-Signal Confirmation",
+    "explanation_en": "Multi-signal confirmation means only buying a stock when several separate indicators agree, such as rising momentum (MACD), healthy but not overheated strength (RSI below 70), price above its recent average, and unusually high trading volume. One signal alone can be random noise, but when all of them line up, it suggests big investors are really buying. Today NVDA was the only stock on our list to pass all four checks, which is why we picked it.",
+    "explanation_zh": "「多重訊號確認」是指只有在多項獨立指標同時發出買入訊號時才入市，例如動能轉強（MACD）、走勢強勁但未至過熱（RSI低於70）、股價企穩近期平均線之上，以及成交量明顯放大。單一訊號可能只是市場雜音，但多項指標同步出現時，往往反映大型機構資金正在積極吸納。今日名單中只有NVDA同時符合四項條件，因此成為我們唯一的買入選擇。"
   },
   "market_education": {
-    "summary_en": "U.S. stocks moved higher in a shortened Christmas Eve session, with the NASDAQ up 0.8% and the S&P 500 up 0.7%. Gains were broad across technology and growth names, including semiconductors and crypto-linked stocks, which fits the seasonal optimism investors often see in the last week of the year. Trading volume is usually thin around the holidays, so moves like this can look bigger than they would on a normal day and should be read with caution.",
-    "summary_zh": "美股於聖誕前夕的半日市中個別向上，納指升0.8%，標普500指數升0.7%。科技及增長股普遍造好，半導體及加密貨幣概念股表現尤其突出，反映年末傳統的季節性樂觀情緒。不過假期前後成交普遍淡靜，指數升幅或被放大，投資者解讀時宜保持審慎。",
+    "summary_en": "US stocks rose in a quiet, holiday-shortened Christmas Eve session, with the NASDAQ up 0.8% and the S&P 500 up 0.7%. No news headlines came with today's data, so we can't name a specific cause, but trading is usually light before holidays and steady gains often reflect seasonal year-end buying. The screen showed strength across chips, crypto-linked stocks and growth names, and many stocks had bullish MACD crossovers, which points to broad buying rather than a rally led by just a few stocks.",
+    "summary_zh": "美股於聖誕前夕的半日市中溫和造好，納斯達克升0.8%，標普500指數升0.7%。今日數據未有附帶新聞標題，因此無法指出具體催化因素；不過假期前成交一般偏淡，穩步上揚往往反映年末季節性買盤。從篩選結果所見，半導體、加密貨幣相關股及增長股普遍走強，多隻股份MACD出現黃金交叉，顯示升勢由廣泛買盤推動，並非只靠少數個股撐起。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "INTC",
-      "conviction": "medium",
-      "reasoning": "Large-cap name with MACD crossover, rising histogram, and price above its 20-day average, and its RSI of 57.7 leaves room to run, so it adds momentum at lower risk than the overheated small caps near RSI 70."
+      "ticker": "NVDA",
+      "conviction": "high",
+      "reasoning": "NVDA is the only candidate showing all four confirmation signals today: MACD bullish crossover with rising histogram, RSI at 67.3 (below 70), price above its 20-day average, and a volume surge, all on a risk-on day."
     }
   ],
   "outcomes": {
