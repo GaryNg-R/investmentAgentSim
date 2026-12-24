@@ -1,22 +1,22 @@
 {
   "date": "2026-12-24",
-  "briefing": "Stocks rose today, with the NASDAQ up 1.1% and the S&P 500 up 0.8%, in a positive holiday-week session. We have $648 in cash and 2 open slots, so we're putting that cash into Power Integrations (POWI), which passes all of our momentum checks. We keep all 8 current positions and let the automatic stop-loss and profit-target rules manage them.",
+  "briefing": "Stocks rose modestly in a quiet Christmas Eve session, with the NASDAQ up 0.7% and the S&P 500 up 0.6%. With $648 in cash and two open slots, we put the cash into SanDisk (SNDK), the strongest fully confirmed candidate, and kept all eight current positions so their automatic profit targets and stop-losses can do their job.",
   "daily_lesson": {
-    "term": "Market Breadth",
-    "explanation_en": "Market breadth measures how many stocks are taking part in a rally, not just how much the index moved. When many stocks across different industries rise together, like the long list of bullish signals today, the rally is considered healthier and more likely to last than one driven by a few giant companies.",
-    "explanation_zh": "市場寬度（Market Breadth）是衡量有多少股票參與升市的指標，而不只看指數升了多少。當不同行業的大量股票同步上揚，例如今日大批個股同時出現多頭訊號，代表升勢基礎較為穩健，比只靠少數大型股帶動的升市更具持續性。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, instead of acting on just one. Today SNDK had a MACD crossover, a healthy RSI, a price above its 20-day average and a jump in trading volume all at once. When these line up together, it suggests large investors are really buying, not that the price is just moving at random.",
+    "explanation_zh": "「訊號確認」是指在入市前，先等待多個不同的技術指標同時發出一致訊號，而非單憑一個指標便作決定。今日SNDK同時出現MACD黃金交叉、RSI處於健康水平、股價企穩20日平均線之上，以及成交量明顯放大。多項訊號同時出現，往往代表有大型機構資金真正進場，而非股價隨機波動。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly today, with the NASDAQ (+1.1%) beating the S&P 500 (+0.8%), which means investors favored growth and tech stocks. Today's scan found many stocks, from chipmakers like NVDA and POWI to biotech and crypto-linked names, crossing into bullish momentum at the same time, which points to broad buying rather than one hot sector. No news headlines were included in today's data, so we can't name a specific cause, though light holiday trading in late December often lets moderate buying push prices up more easily.",
-    "summary_zh": "美股今日普遍造好，納斯達克指數升1.1%，跑贏標普500指數的0.8%，反映資金明顯偏好增長股及科技股。今日篩選結果顯示，由輝達(NVDA)、Power Integrations(POWI)等半導體股，到生物科技及加密貨幣概念股，均同步出現多頭動能訊號，顯示買盤廣泛，並非集中於單一板塊。由於今日數據未附新聞標題，暫無法確定具體催化因素；不過，年底假期前後成交普遍偏淡，溫和的買盤已足以推高股價。",
+    "summary_en": "US stocks edged higher in a shortened, low-volume Christmas Eve session, with technology leading as the NASDAQ gained 0.7% and the S&P 500 added 0.6%. Semiconductor and AI-linked names like NVDA, AMD and SNDK showed broad bullish momentum, which points to steady year-end positioning rather than a reaction to any single event. No news headlines were provided for today's session, so this summary is based only on price and technical data.",
+    "summary_zh": "美股於聖誕平安夜半日市窄幅向上，成交清淡，科技股領漲，納斯達克升0.7%，標普500指數升0.6%。半導體及AI概念股如NVDA、AMD與SNDK技術走勢普遍偏強，反映年底資金穩步佈局，而非受單一消息刺激。由於今日未有相關新聞標題，以上分析僅根據價格及技術指標數據。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "POWI",
+      "ticker": "SNDK",
       "conviction": "high",
-      "reasoning": "POWI shows all five bullish signals: RSI of 65 (strong but not overbought), a fresh MACD crossover with rising histogram, price about 4% above its 20-day average, and a volume surge suggesting big-fund buying — a good use of idle cash on a risk-on day."
+      "reasoning": "SNDK shows all four confirmation signals (MACD crossover, rising histogram, price above SMA-20, volume surge) with RSI at 59.8, leaving room to run before overbought."
     }
   ],
   "outcomes": {
