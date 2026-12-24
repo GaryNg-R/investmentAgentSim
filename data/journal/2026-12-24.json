@@ -1,22 +1,22 @@
 {
   "date": "2026-12-24",
-  "briefing": "Stocks rose modestly in a quiet Christmas Eve session, with the NASDAQ up 0.7% and the S&P 500 up 0.6%. With $648 in cash and two open slots, we put the cash into SanDisk (SNDK), the strongest fully confirmed candidate, and kept all eight current positions so their automatic profit targets and stop-losses can do their job.",
+  "briefing": "Stocks rose modestly on Christmas Eve, with the NASDAQ up 0.8% and the S&P 500 up 0.7%, which counts as a mild risk-on day. With $648 in cash and two open slots, I'm putting the cash into one medium-conviction position in Intel. It shows clean momentum signals and isn't overbought. I'm skipping the many candidates with RSI near or above 70. All eight current holdings stay in place, with their stop-losses and profit targets still active.",
   "daily_lesson": {
-    "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before you buy, instead of acting on just one. Today SNDK had a MACD crossover, a healthy RSI, a price above its 20-day average and a jump in trading volume all at once. When these line up together, it suggests large investors are really buying, not that the price is just moving at random.",
-    "explanation_zh": "「訊號確認」是指在入市前，先等待多個不同的技術指標同時發出一致訊號，而非單憑一個指標便作決定。今日SNDK同時出現MACD黃金交叉、RSI處於健康水平、股價企穩20日平均線之上，以及成交量明顯放大。多項訊號同時出現，往往代表有大型機構資金真正進場，而非股價隨機波動。"
+    "term": "Santa Claus Rally",
+    "explanation_en": "The 'Santa Claus Rally' is the tendency for stocks to rise during the last five trading days of December and the first two trading days of January. It is often explained by holiday optimism, year-end bonus money flowing into markets, and lighter trading volume while many big investors are on vacation. It's a historical pattern, not a guarantee, so it shouldn't replace careful stock selection and risk management.",
+    "explanation_zh": "「聖誕老人升浪」是指股市往往在12月最後五個交易日及翌年1月首兩個交易日錄得升幅的現象。一般認為成因包括節日氣氛帶動的樂觀情緒、年終花紅資金流入市場，以及大型機構投資者休假令成交轉淡。不過這只是歷史規律，並非必然出現，投資者不應以此取代審慎選股及風險管理。"
   },
   "market_education": {
-    "summary_en": "US stocks edged higher in a shortened, low-volume Christmas Eve session, with technology leading as the NASDAQ gained 0.7% and the S&P 500 added 0.6%. Semiconductor and AI-linked names like NVDA, AMD and SNDK showed broad bullish momentum, which points to steady year-end positioning rather than a reaction to any single event. No news headlines were provided for today's session, so this summary is based only on price and technical data.",
-    "summary_zh": "美股於聖誕平安夜半日市窄幅向上，成交清淡，科技股領漲，納斯達克升0.7%，標普500指數升0.6%。半導體及AI概念股如NVDA、AMD與SNDK技術走勢普遍偏強，反映年底資金穩步佈局，而非受單一消息刺激。由於今日未有相關新聞標題，以上分析僅根據價格及技術指標數據。",
+    "summary_en": "U.S. stocks moved higher in a shortened Christmas Eve session, with the NASDAQ up 0.8% and the S&P 500 up 0.7%. Gains were broad across technology and growth names, including semiconductors and crypto-linked stocks, which fits the seasonal optimism investors often see in the last week of the year. Trading volume is usually thin around the holidays, so moves like this can look bigger than they would on a normal day and should be read with caution.",
+    "summary_zh": "美股於聖誕前夕的半日市中個別向上，納指升0.8%，標普500指數升0.7%。科技及增長股普遍造好，半導體及加密貨幣概念股表現尤其突出，反映年末傳統的季節性樂觀情緒。不過假期前後成交普遍淡靜，指數升幅或被放大，投資者解讀時宜保持審慎。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "SNDK",
-      "conviction": "high",
-      "reasoning": "SNDK shows all four confirmation signals (MACD crossover, rising histogram, price above SMA-20, volume surge) with RSI at 59.8, leaving room to run before overbought."
+      "ticker": "INTC",
+      "conviction": "medium",
+      "reasoning": "Large-cap name with MACD crossover, rising histogram, and price above its 20-day average, and its RSI of 57.7 leaves room to run, so it adds momentum at lower risk than the overheated small caps near RSI 70."
     }
   ],
   "outcomes": {
