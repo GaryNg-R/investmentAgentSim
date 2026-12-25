@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-25T21:00:41.906901+00:00",
+  "saved_at": "2026-12-25T22:00:42.188637+00:00",
   "market_direction": "risk_on",
   "decisions": {
     "trades": [
@@ -7,20 +7,20 @@
         "action": "BUY",
         "ticker": "NVDA",
         "conviction": "medium",
-        "reasoning": "NVDA scores 95: MACD is above its signal line and rising, RSI is a healthy 66.7 and price is above the 20-day average, though there is no volume surge, so conviction is medium; as a large, liquid company it is a lower-risk way to use the $648 of idle cash than the smaller speculative names."
+        "reasoning": "NVDA is a liquid large-cap with a bullish MACD crossover, a rising histogram, RSI of 66.7 (still under 70) and price above its SMA-20. No volume surge means it misses one of the four confirmation signals, so conviction is medium rather than high."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets rose modestly, with the NASDAQ up 0.6% and the S&P 500 up 0.7%, which counts as a mild risk-on day. With $648 in cash and 2 open slots, we are putting the spare cash into NVDA, a large-cap stock with strong momentum. We keep the existing 8 positions and let the automatic stop-loss and profit-target rules manage them.",
+    "briefing": "Markets were mildly positive, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. The portfolio is up 62.9% overall, has two open slots and holds $648 in cash. Today is Christmas Day, when US exchanges are normally closed, so any order will probably fill at the next session. I'm putting the spare cash into one medium-conviction NVDA position and leaving all eight existing holdings for the automatic stop-loss and profit-target rules to manage.",
     "market_education": {
-      "summary_en": "US stocks rose modestly, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, gains spread fairly evenly between big tech and the wider market. Many large-cap and growth stocks, including chipmakers and crypto-linked names, show positive momentum signals, which suggests investors are still willing to buy as the year ends. No specific news headlines were available today, so this explanation is based only on price and technical data.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u6eab\u548c\u8d70\u9ad8\uff0c\u6a19\u666e500\u6307\u6578\u53470.7%\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u53470.6%\uff0c\u5927\u578b\u79d1\u6280\u80a1\u8207\u5927\u5e02\u5347\u5e45\u76f8\u82e5\u3002\u591a\u96bb\u5927\u578b\u80a1\u53ca\u6210\u9577\u80a1\uff0c\u5305\u62ec\u6676\u7247\u80a1\u53ca\u52a0\u5bc6\u8ca8\u5e63\u76f8\u95dc\u80a1\u4efd\uff0c\u6280\u8853\u52d5\u80fd\u8a0a\u865f\u5747\u504f\u5411\u6b63\u9762\uff0c\u53cd\u6620\u5e74\u5e95\u524d\u6295\u8cc7\u8005\u4ecd\u9858\u610f\u5165\u5e02\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u5177\u9ad4\u65b0\u805e\u6a19\u984c\u53ef\u4f9b\u5f15\u7528\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u4ee5\u50f9\u683c\u53ca\u6280\u8853\u6578\u64da\u70ba\u4f9d\u64da\u3002",
+      "summary_en": "Major US indexes moved modestly higher, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, which points to a mild risk-on mood. No news headlines were provided today, so this move can't be tied to a specific event. Holiday-season trading usually has low volume and a seasonal upward bias, often called the 'Santa Claus rally', which may be part of the explanation.",
+      "summary_zh": "\u7f8e\u80a1\u4e3b\u8981\u6307\u6578\u6eab\u548c\u4e0a\u63da\uff0c\u6a19\u666e500\u6307\u6578\u53470.7%\uff0c\u7d0d\u6307\u53470.6%\uff0c\u5e02\u5834\u6c23\u6c1b\u504f\u5411\u98a8\u96aa\u504f\u597d\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u7121\u6cd5\u5c07\u5347\u5e45\u6b78\u56e0\u65bc\u7279\u5b9a\u4e8b\u4ef6\u3002\u7bc0\u65e5\u671f\u9593\u6210\u4ea4\u666e\u904d\u6de1\u8584\uff0c\u52a0\u4e0a\u5b63\u7bc0\u6027\u7684\u300c\u8056\u8a95\u8001\u4eba\u5347\u5e02\u300d\u6548\u61c9\uff0c\u6216\u662f\u652f\u6301\u5927\u5e02\u7684\u90e8\u5206\u539f\u56e0\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "MACD Crossover",
-      "explanation_en": "MACD is an indicator that compares a short-term average of a stock's price with a longer-term one. When the MACD line moves above its signal line, it is called a bullish crossover and suggests upward momentum is building. Today's NVDA buy was based partly on this signal, along with a healthy RSI and a price above its 20-day average.",
-      "explanation_zh": "MACD\uff08\u79fb\u52d5\u5e73\u5747\u532f\u805a\u80cc\u99b3\u6307\u6a19\uff09\u900f\u904e\u6bd4\u8f03\u80a1\u50f9\u7684\u77ed\u671f\u8207\u9577\u671f\u79fb\u52d5\u5e73\u5747\u7dda\u4f86\u8861\u91cf\u52d5\u80fd\u3002\u7576MACD\u7dda\u5411\u4e0a\u7a7f\u8d8a\u8a0a\u865f\u7dda\u6642\uff0c\u7a31\u70ba\u300c\u9ec3\u91d1\u4ea4\u53c9\u300d\uff0c\u986f\u793a\u4e0a\u5347\u52d5\u80fd\u6b63\u5728\u589e\u5f37\u3002\u4eca\u65e5\u8cb7\u5165NVDA\uff0c\u90e8\u5206\u539f\u56e0\u6b63\u662f\u51fa\u73fe\u6b64\u8a0a\u865f\uff0c\u52a0\u4e0aRSI\u8655\u65bc\u5065\u5eb7\u6c34\u5e73\uff0c\u80a1\u50f9\u4ea6\u4f01\u7a6920\u65e5\u5e73\u5747\u7dda\u4e4b\u4e0a\u3002"
+      "term": "Santa Claus Rally",
+      "explanation_en": "A 'Santa Claus rally' is the tendency for stocks to rise in the last trading days of December and the first days of January. People often explain it with holiday optimism, year-end bonuses being invested, and fewer large sellers in the market. It is a historical pattern, not a guarantee, so traders should still use stop-losses and avoid oversized bets.",
+      "explanation_zh": "\u300c\u8056\u8a95\u8001\u4eba\u5347\u5e02\u300d\u662f\u6307\u80a1\u5e02\u5728\u5341\u4e8c\u6708\u6700\u5f8c\u5e7e\u500b\u4ea4\u6613\u65e5\u81f3\u4e00\u6708\u521d\u5f80\u5f80\u9304\u5f97\u5347\u5e45\u7684\u73fe\u8c61\u3002\u4e00\u822c\u8a8d\u70ba\u539f\u56e0\u5305\u62ec\u7bc0\u65e5\u6a02\u89c0\u60c5\u7dd2\u3001\u5e74\u7d42\u82b1\u7d05\u8cc7\u91d1\u5165\u5e02\uff0c\u4ee5\u53ca\u5e02\u5834\u4e0a\u5927\u984d\u6cbd\u76e4\u6e1b\u5c11\u3002\u4e0d\u904e\u9019\u53ea\u662f\u6b77\u53f2\u898f\u5f8b\uff0c\u4e26\u975e\u5fc5\u7136\uff0c\u6295\u8cc7\u8005\u4ecd\u61c9\u8a2d\u597d\u6b62\u8755\uff0c\u907f\u514d\u904e\u5ea6\u91cd\u6ce8\u3002"
     }
   }
 }

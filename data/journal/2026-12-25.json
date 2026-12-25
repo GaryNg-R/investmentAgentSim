@@ -1,14 +1,14 @@
 {
   "date": "2026-12-25",
-  "briefing": "Markets rose modestly, with the NASDAQ up 0.6% and the S&P 500 up 0.7%, which counts as a mild risk-on day. With $648 in cash and 2 open slots, we are putting the spare cash into NVDA, a large-cap stock with strong momentum. We keep the existing 8 positions and let the automatic stop-loss and profit-target rules manage them.",
+  "briefing": "Markets were mildly positive, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. The portfolio is up 62.9% overall, has two open slots and holds $648 in cash. Today is Christmas Day, when US exchanges are normally closed, so any order will probably fill at the next session. I'm putting the spare cash into one medium-conviction NVDA position and leaving all eight existing holdings for the automatic stop-loss and profit-target rules to manage.",
   "daily_lesson": {
-    "term": "MACD Crossover",
-    "explanation_en": "MACD is an indicator that compares a short-term average of a stock's price with a longer-term one. When the MACD line moves above its signal line, it is called a bullish crossover and suggests upward momentum is building. Today's NVDA buy was based partly on this signal, along with a healthy RSI and a price above its 20-day average.",
-    "explanation_zh": "MACD（移動平均匯聚背馳指標）透過比較股價的短期與長期移動平均線來衡量動能。當MACD線向上穿越訊號線時，稱為「黃金交叉」，顯示上升動能正在增強。今日買入NVDA，部分原因正是出現此訊號，加上RSI處於健康水平，股價亦企穩20日平均線之上。"
+    "term": "Santa Claus Rally",
+    "explanation_en": "A 'Santa Claus rally' is the tendency for stocks to rise in the last trading days of December and the first days of January. People often explain it with holiday optimism, year-end bonuses being invested, and fewer large sellers in the market. It is a historical pattern, not a guarantee, so traders should still use stop-losses and avoid oversized bets.",
+    "explanation_zh": "「聖誕老人升市」是指股市在十二月最後幾個交易日至一月初往往錄得升幅的現象。一般認為原因包括節日樂觀情緒、年終花紅資金入市，以及市場上大額沽盤減少。不過這只是歷史規律，並非必然，投資者仍應設好止蝕，避免過度重注。"
   },
   "market_education": {
-    "summary_en": "US stocks rose modestly, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, gains spread fairly evenly between big tech and the wider market. Many large-cap and growth stocks, including chipmakers and crypto-linked names, show positive momentum signals, which suggests investors are still willing to buy as the year ends. No specific news headlines were available today, so this explanation is based only on price and technical data.",
-    "summary_zh": "美股今日溫和走高，標普500指數升0.7%，納斯達克指數升0.6%，大型科技股與大市升幅相若。多隻大型股及成長股，包括晶片股及加密貨幣相關股份，技術動能訊號均偏向正面，反映年底前投資者仍願意入市。由於今日未有具體新聞標題可供引用，以上分析僅以價格及技術數據為依據。",
+    "summary_en": "Major US indexes moved modestly higher, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, which points to a mild risk-on mood. No news headlines were provided today, so this move can't be tied to a specific event. Holiday-season trading usually has low volume and a seasonal upward bias, often called the 'Santa Claus rally', which may be part of the explanation.",
+    "summary_zh": "美股主要指數溫和上揚，標普500指數升0.7%，納指升0.6%，市場氣氛偏向風險偏好。由於今日未有提供相關新聞標題，無法將升幅歸因於特定事件。節日期間成交普遍淡薄，加上季節性的「聖誕老人升市」效應，或是支持大市的部分原因。",
     "sources": []
   },
   "trades": [
@@ -16,7 +16,7 @@
       "action": "BUY",
       "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "NVDA scores 95: MACD is above its signal line and rising, RSI is a healthy 66.7 and price is above the 20-day average, though there is no volume surge, so conviction is medium; as a large, liquid company it is a lower-risk way to use the $648 of idle cash than the smaller speculative names."
+      "reasoning": "NVDA is a liquid large-cap with a bullish MACD crossover, a rising histogram, RSI of 66.7 (still under 70) and price above its SMA-20. No volume surge means it misses one of the four confirmation signals, so conviction is medium rather than high."
     }
   ],
   "outcomes": {
