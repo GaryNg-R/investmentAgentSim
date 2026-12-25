@@ -1,22 +1,22 @@
 {
   "date": "2026-12-25",
-  "briefing": "Stocks rose modestly, with the S&P 500 up 0.7% and NASDAQ up 0.6%. That counts as risk-on, but it is not the strong +2% day that would justify putting all spare cash to work at once. With $648 in cash and two open slots, I'm adding one medium-conviction position in Magnite (MGNI). I'm keeping all eight current holdings, since stop-losses and profit targets handle exits automatically.",
+  "briefing": "Stocks rose modestly, with the S&P 500 up 0.7% and NASDAQ up 0.6%, which is a mild risk-on day rather than a strong breakout. With $648 in cash and two open slots, we put the cash into one position: NVDA, chosen for its trend strength and lower volatility. Some higher-scoring small caps were also on the list, but none showed a volume surge confirming big-investor buying, so we passed on them. The other eight holdings stay put and will be managed by their automatic stop-loss and profit-target levels.",
   "daily_lesson": {
-    "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before acting, rather than trusting just one. Today many stocks showed bullish MACD and RSI readings, but none of the top picks also had a surge in trading volume. That is why today's buy is medium conviction rather than high.",
-    "explanation_zh": "「訊號確認」是指等待多個獨立指標同時指向同一方向才入市，而非單憑一個訊號便作決定。今日不少股票的MACD及RSI均呈強勢，但首選股份未見成交量急增，故今日只以中等信心度買入，而非高信心度。"
+    "term": "Risk-On",
+    "explanation_en": "A risk-on market is one where investors feel confident and are willing to buy riskier assets such as growth stocks, so indexes like the S&P 500 and NASDAQ usually rise together. A mild risk-on day like today, with gains under 1%, supports adding positions carefully. A strong one, with NASDAQ up 2% or more, is a stronger signal to put cash to work.",
+    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心充足，願意買入增長股等較高風險資產的市況，標普500及納斯達克等指數通常會同步上揚。今日屬溫和的風險偏好市況，升幅不足1%，適宜審慎地逐步加倉；若納斯達克單日升逾2%，則屬較強勁的訊號，可更積極動用現金入市。"
   },
   "market_education": {
-    "summary_en": "US stocks moved higher in a quiet holiday-season session, with the S&P 500 up 0.7% and NASDAQ up 0.6%. The gains were broad, and growth names like semiconductors, crypto-linked stocks and software all showed bullish momentum signals. No news headlines were provided today, so this summary is based only on index and price data.",
-    "summary_zh": "美股在節日氣氛濃厚、交投淡靜的市況下走高，標普500指數升0.7%，納指升0.6%。升勢相當廣泛，半導體、加密貨幣概念股及軟件股等增長板塊均出現技術轉強訊號。由於今日未有提供新聞資料，以上分析僅依據指數及股價數據。",
+    "summary_en": "US stocks moved broadly higher, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, a sign that investors are still willing to take on risk. Gains were spread across large-cap tech, crypto-related names and consumer stocks, and many of them are trading above their 20-day moving averages with positive MACD readings. No news headlines came with today's data, so we can't point to a single cause, and the rise looks more like a continuing trend than a reaction to one event.",
+    "summary_zh": "美股今日普遍造好，標普500指數升0.7%，納斯達克指數升0.6%，反映投資者風險胃納仍然穩定。升幅遍及大型科技股、加密貨幣相關股份及消費股，不少個股股價企穩於20日移動平均線之上，MACD指標亦呈正面。由於今日數據未附帶相關新聞標題，未能歸因於單一消息，升勢較似趨勢延續，而非對個別事件的反應。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "MGNI",
+      "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "MGNI scores 95 with three bullish signals lining up: a MACD crossover, a rising histogram, and price above its 20-day average. RSI is 61.2, so it is not overextended. There is no volume surge, so conviction is medium, not high."
+      "reasoning": "NVDA is a liquid large-cap with a score of 95, RSI 66.7 (bullish but not overbought), a bullish MACD crossover, a rising histogram and price above the 20-day average, so it is a lower-drawdown way to use the idle cash and one open slot."
     }
   ],
   "outcomes": {
