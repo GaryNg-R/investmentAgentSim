@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-25",
+  "briefing": "Stocks rose modestly, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, a mild risk-on day. We have $648 in cash and 2 open slots, so we are putting that cash into NVDA first and MGNI second. We passed on the crypto-linked names (GLXY, IREN, WULF, COIN) so the portfolio doesn't pile into one theme, and we skipped overbought stocks with RSI above 70. All 8 current positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
+  "daily_lesson": {
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the return you give up when money sits uninvested while the market rises. With two empty slots and over $600 idle on an up day, leaving that cash alone would slowly pull our returns below the benchmark. Putting it into carefully chosen stocks reduces that drag without taking on reckless risk.",
+    "explanation_zh": "「現金拖累」是指資金閒置未有投資，而大市同時上升時所錯失的回報。今日組合尚有兩個空置倉位及逾600美元閒置現金，若在升市中按兵不動，回報便會逐步落後於基準指數。將資金審慎配置於優質股份，可以減少這種拖累，同時不必承擔過度風險。"
+  },
+  "market_education": {
+    "summary_en": "US stocks moved up steadily, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, so gains were spread across the market rather than led by tech alone. No specific news headlines were available today, so we can't name a single cause; the gains look like a continuation of recent bullish momentum. Many large-cap and growth stocks are above their 20-day moving averages and have bullish MACD crossovers, which suggests buyers are still in control.",
+    "summary_zh": "美股今日穩步走高，標普500指數上升0.7%，納斯達克指數升0.6%，升勢遍及大市，並非單靠科技股帶動。由於今日未有具體新聞頭條可供參考，難以歸因於單一消息，走勢較似是延續近期的強勢動能。不少大型股及增長股均企穩20天移動平均線之上，MACD亦出現黃金交叉，反映買盤仍然佔據主導。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "BUY",
+      "ticker": "NVDA",
+      "conviction": "medium",
+      "reasoning": "NVDA has a 95 score with a MACD bullish crossover, a rising histogram, RSI at 66.7 (bullish but not overbought) and price above its SMA-20, but there is no volume surge, so conviction is medium rather than high."
+    },
+    {
+      "action": "BUY",
+      "ticker": "MGNI",
+      "conviction": "low",
+      "reasoning": "MGNI has a 95 score with RSI at a moderate 61.2 and price above its SMA-20, which suits the second open slot, but conviction is low because there is no volume confirmation and cash is limited."
+    }
+  ],
+  "outcomes": {
+    "total_value": 16291.555100917816,
+    "cash": 648.2225890159607,
+    "pnl_dollar": 6291.555100917816,
+    "pnl_pct": 62.91555100917816,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      },
+      {
+        "ticker": "IRDM",
+        "shares": 40.0,
+        "avg_cost": 48.459999084472656
+      }
+    ]
+  }
+}
