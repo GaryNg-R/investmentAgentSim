@@ -1,28 +1,22 @@
 {
   "date": "2026-12-25",
-  "briefing": "Stocks rose broadly on a quiet holiday-week session, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. With two open slots and about $648 in cash, we are putting the spare cash into Magnite (MGNI) and, if any cash is left, Wix (WIX). Both show steady momentum without being overbought. We are holding all 8 current positions and letting the automatic stop-losses and profit targets do their job.",
+  "briefing": "Stocks rose modestly: the NASDAQ was up 0.6% and the S&P 500 up 0.7%. That counts as risk-on, but it's not the kind of strong rally that calls for putting all our cash to work at once. We have about $648 in cash and two open slots, so we're adding one medium-conviction position in NVDA, which shows strong momentum without being overbought. All eight existing positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
   "daily_lesson": {
-    "term": "Santa Claus Rally",
-    "explanation_en": "A 'Santa Claus rally' is the tendency for stocks to rise in the last few trading days of December and the first days of January. Common explanations include holiday optimism, year-end bonuses being invested, and light trading volume, which lets modest buying move prices more. It is a historical pattern, not a guarantee, so investors should still rely on their risk rules.",
-    "explanation_zh": "「聖誕老人升市」是指股市在12月最後數個交易日及1月初往往上升的現象。常見解釋包括節日氣氛帶動樂觀情緒、年終花紅流入市場，以及假期成交疏落，令少量買盤已足以推高股價。不過這只是歷史規律，並非必然發生，投資者仍應嚴守自己的風險管理紀律。"
+    "term": "Opportunity Cost",
+    "explanation_en": "Opportunity cost is what you give up by choosing one option over another. Cash that sits idle in a rising market misses out on gains. That's why we're putting part of our spare cash into a strong candidate instead of letting it sit, while keeping the trade at medium conviction because the rally isn't a strong one.",
+    "explanation_zh": "機會成本是指選擇某一方案時所放棄的其他潛在收益。在升市中閒置現金，就會錯失上升的回報。因此今日我們將部分閒置資金投入一隻強勢候選股，而非讓現金閒置；但由於今日升幅溫和，倉位信心只屬中等。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly in a thin, holiday-shortened session, with the S&P 500 up 0.7% and the NASDAQ up 0.6%. Late December often brings a seasonal 'Santa Claus rally', when light trading volume and year-end positioning tend to push prices up. No specific news headlines were provided today, so this reading comes from price action and seasonal patterns rather than any one event.",
-    "summary_zh": "美股於假期前後交投淡靜的時段普遍上揚，標普500指數升0.7%，納斯達克指數升0.6%。每年12月下旬，市場往往出現季節性的「聖誕老人升市」，成交稀疏加上年底資金調整倉位，容易推高股價。由於今日未有具體新聞資料，以上分析主要依據價格走勢及季節性規律，而非個別消息。",
+    "summary_en": "US stocks rose broadly, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, so large companies outside tech kept pace with the tech-heavy index. Trading around the year-end holidays is usually light, and gains on these days often come from seasonal optimism and investors repositioning rather than from one big catalyst. No headlines were provided for this session, so we can't name a specific cause, but many screened stocks are showing bullish momentum, which suggests buyers are active across many sectors rather than in just a few stocks.",
+    "summary_zh": "美股今日普遍造好，標普500指數升0.7%，納斯達克指數升0.6%，大型非科技股的表現與科技股相若。年底假期前後成交一向較淡，升市多源於季節性樂觀情緒及資金調倉，而非單一重大消息。由於本節未有提供相關新聞標題，暫時未能指出具體催化因素，但篩選名單中大量個股呈現動能向好的訊號，反映買盤遍及多個板塊，並非集中於少數個股。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "MGNI",
-      "conviction": "high",
-      "reasoning": "Several signals agree: MACD has crossed above its signal line with a rising histogram, RSI is a healthy 61, and the price is above its 20-day average, so it has room to run before getting overbought."
-    },
-    {
-      "action": "BUY",
-      "ticker": "WIX",
+      "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "MACD has just turned bullish with a rising histogram, and RSI at 55 is low enough to leave plenty of upside before the stock looks overbought."
+      "reasoning": "NVDA scores 95 with a bullish MACD crossover, rising histogram, RSI 66.7 still below overbought, and price above its 20-day average, which makes it the most liquid quality name for filling an open slot on a risk-on day."
     }
   ],
   "outcomes": {
