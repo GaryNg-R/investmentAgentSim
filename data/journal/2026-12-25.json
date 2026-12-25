@@ -1,22 +1,22 @@
 {
   "date": "2026-12-25",
-  "briefing": "Stocks rose modestly: the NASDAQ was up 0.6% and the S&P 500 up 0.7%. That counts as risk-on, but it's not the kind of strong rally that calls for putting all our cash to work at once. We have about $648 in cash and two open slots, so we're adding one medium-conviction position in NVDA, which shows strong momentum without being overbought. All eight existing positions stay as they are, and their automatic stop-losses and profit targets remain in place.",
+  "briefing": "Stocks rose modestly, with the S&P 500 up 0.7% and NASDAQ up 0.6%. That counts as risk-on, but it is not the strong +2% day that would justify putting all spare cash to work at once. With $648 in cash and two open slots, I'm adding one medium-conviction position in Magnite (MGNI). I'm keeping all eight current holdings, since stop-losses and profit targets handle exits automatically.",
   "daily_lesson": {
-    "term": "Opportunity Cost",
-    "explanation_en": "Opportunity cost is what you give up by choosing one option over another. Cash that sits idle in a rising market misses out on gains. That's why we're putting part of our spare cash into a strong candidate instead of letting it sit, while keeping the trade at medium conviction because the rally isn't a strong one.",
-    "explanation_zh": "機會成本是指選擇某一方案時所放棄的其他潛在收益。在升市中閒置現金，就會錯失上升的回報。因此今日我們將部分閒置資金投入一隻強勢候選股，而非讓現金閒置；但由於今日升幅溫和，倉位信心只屬中等。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before acting, rather than trusting just one. Today many stocks showed bullish MACD and RSI readings, but none of the top picks also had a surge in trading volume. That is why today's buy is medium conviction rather than high.",
+    "explanation_zh": "「訊號確認」是指等待多個獨立指標同時指向同一方向才入市，而非單憑一個訊號便作決定。今日不少股票的MACD及RSI均呈強勢，但首選股份未見成交量急增，故今日只以中等信心度買入，而非高信心度。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, so large companies outside tech kept pace with the tech-heavy index. Trading around the year-end holidays is usually light, and gains on these days often come from seasonal optimism and investors repositioning rather than from one big catalyst. No headlines were provided for this session, so we can't name a specific cause, but many screened stocks are showing bullish momentum, which suggests buyers are active across many sectors rather than in just a few stocks.",
-    "summary_zh": "美股今日普遍造好，標普500指數升0.7%，納斯達克指數升0.6%，大型非科技股的表現與科技股相若。年底假期前後成交一向較淡，升市多源於季節性樂觀情緒及資金調倉，而非單一重大消息。由於本節未有提供相關新聞標題，暫時未能指出具體催化因素，但篩選名單中大量個股呈現動能向好的訊號，反映買盤遍及多個板塊，並非集中於少數個股。",
+    "summary_en": "US stocks moved higher in a quiet holiday-season session, with the S&P 500 up 0.7% and NASDAQ up 0.6%. The gains were broad, and growth names like semiconductors, crypto-linked stocks and software all showed bullish momentum signals. No news headlines were provided today, so this summary is based only on index and price data.",
+    "summary_zh": "美股在節日氣氛濃厚、交投淡靜的市況下走高，標普500指數升0.7%，納指升0.6%。升勢相當廣泛，半導體、加密貨幣概念股及軟件股等增長板塊均出現技術轉強訊號。由於今日未有提供新聞資料，以上分析僅依據指數及股價數據。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "MGNI",
       "conviction": "medium",
-      "reasoning": "NVDA scores 95 with a bullish MACD crossover, rising histogram, RSI 66.7 still below overbought, and price above its 20-day average, which makes it the most liquid quality name for filling an open slot on a risk-on day."
+      "reasoning": "MGNI scores 95 with three bullish signals lining up: a MACD crossover, a rising histogram, and price above its 20-day average. RSI is 61.2, so it is not overextended. There is no volume surge, so conviction is medium, not high."
     }
   ],
   "outcomes": {
