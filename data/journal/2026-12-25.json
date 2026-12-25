@@ -1,14 +1,14 @@
 {
   "date": "2026-12-25",
-  "briefing": "Markets rose modestly, with the NASDAQ up 0.6% and the S&P 500 up 0.7%, so the mood is mildly risk-on. With $648 in cash and two open slots, I'm putting the spare cash into NVDA, a large-cap name with strong momentum, and keeping all 8 current positions so the stop-losses and profit targets can do their job. None of today's top picks had a volume surge, so I'm sizing this at medium conviction instead of high.",
+  "briefing": "Stocks rose modestly today, with the S&P 500 up 0.7% and NASDAQ up 0.6%, so the market is leaning positive. We have $648 in cash and 2 open slots, so we're putting the cash into one high-scoring, liquid large-cap, NVIDIA. All 8 current positions stay as they are and the automatic stop-loss and profit-target rules keep managing them.",
   "daily_lesson": {
     "term": "Risk-On",
-    "explanation_en": "Risk-on describes a market mood where investors feel confident and are willing to buy riskier assets like growth stocks, so the major indexes tend to rise together. Today both the S&P 500 and the NASDAQ gained, which signals a mild risk-on day. On days like this it can make sense to put idle cash to work, but in measured amounts.",
-    "explanation_zh": "「風險偏好」（Risk-On）是指投資者信心較強、願意買入增長股等較高風險資產的市場氛圍，主要指數通常會同步上升。今日標普500及納指齊升，反映市場處於溫和的風險偏好狀態。在這種日子，可以適量把閒置資金投入市場，但不宜一下子過度進取。"
+    "explanation_en": "'Risk-on' describes a market mood where investors feel confident and are willing to buy riskier assets like growth stocks, instead of hiding in cash or bonds. You can usually spot it when the major indexes rise together and many individual stocks show upward momentum at once, as they did today. Risk-on days are generally better times to put idle cash to work, but you should still choose positions carefully and respect stop-losses.",
+    "explanation_zh": "「風險偏好」（Risk-On）指市場情緒樂觀，投資者願意買入增長股等較高風險的資產，而非持有現金或債券避險。當主要指數同步上升、大量個股同時呈現上升動能時，例如今日的情況，通常就是風險偏好的訊號。在這類日子把閒置資金投入市場一般較為合適，但仍須審慎選股，並嚴守止蝕紀律。"
   },
   "market_education": {
-    "summary_en": "US stocks rose broadly but modestly, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, pointing to steady buying across sectors rather than a rally led by tech alone. Many momentum names, including semiconductors, crypto-linked stocks and software, kept their bullish technical trends. No news headlines were supplied for today, so this summary relies only on price and index data, and trading volume around the holidays is usually light, which can exaggerate moves.",
-    "summary_zh": "美股今日普遍溫和上揚，標普500指數升0.7%，納指升0.6%，顯示資金是廣泛流入各板塊，而非單靠科技股帶動。半導體、加密貨幣概念股及軟件股等動能股的技術走勢依然偏強。由於今日未有提供新聞標題，以上分析僅根據股價及指數數據；加上假期前後成交普遍偏淡，市況波動或會被放大。",
+    "summary_en": "US stocks edged higher, with the S&P 500 up 0.7% and NASDAQ up 0.6%, continuing a broad move toward riskier assets. Many momentum names, including chipmakers, crypto-linked stocks and growth tech, showed bullish trend signals at the same time, which suggests buying across many sectors rather than in just one. No news headlines were included in today's data, so we can't name a specific cause, but seasonal late-December strength and steady momentum are consistent with the move.",
+    "summary_zh": "美股今日溫和走高，標普500指數升0.7%，納斯達克指數升0.6%，資金持續流向風險資產。晶片股、加密貨幣相關股份及高增長科技股等多個動能板塊同時出現技術性買入訊號，反映升勢並非集中於單一行業，而是較廣泛的買盤支持。由於今日數據未附新聞標題，暫時未能確定具體催化因素，但年底季節性偏強及動能延續，與今日走勢大致吻合。",
     "sources": []
   },
   "trades": [
@@ -16,7 +16,7 @@
       "action": "BUY",
       "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "A large-cap leader with RSI 66.7, a bullish MACD crossover, a rising histogram and price above SMA-20 gives good momentum with less volatility than the small-cap crypto-miner names on the list."
+      "reasoning": "NVDA has a top momentum score of 95, with RSI 66.7 in the bullish zone, a MACD bullish crossover with a rising histogram, and price above its 20-day average. There was no volume surge, so conviction is medium rather than high."
     }
   ],
   "outcomes": {
