@@ -1,14 +1,14 @@
 {
   "date": "2026-12-28",
-  "briefing": "Markets slipped a little today, with the NASDAQ down 0.8% and the S&P 500 down 0.4%, which counts as a neutral session rather than a selloff. The portfolio is up 63.9% overall, and all eight current positions stay in place so the automatic stop-loss and profit-target rules can manage them. With about $748 in cash and two open slots, we are making one measured, medium-conviction buy in Boot Barn (BOOT) and keeping the last slot open for a stronger market day.",
+  "briefing": "Markets slipped a little today: NASDAQ fell 0.5% and the S&P 500 fell 0.3%. That's a neutral session, not a sell-off. Our portfolio is up 63.9% overall, and we're keeping all 8 positions so the automatic profit targets and stop-losses can do their job. We have $748 in cash and 2 open slots, so we're opening one medium-size position in BOOT, a top-scoring retailer whose technical signals all point up. We're not using leverage and we're not filling the second slot on a flat day.",
   "daily_lesson": {
-    "term": "MACD Crossover",
-    "explanation_en": "MACD is a momentum indicator that compares a stock's short-term and longer-term price averages. When the MACD line crosses above its signal line, momentum is turning upward, and traders often treat this as a buy signal, especially when the price is also above its 20-day average. Today's buy of BOOT was based on exactly this kind of crossover, together with a healthy RSI reading.",
-    "explanation_zh": "MACD（移動平均匯聚背馳指標）是一種動能指標，透過比較股價的短期與長期移動平均線來判斷走勢強弱。當MACD線向上穿越訊號線，即代表動能轉強，交易者通常視之為買入訊號，若股價同時企穩於20日平均線之上，訊號就更可靠。今日買入BOOT，正是基於這類黃金交叉訊號，加上RSI處於健康水平。"
+    "term": "Neutral Market",
+    "explanation_en": "A neutral market is a day or period when stock indexes move only a little in either direction, here less than 1%. It doesn't call for panic selling or aggressive buying. The sensible approach is to hold your good positions and add new ones selectively, only where several signals agree.",
+    "explanation_zh": "「中性市況」指大市指數升跌幅度輕微、方向未明的交易日或時段，例如今日指數變動不足1%。這種市況既無需恐慌拋售，亦不宜進取追入。較穩妥的做法是繼續持有優質倉位，並只在多項技術指標同時確認時，才選擇性地建立新倉。"
   },
   "market_education": {
-    "summary_en": "US stocks eased modestly today, with the NASDAQ down 0.8% and the S&P 500 down 0.4%, a typical light pullback in the thin trading of the year-end holiday week. Technology names led the decline, while several consumer and retail stocks kept their upward trends, which suggests investors were shifting between sectors rather than selling everything. No headlines were provided for today, so this summary relies only on index moves and the technical signals across our candidate list.",
-    "summary_zh": "美股今日小幅回軟，納斯達克指數下跌0.8%，標普500指數回落0.4%，屬於年底假期淡靜成交下的溫和調整。科技股領跌，但多隻消費及零售股仍維持升勢，反映資金只是在板塊之間輪動，而非全面撤離市場。由於今日未有相關新聞資料，以上分析僅根據指數走勢及候選股份的技術訊號。",
+    "summary_en": "US stocks drifted slightly lower: the NASDAQ fell 0.5% and the S&P 500 fell 0.3% in the quiet trading week between Christmas and New Year, when many big investors are away and volume is thin. No news headlines were provided today, so we can't point to one specific cause. Moves this small in a light-volume holiday week are usually normal position adjustments and year-end tax-loss selling, not a change in the market's direction. Under the surface, many retail and consumer stocks such as BOOT, ANF, DLTR and OLLI still show strong upward momentum, which suggests investors are moving money between sectors rather than pulling out of stocks.",
+    "summary_zh": "美股今日小幅回落，納指跌0.5%，標普500指數跌0.3%。適逢聖誕至新年假期週，不少機構投資者休假，成交清淡。由於今日未有相關新聞標題，暫時無法歸因於單一事件。假期淡市中出現如此輕微的波動，多屬年底倉位調整及節稅沽售，並不代表大市方向改變。值得留意的是，BOOT、ANF、DLTR、OLLI等零售及消費股的技術動能依然強勁，反映資金只是在板塊之間輪動，而非全面撤離股市。",
     "sources": []
   },
   "trades": [
@@ -16,7 +16,7 @@
       "action": "BUY",
       "ticker": "BOOT",
       "conviction": "medium",
-      "reasoning": "BOOT scores 95 with a bullish MACD crossover, a rising histogram, price above its 20-day average and an RSI of 56.6 that leaves room to rise; it also fills an open slot without adding to the restaurant exposure we already hold through EAT."
+      "reasoning": "BOOT scores 95 on our screen. Its RSI of 56.9 is bullish without being overbought, its MACD crossover is gaining strength and its price is above the 20-day average, so it's a sensible use of the $748 in idle cash for one of our 2 open slots."
     }
   ],
   "outcomes": {
