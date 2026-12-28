@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-28T21:00:45.168641+00:00",
+  "saved_at": "2026-12-28T22:00:45.606025+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
@@ -7,20 +7,20 @@
         "action": "BUY",
         "ticker": "LRCX",
         "conviction": "medium",
-        "reasoning": "LRCX shows all four confirmation signals (MACD crossover, rising histogram, price above SMA-20, volume surge), and its RSI of 59.2 leaves more room to run than the other top candidates, which sit near 68-70."
+        "reasoning": "LRCX has all four buy signals at once (MACD crossover, rising histogram, price above SMA-20, volume surge), and its RSI of 59.2 leaves more room to climb than the other top scorers, which are all near 70."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets were slightly lower today, with the NASDAQ down 0.4% and the S&P 500 down 0.2%, so the overall direction is neutral. We have $748 in cash and two open slots, so we are adding one medium-conviction position in LRCX, a chip-equipment stock that meets all four buy signals without being overbought. All eight current holdings stay in place, and their automatic stop-losses and profit targets remain active.",
+    "briefing": "Markets dipped slightly today (NASDAQ -0.4%, S&P 500 -0.2%), so the mood is neutral, not risk-off. We have $748 in cash and two open slots, so we're putting the cash into one strong candidate, Lam Research (LRCX). It has every buy signal we look for and isn't overbought. All eight current positions stay as they are, and the automatic stop-loss and profit-target rules will handle exits.",
     "market_education": {
-      "summary_en": "US stocks drifted slightly lower in light trading during the holiday week between Christmas and New Year, with the NASDAQ down 0.4% and the S&P 500 down 0.2%. No specific news headlines were provided today, so the move looks like normal year-end consolidation rather than a reaction to a particular event. Even so, semiconductor names such as LRCX, ASML and GFS kept strong momentum on above-average volume, which suggests buyers are still interested in chip stocks.",
-      "summary_zh": "\u7f8e\u80a1\u65bc\u8056\u8a95\u81f3\u65b0\u5e74\u5047\u671f\u9031\u4ea4\u6295\u6de1\u975c\uff0c\u7d0d\u6307\u5fae\u8dcc0.4%\uff0c\u6a19\u666e500\u6307\u6578\u8f15\u5fae\u4e0b\u6ed10.2%\u3002\u4eca\u65e5\u672a\u6709\u7279\u5b9a\u65b0\u805e\u50ac\u5316\uff0c\u8d70\u52e2\u8f03\u4f3c\u5e74\u672b\u7684\u6b63\u5e38\u6574\u56fa\uff0c\u800c\u975e\u5c0d\u500b\u5225\u6d88\u606f\u7684\u53cd\u61c9\u3002\u7136\u800c\uff0cLRCX\u3001ASML\u53caGFS\u7b49\u534a\u5c0e\u9ad4\u80a1\u5728\u6210\u4ea4\u653e\u5927\u4e0b\u4ecd\u7dad\u6301\u5f37\u52e2\uff0c\u53cd\u6620\u8cc7\u91d1\u5c0d\u6676\u7247\u677f\u584a\u7684\u8208\u8da3\u672a\u6e1b\u3002",
+      "summary_en": "US stocks slipped a little today, with the NASDAQ down 0.4% and the S&P 500 down 0.2%. That fits the quiet, low-volume trading that's normal in the week between Christmas and New Year, when many big investors are away. No specific news headlines were provided today, so this small move looks like light year-end position adjustments rather than a reaction to any big event.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5c0f\u5e45\u56de\u843d\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.4%\uff0c\u6a19\u666e500\u6307\u6578\u5fae\u8dcc0.2%\uff0c\u8d70\u52e2\u7b26\u5408\u8056\u8a95\u81f3\u5143\u65e6\u671f\u9593\u4ea4\u6295\u6de1\u975c\u7684\u5b63\u7bc0\u6027\u7279\u5fb5\uff0c\u4e0d\u5c11\u5927\u578b\u6a5f\u69cb\u6295\u8cc7\u8005\u6b63\u503c\u5047\u671f\uff0c\u5e02\u5834\u6210\u4ea4\u504f\u4f4e\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u5177\u9ad4\u65b0\u805e\u982d\u689d\u63d0\u4f9b\uff0c\u9019\u6b21\u6eab\u548c\u8abf\u6574\u8f03\u4f3c\u662f\u5e74\u5e95\u8cc7\u91d1\u7684\u8f15\u5fae\u90e8\u7f72\u8abf\u6574\uff0c\u800c\u975e\u53d7\u91cd\u5927\u6d88\u606f\u89f8\u767c\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Signal Confirmation",
-      "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before buying, instead of acting on just one. Today LRCX had four signals lined up at once: a bullish MACD crossover, rising momentum, a price above its 20-day average, and a surge in trading volume. When several signals agree, the move is less likely to be random noise and more likely to reflect real buying by large investors.",
-      "explanation_zh": "\u8a0a\u865f\u78ba\u8a8d\u662f\u6307\u5728\u5165\u5e02\u524d\uff0c\u7b49\u5f85\u591a\u9805\u7368\u7acb\u6307\u6a19\u540c\u6642\u767c\u51fa\u4e00\u81f4\u8a0a\u865f\uff0c\u800c\u975e\u55ae\u6191\u4e00\u500b\u6307\u6a19\u4fbf\u4f5c\u6c7a\u5b9a\u3002\u4eca\u65e5LRCX\u540c\u6642\u51fa\u73fe\u56db\u5927\u8a0a\u865f\uff1aMACD\u9ec3\u91d1\u4ea4\u53c9\u3001\u52d5\u80fd\u67f1\u6301\u7e8c\u4e0a\u5347\u3001\u80a1\u50f9\u4f01\u7a6920\u65e5\u5747\u7dda\u4e4b\u4e0a\uff0c\u4ee5\u53ca\u6210\u4ea4\u91cf\u986f\u8457\u653e\u5927\u3002\u591a\u9805\u8a0a\u865f\u4e92\u76f8\u5370\u8b49\u6642\uff0c\u5347\u52e2\u5c6c\u96a8\u6a5f\u6ce2\u52d5\u7684\u6a5f\u6703\u8f03\u4f4e\uff0c\u66f4\u53ef\u80fd\u53cd\u6620\u6a5f\u69cb\u8cc7\u91d1\u771f\u6b63\u5165\u5834\u3002"
+      "term": "Multi-Signal Confirmation",
+      "explanation_en": "Multi-signal confirmation means only buying a stock when several separate indicators agree, such as momentum (MACD), strength (RSI), trend (price above its 20-day average) and a jump in trading volume. One signal alone can be random noise. When several line up together, it's more likely that big investors are actually buying. That's why we picked LRCX today even though the overall market was flat.",
+      "explanation_zh": "\u300c\u591a\u91cd\u8a0a\u865f\u78ba\u8a8d\u300d\u662f\u6307\u53ea\u6709\u7576\u591a\u9805\u7368\u7acb\u6307\u6a19\u540c\u6642\u767c\u51fa\u4e00\u81f4\u8a0a\u865f\u6642\u624d\u8cb7\u5165\u80a1\u7968\uff0c\u4f8b\u5982\u52d5\u80fd\u6307\u6a19\uff08MACD\uff09\u3001\u5f37\u5f31\u6307\u6a19\uff08RSI\uff09\u3001\u8da8\u52e2\uff08\u80a1\u50f9\u9ad8\u65bc20\u65e5\u5e73\u5747\u7dda\uff09\u4ee5\u53ca\u6210\u4ea4\u91cf\u6025\u589e\u3002\u55ae\u4e00\u8a0a\u865f\u53ef\u80fd\u53ea\u662f\u96a8\u6a5f\u6ce2\u52d5\uff0c\u4f46\u591a\u9805\u8a0a\u865f\u540c\u6642\u51fa\u73fe\uff0c\u8f03\u80fd\u53cd\u6620\u5927\u578b\u6a5f\u69cb\u6b63\u5728\u771f\u6b63\u5165\u5e02\u3002\u9019\u6b63\u662f\u6211\u5011\u5728\u5927\u5e02\u6301\u5e73\u4e4b\u969b\u4ecd\u9078\u64c7\u8cb7\u5165LRCX\u7684\u539f\u56e0\u3002"
     }
   }
 }
