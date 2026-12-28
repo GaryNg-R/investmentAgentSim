@@ -1,22 +1,22 @@
 {
   "date": "2026-12-28",
-  "briefing": "Markets were slightly lower today, with the NASDAQ down 0.9% and the S&P 500 down 0.5%. That is a neutral, low-conviction session rather than a real risk-off move. With $748 in cash and two open slots, we are making one moderate buy in Target, a large, steady stock, and skipping more speculative low-priced names. All eight existing positions stay as they are and remain protected by the automatic stop-loss and profit-target rules.",
+  "briefing": "Markets were slightly down today, with the NASDAQ off 0.7% and the S&P 500 off 0.3%. That is a neutral day, not a reason to pull back. Cash is above $500 and two slots are open, so I'm adding one medium-sized position in ANT, the only candidate with all four confirming signals, and keeping the rest of the cash for a clearer risk-on day. All eight current positions stay as they are and are left to their automatic stop-loss and profit-target exits.",
   "daily_lesson": {
-    "term": "Sector Rotation",
-    "explanation_en": "Sector rotation is when investors move money out of one part of the market and into another. Today tech and chip stocks weakened while retail and consumer stocks gained momentum. Watching where money flows helps you find strong stocks even when the overall market is flat or down.",
-    "explanation_zh": "板塊輪動是指資金由市場某一板塊流向另一板塊。今日科技及晶片股走弱，零售消費股則動力轉強。留意資金流向，即使大市橫行或回落，仍有機會找到強勢股份。"
+    "term": "Volume Confirmation",
+    "explanation_en": "Volume confirmation means checking whether a price move comes with heavier-than-usual trading. When a stock breaks higher on a volume surge, as ANT did today, it suggests large investors are buying and the move is more likely to last. A price rise on thin volume is easier to reverse.",
+    "explanation_zh": "成交量確認是指觀察股價變動時，是否同時伴隨高於平常的成交量。若股價在成交量急增下突破向上，例如今日的ANT，往往反映大型機構資金正在入市，升勢較有機會持續；相反，缺乏成交量支持的升幅則較容易逆轉。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted lower in a thin post-Christmas session, with the tech-heavy NASDAQ (-0.9%) underperforming the broader S&P 500 (-0.5%). Large semiconductor and growth names such as MU, AMD and TSLA traded below their 20-day averages, which pulled the index down, while retail and consumer names like TGT, TXRH and OLLI showed bullish momentum. No specific news headlines were provided for today, so this move is best read as year-end rotation and light holiday volume rather than a reaction to one event.",
-    "summary_zh": "聖誕假期後美股交投淡靜，市場整體輕微回落，以科技股為主的納指跌0.9%，表現遜於標普500的0.5%跌幅。美光、AMD及Tesla等大型半導體及增長股失守20天線，拖累指數；反觀Target、Texas Roadhouse及Ollie's等零售消費股則動力轉強。今日未有具體新聞頭條，走勢較似年結資金輪動加上假期成交疏落所致，而非受單一事件觸發。",
+    "summary_en": "US stocks drifted slightly lower today, with the NASDAQ down 0.7% and the S&P 500 down 0.3%. No news headlines came with today's data, so we can't tie the move to a specific event. The small size of the drop and the quiet holiday week point to light trading and some year-end profit-taking rather than a change in the market's direction.",
+    "summary_zh": "美股今日輕微回軟，納斯達克指數下跌0.7%，標普500指數則跌0.3%。由於今日數據未附帶相關新聞標題，暫時無法將走勢歸因於特定事件。跌幅有限，加上適逢年末假期交投淡靜，走勢較似是成交疏落下的年結獲利回吐，而非市場方向出現轉變。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "TGT",
+      "ticker": "ANT",
       "conviction": "medium",
-      "reasoning": "TGT shows a fresh MACD bullish crossover with a rising histogram, a healthy RSI of 59 with room to run, and price above its 20-day average, which makes it a steadier large-cap pick on a soft market day."
+      "reasoning": "ANT is the only candidate with all four signals the strategy asks for: a bullish MACD crossover, RSI at 61.4 (bullish but not overbought), price above its 20-day average, and a volume surge above 1.5x normal, which suggests real institutional buying."
     }
   ],
   "outcomes": {
