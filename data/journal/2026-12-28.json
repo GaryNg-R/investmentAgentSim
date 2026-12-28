@@ -1,22 +1,22 @@
 {
   "date": "2026-12-28",
-  "briefing": "The market drifted slightly lower today (NASDAQ -0.5%, S&P 500 -0.2%), which is neutral and not a sell-off. We keep all eight current positions and let the automatic stop-losses and profit targets do their job. We have $748 in cash and two open slots, so we put that cash into NVDA, the one candidate where every momentum signal lines up, and we're not forcing a second buy.",
+  "briefing": "Markets were slightly lower today, with the NASDAQ down 0.4% and the S&P 500 down 0.2%, so the overall direction is neutral. We have $748 in cash and two open slots, so we are adding one medium-conviction position in LRCX, a chip-equipment stock that meets all four buy signals without being overbought. All eight current holdings stay in place, and their automatic stop-losses and profit targets remain active.",
   "daily_lesson": {
-    "term": "Confirmation Signals",
-    "explanation_en": "Confirmation signals are several separate indicators that all point the same way, such as rising momentum, a price above its recent average, and heavier-than-usual trading volume. One signal alone can be random noise, but when several agree it is more likely that real buyers are behind the move. That is why we bought NVDA today even though the overall market was flat.",
-    "explanation_zh": "確認訊號是指多項獨立指標同時指向同一方向，例如動能轉強、股價企穩於近期均線之上，以及成交量明顯放大。單一訊號或只是市場雜音，但多項指標互相印證時，代表背後較可能有真實資金推動。這正是今日大市橫行之際，我們仍選擇買入NVDA的原因。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means waiting for several separate indicators to agree before buying, instead of acting on just one. Today LRCX had four signals lined up at once: a bullish MACD crossover, rising momentum, a price above its 20-day average, and a surge in trading volume. When several signals agree, the move is less likely to be random noise and more likely to reflect real buying by large investors.",
+    "explanation_zh": "訊號確認是指在入市前，等待多項獨立指標同時發出一致訊號，而非單憑一個指標便作決定。今日LRCX同時出現四大訊號：MACD黃金交叉、動能柱持續上升、股價企穩20日均線之上，以及成交量顯著放大。多項訊號互相印證時，升勢屬隨機波動的機會較低，更可能反映機構資金真正入場。"
   },
   "market_education": {
-    "summary_en": "Stocks slipped slightly in thin holiday-week trading, with the NASDAQ down 0.5% and the S&P 500 down 0.2%. Moves this small during the last week of December often come from low trading volume and year-end portfolio rebalancing, not from new economic news. No news headlines were provided today, so we can't link the move to a specific event, and the market reads as neutral, not risk-off.",
-    "summary_zh": "美股於假期周交投淡靜下輕微回軟，納指跌0.5%，標普500指數跌0.2%。每逢十二月最後一周，成交量偏低，加上機構年結調倉，指數出現小幅波動實屬常見，未必反映基本面變化。由於今日未有相關新聞頭條可供引用，難以歸因於特定事件，整體市況仍屬中性，並未轉向避險。",
+    "summary_en": "US stocks drifted slightly lower in light trading during the holiday week between Christmas and New Year, with the NASDAQ down 0.4% and the S&P 500 down 0.2%. No specific news headlines were provided today, so the move looks like normal year-end consolidation rather than a reaction to a particular event. Even so, semiconductor names such as LRCX, ASML and GFS kept strong momentum on above-average volume, which suggests buyers are still interested in chip stocks.",
+    "summary_zh": "美股於聖誕至新年假期週交投淡靜，納指微跌0.4%，標普500指數輕微下滑0.2%。今日未有特定新聞催化，走勢較似年末的正常整固，而非對個別消息的反應。然而，LRCX、ASML及GFS等半導體股在成交放大下仍維持強勢，反映資金對晶片板塊的興趣未減。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "LRCX",
       "conviction": "medium",
-      "reasoning": "NVDA is the only candidate showing all four confirmation signals (RSI 62 in the bullish zone, a MACD crossover with a rising histogram, price above its 20-day average, and a volume surge), which points to institutional buying even on a soft day."
+      "reasoning": "LRCX shows all four confirmation signals (MACD crossover, rising histogram, price above SMA-20, volume surge), and its RSI of 59.2 leaves more room to run than the other top candidates, which sit near 68-70."
     }
   ],
   "outcomes": {
