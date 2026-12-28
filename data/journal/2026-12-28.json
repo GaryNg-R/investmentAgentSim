@@ -1,28 +1,22 @@
 {
   "date": "2026-12-28",
-  "briefing": "Stocks rose broadly today, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, a mild risk-on tone in the quiet post-holiday week. The portfolio is up 62.9% overall, has two open slots and holds just over $500 in cash. We are using that cash on NVDA, a high-scoring and well-established leader, with MGNI as a backup if money is left over. No current holdings are being sold, so the automatic profit targets and stop-losses stay in charge of exits.",
+  "briefing": "Stocks dipped modestly today, with the NASDAQ down 0.9% and the S&P 500 down 0.5%. That is a mild, neutral pullback, not a sell-off. We are keeping all eight current positions and letting the automatic profit targets and stop-losses do their job. We are putting the spare cash into Kohl's (KSS), which passes all four entry checks: momentum (RSI), trend direction (MACD), price above its 20-day average, and heavy trading volume. We passed on SOXS because it is a leveraged fund that bets against chip stocks, and on ONDS because it is close to overbought.",
   "daily_lesson": {
-    "term": "Risk-On",
-    "explanation_en": "'Risk-on' describes a day when investors feel confident and buy riskier assets like growth stocks, which pushes the major indexes up together. Today both the S&P 500 and the NASDAQ rose, so the agent used its spare cash to buy instead of holding it. On risk-on days, buying stocks that already show strong trends gives the best chance of riding the momentum.",
-    "explanation_zh": "「風險偏好」（Risk-On）指投資者信心充足、願意買入成長股等較高風險資產，令各大指數同步走高的市況。今日標普500與納指齊升，因此系統動用閒置現金入市，而非繼續持有現金。在風險偏好的日子，選擇本身趨勢已轉強的股票，最有機會順勢獲利。"
+    "term": "Signal Confirmation",
+    "explanation_en": "Signal confirmation means buying only when several separate indicators agree, rather than acting on one alone. For example, momentum (RSI), trend direction (MACD), price above its average, and heavy trading volume can all point the same way. When they line up, as they did for KSS today, it is less likely the price jump is random noise and more likely that big investors are actually buying.",
+    "explanation_zh": "訊號確認是指要等多個不同指標同時發出相同訊號才入市，而不是單憑一個指標就行動。例如動能（RSI）、趨勢方向（MACD）、股價企穩均線之上，以及成交量明顯放大，四者方向一致。當這些訊號同時出現，就好像今日的KSS，升勢就較少機會只是隨機波動，而更可能反映大型機構正在真金白銀入貨。"
   },
   "market_education": {
-    "summary_en": "US stocks rose modestly today, with the S&P 500 up 0.7% and the NASDAQ up 0.6%, as buyers stayed active through the year-end holiday week. No news headlines were included in today's data, so we cannot point to a specific cause. Trading volume is usually light in the last week of December, and the steady upward drift fits the usual 'Santa Claus rally' pattern of year-end portfolio repositioning.",
-    "summary_zh": "美股今日溫和走高，標普500指數上漲0.7%，納斯達克指數上升0.6%，年末假期週買盤延續。由於今日資料未附新聞標題，暫無法歸因於特定消息。十二月最後一週向來成交清淡，指數穩步上揚，與典型的「聖誕老人行情」及年底資金調倉格局相符。",
+    "summary_en": "US stocks eased in thin holiday trading, with the tech-heavy NASDAQ falling 0.9% and the S&P 500 slipping 0.5%. Large tech names such as TSLA, MU and AMD dropped below their 20-day averages. Meanwhile, retail and consumer names like KSS, OLLI, DLTR and ANF showed strong momentum, which suggests money is moving between sectors rather than leaving the market. No specific news headlines were provided for today, so this summary is based only on price and volume data.",
+    "summary_zh": "美股在假期淡靜成交中輕微回落，以科技股為主的納指跌0.9%，標普500指數跌0.5%。TSLA、MU、AMD等大型科技股跌穿20日均線，走勢轉弱；反觀KSS、OLLI、DLTR、ANF等零售消費股動能強勁，反映資金在板塊之間輪動，並非全面撤離市場。由於今日未有提供具體新聞標題，以上分析只根據價格及成交量數據。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "NVDA",
+      "ticker": "KSS",
       "conviction": "medium",
-      "reasoning": "NVDA is a large, liquid leader with a 95 score: its MACD trend indicator just turned up and is strengthening, its RSI of 66.7 is strong but not overbought, and its price is above the 20-day average, which makes it a good use of the $648 cash on a risk-on day."
-    },
-    {
-      "action": "BUY",
-      "ticker": "MGNI",
-      "conviction": "low",
-      "reasoning": "If cash remains after NVDA, MGNI is a backup pick with the same bullish trend signals and a moderate RSI of 61.2, though it has no volume surge to confirm big-buyer interest."
+      "reasoning": "KSS shows all four confirmation signals together: RSI at 64.5 (bullish but not overbought), a bullish MACD crossover with a rising histogram, price above its 20-day average, and a volume surge, so it suits the spare $748 and one of the two open slots."
     }
   ],
   "outcomes": {
