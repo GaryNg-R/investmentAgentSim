@@ -1,22 +1,22 @@
 {
   "date": "2026-12-28",
-  "briefing": "Markets slipped a little today: NASDAQ fell 0.5% and the S&P 500 fell 0.3%. That's a neutral session, not a sell-off. Our portfolio is up 63.9% overall, and we're keeping all 8 positions so the automatic profit targets and stop-losses can do their job. We have $748 in cash and 2 open slots, so we're opening one medium-size position in BOOT, a top-scoring retailer whose technical signals all point up. We're not using leverage and we're not filling the second slot on a flat day.",
+  "briefing": "The market drifted slightly lower today (NASDAQ -0.5%, S&P 500 -0.2%), which is neutral and not a sell-off. We keep all eight current positions and let the automatic stop-losses and profit targets do their job. We have $748 in cash and two open slots, so we put that cash into NVDA, the one candidate where every momentum signal lines up, and we're not forcing a second buy.",
   "daily_lesson": {
-    "term": "Neutral Market",
-    "explanation_en": "A neutral market is a day or period when stock indexes move only a little in either direction, here less than 1%. It doesn't call for panic selling or aggressive buying. The sensible approach is to hold your good positions and add new ones selectively, only where several signals agree.",
-    "explanation_zh": "「中性市況」指大市指數升跌幅度輕微、方向未明的交易日或時段，例如今日指數變動不足1%。這種市況既無需恐慌拋售，亦不宜進取追入。較穩妥的做法是繼續持有優質倉位，並只在多項技術指標同時確認時，才選擇性地建立新倉。"
+    "term": "Confirmation Signals",
+    "explanation_en": "Confirmation signals are several separate indicators that all point the same way, such as rising momentum, a price above its recent average, and heavier-than-usual trading volume. One signal alone can be random noise, but when several agree it is more likely that real buyers are behind the move. That is why we bought NVDA today even though the overall market was flat.",
+    "explanation_zh": "確認訊號是指多項獨立指標同時指向同一方向，例如動能轉強、股價企穩於近期均線之上，以及成交量明顯放大。單一訊號或只是市場雜音，但多項指標互相印證時，代表背後較可能有真實資金推動。這正是今日大市橫行之際，我們仍選擇買入NVDA的原因。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted slightly lower: the NASDAQ fell 0.5% and the S&P 500 fell 0.3% in the quiet trading week between Christmas and New Year, when many big investors are away and volume is thin. No news headlines were provided today, so we can't point to one specific cause. Moves this small in a light-volume holiday week are usually normal position adjustments and year-end tax-loss selling, not a change in the market's direction. Under the surface, many retail and consumer stocks such as BOOT, ANF, DLTR and OLLI still show strong upward momentum, which suggests investors are moving money between sectors rather than pulling out of stocks.",
-    "summary_zh": "美股今日小幅回落，納指跌0.5%，標普500指數跌0.3%。適逢聖誕至新年假期週，不少機構投資者休假，成交清淡。由於今日未有相關新聞標題，暫時無法歸因於單一事件。假期淡市中出現如此輕微的波動，多屬年底倉位調整及節稅沽售，並不代表大市方向改變。值得留意的是，BOOT、ANF、DLTR、OLLI等零售及消費股的技術動能依然強勁，反映資金只是在板塊之間輪動，而非全面撤離股市。",
+    "summary_en": "Stocks slipped slightly in thin holiday-week trading, with the NASDAQ down 0.5% and the S&P 500 down 0.2%. Moves this small during the last week of December often come from low trading volume and year-end portfolio rebalancing, not from new economic news. No news headlines were provided today, so we can't link the move to a specific event, and the market reads as neutral, not risk-off.",
+    "summary_zh": "美股於假期周交投淡靜下輕微回軟，納指跌0.5%，標普500指數跌0.2%。每逢十二月最後一周，成交量偏低，加上機構年結調倉，指數出現小幅波動實屬常見，未必反映基本面變化。由於今日未有相關新聞頭條可供引用，難以歸因於特定事件，整體市況仍屬中性，並未轉向避險。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "BOOT",
+      "ticker": "NVDA",
       "conviction": "medium",
-      "reasoning": "BOOT scores 95 on our screen. Its RSI of 56.9 is bullish without being overbought, its MACD crossover is gaining strength and its price is above the 20-day average, so it's a sensible use of the $748 in idle cash for one of our 2 open slots."
+      "reasoning": "NVDA is the only candidate showing all four confirmation signals (RSI 62 in the bullish zone, a MACD crossover with a rising histogram, price above its 20-day average, and a volume surge), which points to institutional buying even on a soft day."
     }
   ],
   "outcomes": {
