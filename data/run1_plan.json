@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-28T17:00:42.637596+00:00",
+  "saved_at": "2026-12-28T18:00:57.728642+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "ANT",
+        "ticker": "BOOT",
         "conviction": "medium",
-        "reasoning": "ANT is the only candidate with all four signals the strategy asks for: a bullish MACD crossover, RSI at 61.4 (bullish but not overbought), price above its 20-day average, and a volume surge above 1.5x normal, which suggests real institutional buying."
+        "reasoning": "BOOT scores 95 with a bullish MACD crossover, a rising histogram, price above its 20-day average and an RSI of 56.6 that leaves room to rise; it also fills an open slot without adding to the restaurant exposure we already hold through EAT."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Markets were slightly down today, with the NASDAQ off 0.7% and the S&P 500 off 0.3%. That is a neutral day, not a reason to pull back. Cash is above $500 and two slots are open, so I'm adding one medium-sized position in ANT, the only candidate with all four confirming signals, and keeping the rest of the cash for a clearer risk-on day. All eight current positions stay as they are and are left to their automatic stop-loss and profit-target exits.",
+    "briefing": "Markets slipped a little today, with the NASDAQ down 0.8% and the S&P 500 down 0.4%, which counts as a neutral session rather than a selloff. The portfolio is up 63.9% overall, and all eight current positions stay in place so the automatic stop-loss and profit-target rules can manage them. With about $748 in cash and two open slots, we are making one measured, medium-conviction buy in Boot Barn (BOOT) and keeping the last slot open for a stronger market day.",
     "market_education": {
-      "summary_en": "US stocks drifted slightly lower today, with the NASDAQ down 0.7% and the S&P 500 down 0.3%. No news headlines came with today's data, so we can't tie the move to a specific event. The small size of the drop and the quiet holiday week point to light trading and some year-end profit-taking rather than a change in the market's direction.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u8f15\u5fae\u56de\u8edf\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.7%\uff0c\u6a19\u666e500\u6307\u6578\u5247\u8dcc0.3%\u3002\u7531\u65bc\u4eca\u65e5\u6578\u64da\u672a\u9644\u5e36\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u66ab\u6642\u7121\u6cd5\u5c07\u8d70\u52e2\u6b78\u56e0\u65bc\u7279\u5b9a\u4e8b\u4ef6\u3002\u8dcc\u5e45\u6709\u9650\uff0c\u52a0\u4e0a\u9069\u9022\u5e74\u672b\u5047\u671f\u4ea4\u6295\u6de1\u975c\uff0c\u8d70\u52e2\u8f03\u4f3c\u662f\u6210\u4ea4\u758f\u843d\u4e0b\u7684\u5e74\u7d50\u7372\u5229\u56de\u5410\uff0c\u800c\u975e\u5e02\u5834\u65b9\u5411\u51fa\u73fe\u8f49\u8b8a\u3002",
+      "summary_en": "US stocks eased modestly today, with the NASDAQ down 0.8% and the S&P 500 down 0.4%, a typical light pullback in the thin trading of the year-end holiday week. Technology names led the decline, while several consumer and retail stocks kept their upward trends, which suggests investors were shifting between sectors rather than selling everything. No headlines were provided for today, so this summary relies only on index moves and the technical signals across our candidate list.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5c0f\u5e45\u56de\u8edf\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.8%\uff0c\u6a19\u666e500\u6307\u6578\u56de\u843d0.4%\uff0c\u5c6c\u65bc\u5e74\u5e95\u5047\u671f\u6de1\u975c\u6210\u4ea4\u4e0b\u7684\u6eab\u548c\u8abf\u6574\u3002\u79d1\u6280\u80a1\u9818\u8dcc\uff0c\u4f46\u591a\u96bb\u6d88\u8cbb\u53ca\u96f6\u552e\u80a1\u4ecd\u7dad\u6301\u5347\u52e2\uff0c\u53cd\u6620\u8cc7\u91d1\u53ea\u662f\u5728\u677f\u584a\u4e4b\u9593\u8f2a\u52d5\uff0c\u800c\u975e\u5168\u9762\u64a4\u96e2\u5e02\u5834\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u76f8\u95dc\u65b0\u805e\u8cc7\u6599\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u6307\u6578\u8d70\u52e2\u53ca\u5019\u9078\u80a1\u4efd\u7684\u6280\u8853\u8a0a\u865f\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Volume Confirmation",
-      "explanation_en": "Volume confirmation means checking whether a price move comes with heavier-than-usual trading. When a stock breaks higher on a volume surge, as ANT did today, it suggests large investors are buying and the move is more likely to last. A price rise on thin volume is easier to reverse.",
-      "explanation_zh": "\u6210\u4ea4\u91cf\u78ba\u8a8d\u662f\u6307\u89c0\u5bdf\u80a1\u50f9\u8b8a\u52d5\u6642\uff0c\u662f\u5426\u540c\u6642\u4f34\u96a8\u9ad8\u65bc\u5e73\u5e38\u7684\u6210\u4ea4\u91cf\u3002\u82e5\u80a1\u50f9\u5728\u6210\u4ea4\u91cf\u6025\u589e\u4e0b\u7a81\u7834\u5411\u4e0a\uff0c\u4f8b\u5982\u4eca\u65e5\u7684ANT\uff0c\u5f80\u5f80\u53cd\u6620\u5927\u578b\u6a5f\u69cb\u8cc7\u91d1\u6b63\u5728\u5165\u5e02\uff0c\u5347\u52e2\u8f03\u6709\u6a5f\u6703\u6301\u7e8c\uff1b\u76f8\u53cd\uff0c\u7f3a\u4e4f\u6210\u4ea4\u91cf\u652f\u6301\u7684\u5347\u5e45\u5247\u8f03\u5bb9\u6613\u9006\u8f49\u3002"
+      "term": "MACD Crossover",
+      "explanation_en": "MACD is a momentum indicator that compares a stock's short-term and longer-term price averages. When the MACD line crosses above its signal line, momentum is turning upward, and traders often treat this as a buy signal, especially when the price is also above its 20-day average. Today's buy of BOOT was based on exactly this kind of crossover, together with a healthy RSI reading.",
+      "explanation_zh": "MACD\uff08\u79fb\u52d5\u5e73\u5747\u532f\u805a\u80cc\u99b3\u6307\u6a19\uff09\u662f\u4e00\u7a2e\u52d5\u80fd\u6307\u6a19\uff0c\u900f\u904e\u6bd4\u8f03\u80a1\u50f9\u7684\u77ed\u671f\u8207\u9577\u671f\u79fb\u52d5\u5e73\u5747\u7dda\u4f86\u5224\u65b7\u8d70\u52e2\u5f37\u5f31\u3002\u7576MACD\u7dda\u5411\u4e0a\u7a7f\u8d8a\u8a0a\u865f\u7dda\uff0c\u5373\u4ee3\u8868\u52d5\u80fd\u8f49\u5f37\uff0c\u4ea4\u6613\u8005\u901a\u5e38\u8996\u4e4b\u70ba\u8cb7\u5165\u8a0a\u865f\uff0c\u82e5\u80a1\u50f9\u540c\u6642\u4f01\u7a69\u65bc20\u65e5\u5e73\u5747\u7dda\u4e4b\u4e0a\uff0c\u8a0a\u865f\u5c31\u66f4\u53ef\u9760\u3002\u4eca\u65e5\u8cb7\u5165BOOT\uff0c\u6b63\u662f\u57fa\u65bc\u9019\u985e\u9ec3\u91d1\u4ea4\u53c9\u8a0a\u865f\uff0c\u52a0\u4e0aRSI\u8655\u65bc\u5065\u5eb7\u6c34\u5e73\u3002"
     }
   }
 }

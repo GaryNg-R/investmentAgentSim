@@ -1,22 +1,22 @@
 {
   "date": "2026-12-28",
-  "briefing": "Markets were slightly down today, with the NASDAQ off 0.7% and the S&P 500 off 0.3%. That is a neutral day, not a reason to pull back. Cash is above $500 and two slots are open, so I'm adding one medium-sized position in ANT, the only candidate with all four confirming signals, and keeping the rest of the cash for a clearer risk-on day. All eight current positions stay as they are and are left to their automatic stop-loss and profit-target exits.",
+  "briefing": "Markets slipped a little today, with the NASDAQ down 0.8% and the S&P 500 down 0.4%, which counts as a neutral session rather than a selloff. The portfolio is up 63.9% overall, and all eight current positions stay in place so the automatic stop-loss and profit-target rules can manage them. With about $748 in cash and two open slots, we are making one measured, medium-conviction buy in Boot Barn (BOOT) and keeping the last slot open for a stronger market day.",
   "daily_lesson": {
-    "term": "Volume Confirmation",
-    "explanation_en": "Volume confirmation means checking whether a price move comes with heavier-than-usual trading. When a stock breaks higher on a volume surge, as ANT did today, it suggests large investors are buying and the move is more likely to last. A price rise on thin volume is easier to reverse.",
-    "explanation_zh": "成交量確認是指觀察股價變動時，是否同時伴隨高於平常的成交量。若股價在成交量急增下突破向上，例如今日的ANT，往往反映大型機構資金正在入市，升勢較有機會持續；相反，缺乏成交量支持的升幅則較容易逆轉。"
+    "term": "MACD Crossover",
+    "explanation_en": "MACD is a momentum indicator that compares a stock's short-term and longer-term price averages. When the MACD line crosses above its signal line, momentum is turning upward, and traders often treat this as a buy signal, especially when the price is also above its 20-day average. Today's buy of BOOT was based on exactly this kind of crossover, together with a healthy RSI reading.",
+    "explanation_zh": "MACD（移動平均匯聚背馳指標）是一種動能指標，透過比較股價的短期與長期移動平均線來判斷走勢強弱。當MACD線向上穿越訊號線，即代表動能轉強，交易者通常視之為買入訊號，若股價同時企穩於20日平均線之上，訊號就更可靠。今日買入BOOT，正是基於這類黃金交叉訊號，加上RSI處於健康水平。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted slightly lower today, with the NASDAQ down 0.7% and the S&P 500 down 0.3%. No news headlines came with today's data, so we can't tie the move to a specific event. The small size of the drop and the quiet holiday week point to light trading and some year-end profit-taking rather than a change in the market's direction.",
-    "summary_zh": "美股今日輕微回軟，納斯達克指數下跌0.7%，標普500指數則跌0.3%。由於今日數據未附帶相關新聞標題，暫時無法將走勢歸因於特定事件。跌幅有限，加上適逢年末假期交投淡靜，走勢較似是成交疏落下的年結獲利回吐，而非市場方向出現轉變。",
+    "summary_en": "US stocks eased modestly today, with the NASDAQ down 0.8% and the S&P 500 down 0.4%, a typical light pullback in the thin trading of the year-end holiday week. Technology names led the decline, while several consumer and retail stocks kept their upward trends, which suggests investors were shifting between sectors rather than selling everything. No headlines were provided for today, so this summary relies only on index moves and the technical signals across our candidate list.",
+    "summary_zh": "美股今日小幅回軟，納斯達克指數下跌0.8%，標普500指數回落0.4%，屬於年底假期淡靜成交下的溫和調整。科技股領跌，但多隻消費及零售股仍維持升勢，反映資金只是在板塊之間輪動，而非全面撤離市場。由於今日未有相關新聞資料，以上分析僅根據指數走勢及候選股份的技術訊號。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "ANT",
+      "ticker": "BOOT",
       "conviction": "medium",
-      "reasoning": "ANT is the only candidate with all four signals the strategy asks for: a bullish MACD crossover, RSI at 61.4 (bullish but not overbought), price above its 20-day average, and a volume surge above 1.5x normal, which suggests real institutional buying."
+      "reasoning": "BOOT scores 95 with a bullish MACD crossover, a rising histogram, price above its 20-day average and an RSI of 56.6 that leaves room to rise; it also fills an open slot without adding to the restaurant exposure we already hold through EAT."
     }
   ],
   "outcomes": {
