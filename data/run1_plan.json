@@ -1,26 +1,26 @@
 {
-  "saved_at": "2026-12-28T15:00:45.028918+00:00",
+  "saved_at": "2026-12-28T16:00:45.323849+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [
       {
         "action": "BUY",
-        "ticker": "KSS",
+        "ticker": "TGT",
         "conviction": "medium",
-        "reasoning": "KSS shows all four confirmation signals together: RSI at 64.5 (bullish but not overbought), a bullish MACD crossover with a rising histogram, price above its 20-day average, and a volume surge, so it suits the spare $748 and one of the two open slots."
+        "reasoning": "TGT shows a fresh MACD bullish crossover with a rising histogram, a healthy RSI of 59 with room to run, and price above its 20-day average, which makes it a steadier large-cap pick on a soft market day."
       }
     ],
     "skip_new_buys": false,
-    "briefing": "Stocks dipped modestly today, with the NASDAQ down 0.9% and the S&P 500 down 0.5%. That is a mild, neutral pullback, not a sell-off. We are keeping all eight current positions and letting the automatic profit targets and stop-losses do their job. We are putting the spare cash into Kohl's (KSS), which passes all four entry checks: momentum (RSI), trend direction (MACD), price above its 20-day average, and heavy trading volume. We passed on SOXS because it is a leveraged fund that bets against chip stocks, and on ONDS because it is close to overbought.",
+    "briefing": "Markets were slightly lower today, with the NASDAQ down 0.9% and the S&P 500 down 0.5%. That is a neutral, low-conviction session rather than a real risk-off move. With $748 in cash and two open slots, we are making one moderate buy in Target, a large, steady stock, and skipping more speculative low-priced names. All eight existing positions stay as they are and remain protected by the automatic stop-loss and profit-target rules.",
     "market_education": {
-      "summary_en": "US stocks eased in thin holiday trading, with the tech-heavy NASDAQ falling 0.9% and the S&P 500 slipping 0.5%. Large tech names such as TSLA, MU and AMD dropped below their 20-day averages. Meanwhile, retail and consumer names like KSS, OLLI, DLTR and ANF showed strong momentum, which suggests money is moving between sectors rather than leaving the market. No specific news headlines were provided for today, so this summary is based only on price and volume data.",
-      "summary_zh": "\u7f8e\u80a1\u5728\u5047\u671f\u6de1\u975c\u6210\u4ea4\u4e2d\u8f15\u5fae\u56de\u843d\uff0c\u4ee5\u79d1\u6280\u80a1\u70ba\u4e3b\u7684\u7d0d\u6307\u8dcc0.9%\uff0c\u6a19\u666e500\u6307\u6578\u8dcc0.5%\u3002TSLA\u3001MU\u3001AMD\u7b49\u5927\u578b\u79d1\u6280\u80a1\u8dcc\u7a7f20\u65e5\u5747\u7dda\uff0c\u8d70\u52e2\u8f49\u5f31\uff1b\u53cd\u89c0KSS\u3001OLLI\u3001DLTR\u3001ANF\u7b49\u96f6\u552e\u6d88\u8cbb\u80a1\u52d5\u80fd\u5f37\u52c1\uff0c\u53cd\u6620\u8cc7\u91d1\u5728\u677f\u584a\u4e4b\u9593\u8f2a\u52d5\uff0c\u4e26\u975e\u5168\u9762\u64a4\u96e2\u5e02\u5834\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u5177\u9ad4\u65b0\u805e\u6a19\u984c\uff0c\u4ee5\u4e0a\u5206\u6790\u53ea\u6839\u64da\u50f9\u683c\u53ca\u6210\u4ea4\u91cf\u6578\u64da\u3002",
+      "summary_en": "US stocks drifted lower in a thin post-Christmas session, with the tech-heavy NASDAQ (-0.9%) underperforming the broader S&P 500 (-0.5%). Large semiconductor and growth names such as MU, AMD and TSLA traded below their 20-day averages, which pulled the index down, while retail and consumer names like TGT, TXRH and OLLI showed bullish momentum. No specific news headlines were provided for today, so this move is best read as year-end rotation and light holiday volume rather than a reaction to one event.",
+      "summary_zh": "\u8056\u8a95\u5047\u671f\u5f8c\u7f8e\u80a1\u4ea4\u6295\u6de1\u975c\uff0c\u5e02\u5834\u6574\u9ad4\u8f15\u5fae\u56de\u843d\uff0c\u4ee5\u79d1\u6280\u80a1\u70ba\u4e3b\u7684\u7d0d\u6307\u8dcc0.9%\uff0c\u8868\u73fe\u905c\u65bc\u6a19\u666e500\u76840.5%\u8dcc\u5e45\u3002\u7f8e\u5149\u3001AMD\u53caTesla\u7b49\u5927\u578b\u534a\u5c0e\u9ad4\u53ca\u589e\u9577\u80a1\u5931\u5b8820\u5929\u7dda\uff0c\u62d6\u7d2f\u6307\u6578\uff1b\u53cd\u89c0Target\u3001Texas Roadhouse\u53caOllie's\u7b49\u96f6\u552e\u6d88\u8cbb\u80a1\u5247\u52d5\u529b\u8f49\u5f37\u3002\u4eca\u65e5\u672a\u6709\u5177\u9ad4\u65b0\u805e\u982d\u689d\uff0c\u8d70\u52e2\u8f03\u4f3c\u5e74\u7d50\u8cc7\u91d1\u8f2a\u52d5\u52a0\u4e0a\u5047\u671f\u6210\u4ea4\u758f\u843d\u6240\u81f4\uff0c\u800c\u975e\u53d7\u55ae\u4e00\u4e8b\u4ef6\u89f8\u767c\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Signal Confirmation",
-      "explanation_en": "Signal confirmation means buying only when several separate indicators agree, rather than acting on one alone. For example, momentum (RSI), trend direction (MACD), price above its average, and heavy trading volume can all point the same way. When they line up, as they did for KSS today, it is less likely the price jump is random noise and more likely that big investors are actually buying.",
-      "explanation_zh": "\u8a0a\u865f\u78ba\u8a8d\u662f\u6307\u8981\u7b49\u591a\u500b\u4e0d\u540c\u6307\u6a19\u540c\u6642\u767c\u51fa\u76f8\u540c\u8a0a\u865f\u624d\u5165\u5e02\uff0c\u800c\u4e0d\u662f\u55ae\u6191\u4e00\u500b\u6307\u6a19\u5c31\u884c\u52d5\u3002\u4f8b\u5982\u52d5\u80fd\uff08RSI\uff09\u3001\u8da8\u52e2\u65b9\u5411\uff08MACD\uff09\u3001\u80a1\u50f9\u4f01\u7a69\u5747\u7dda\u4e4b\u4e0a\uff0c\u4ee5\u53ca\u6210\u4ea4\u91cf\u660e\u986f\u653e\u5927\uff0c\u56db\u8005\u65b9\u5411\u4e00\u81f4\u3002\u7576\u9019\u4e9b\u8a0a\u865f\u540c\u6642\u51fa\u73fe\uff0c\u5c31\u597d\u50cf\u4eca\u65e5\u7684KSS\uff0c\u5347\u52e2\u5c31\u8f03\u5c11\u6a5f\u6703\u53ea\u662f\u96a8\u6a5f\u6ce2\u52d5\uff0c\u800c\u66f4\u53ef\u80fd\u53cd\u6620\u5927\u578b\u6a5f\u69cb\u6b63\u5728\u771f\u91d1\u767d\u9280\u5165\u8ca8\u3002"
+      "term": "Sector Rotation",
+      "explanation_en": "Sector rotation is when investors move money out of one part of the market and into another. Today tech and chip stocks weakened while retail and consumer stocks gained momentum. Watching where money flows helps you find strong stocks even when the overall market is flat or down.",
+      "explanation_zh": "\u677f\u584a\u8f2a\u52d5\u662f\u6307\u8cc7\u91d1\u7531\u5e02\u5834\u67d0\u4e00\u677f\u584a\u6d41\u5411\u53e6\u4e00\u677f\u584a\u3002\u4eca\u65e5\u79d1\u6280\u53ca\u6676\u7247\u80a1\u8d70\u5f31\uff0c\u96f6\u552e\u6d88\u8cbb\u80a1\u5247\u52d5\u529b\u8f49\u5f37\u3002\u7559\u610f\u8cc7\u91d1\u6d41\u5411\uff0c\u5373\u4f7f\u5927\u5e02\u6a6b\u884c\u6216\u56de\u843d\uff0c\u4ecd\u6709\u6a5f\u6703\u627e\u5230\u5f37\u52e2\u80a1\u4efd\u3002"
     }
   }
 }

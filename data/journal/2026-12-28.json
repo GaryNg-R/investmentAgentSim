@@ -1,22 +1,22 @@
 {
   "date": "2026-12-28",
-  "briefing": "Stocks dipped modestly today, with the NASDAQ down 0.9% and the S&P 500 down 0.5%. That is a mild, neutral pullback, not a sell-off. We are keeping all eight current positions and letting the automatic profit targets and stop-losses do their job. We are putting the spare cash into Kohl's (KSS), which passes all four entry checks: momentum (RSI), trend direction (MACD), price above its 20-day average, and heavy trading volume. We passed on SOXS because it is a leveraged fund that bets against chip stocks, and on ONDS because it is close to overbought.",
+  "briefing": "Markets were slightly lower today, with the NASDAQ down 0.9% and the S&P 500 down 0.5%. That is a neutral, low-conviction session rather than a real risk-off move. With $748 in cash and two open slots, we are making one moderate buy in Target, a large, steady stock, and skipping more speculative low-priced names. All eight existing positions stay as they are and remain protected by the automatic stop-loss and profit-target rules.",
   "daily_lesson": {
-    "term": "Signal Confirmation",
-    "explanation_en": "Signal confirmation means buying only when several separate indicators agree, rather than acting on one alone. For example, momentum (RSI), trend direction (MACD), price above its average, and heavy trading volume can all point the same way. When they line up, as they did for KSS today, it is less likely the price jump is random noise and more likely that big investors are actually buying.",
-    "explanation_zh": "訊號確認是指要等多個不同指標同時發出相同訊號才入市，而不是單憑一個指標就行動。例如動能（RSI）、趨勢方向（MACD）、股價企穩均線之上，以及成交量明顯放大，四者方向一致。當這些訊號同時出現，就好像今日的KSS，升勢就較少機會只是隨機波動，而更可能反映大型機構正在真金白銀入貨。"
+    "term": "Sector Rotation",
+    "explanation_en": "Sector rotation is when investors move money out of one part of the market and into another. Today tech and chip stocks weakened while retail and consumer stocks gained momentum. Watching where money flows helps you find strong stocks even when the overall market is flat or down.",
+    "explanation_zh": "板塊輪動是指資金由市場某一板塊流向另一板塊。今日科技及晶片股走弱，零售消費股則動力轉強。留意資金流向，即使大市橫行或回落，仍有機會找到強勢股份。"
   },
   "market_education": {
-    "summary_en": "US stocks eased in thin holiday trading, with the tech-heavy NASDAQ falling 0.9% and the S&P 500 slipping 0.5%. Large tech names such as TSLA, MU and AMD dropped below their 20-day averages. Meanwhile, retail and consumer names like KSS, OLLI, DLTR and ANF showed strong momentum, which suggests money is moving between sectors rather than leaving the market. No specific news headlines were provided for today, so this summary is based only on price and volume data.",
-    "summary_zh": "美股在假期淡靜成交中輕微回落，以科技股為主的納指跌0.9%，標普500指數跌0.5%。TSLA、MU、AMD等大型科技股跌穿20日均線，走勢轉弱；反觀KSS、OLLI、DLTR、ANF等零售消費股動能強勁，反映資金在板塊之間輪動，並非全面撤離市場。由於今日未有提供具體新聞標題，以上分析只根據價格及成交量數據。",
+    "summary_en": "US stocks drifted lower in a thin post-Christmas session, with the tech-heavy NASDAQ (-0.9%) underperforming the broader S&P 500 (-0.5%). Large semiconductor and growth names such as MU, AMD and TSLA traded below their 20-day averages, which pulled the index down, while retail and consumer names like TGT, TXRH and OLLI showed bullish momentum. No specific news headlines were provided for today, so this move is best read as year-end rotation and light holiday volume rather than a reaction to one event.",
+    "summary_zh": "聖誕假期後美股交投淡靜，市場整體輕微回落，以科技股為主的納指跌0.9%，表現遜於標普500的0.5%跌幅。美光、AMD及Tesla等大型半導體及增長股失守20天線，拖累指數；反觀Target、Texas Roadhouse及Ollie's等零售消費股則動力轉強。今日未有具體新聞頭條，走勢較似年結資金輪動加上假期成交疏落所致，而非受單一事件觸發。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "KSS",
+      "ticker": "TGT",
       "conviction": "medium",
-      "reasoning": "KSS shows all four confirmation signals together: RSI at 64.5 (bullish but not overbought), a bullish MACD crossover with a rising histogram, price above its 20-day average, and a volume surge, so it suits the spare $748 and one of the two open slots."
+      "reasoning": "TGT shows a fresh MACD bullish crossover with a rising histogram, a healthy RSI of 59 with room to run, and price above its 20-day average, which makes it a steadier large-cap pick on a soft market day."
     }
   ],
   "outcomes": {
