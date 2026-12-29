@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-29",
+  "briefing": "Markets dipped slightly today (NASDAQ -0.4%, S&P 500 -0.2%) in quiet year-end trading, so conditions are neutral rather than risky. We hold all eight existing positions and let the automatic stop-loss and profit-target rules manage them. We use the idle cash to start one position in Lam Research (LRCX), which has the strongest signals among candidates that are not near overbought levels.",
+  "daily_lesson": {
+    "term": "Neutral Market",
+    "explanation_en": "A neutral market is a day or stretch when prices move only a little in either direction, so there is no clear sign of strong buying or heavy selling. In these conditions, investors usually make no big bets. They keep their existing holdings and add new positions only where the evidence is strongest. That is why today we made one buy, chosen for multiple confirming signals.",
+    "explanation_zh": "「中性市況」是指大市升跌幅度輕微、走勢方向未明的階段，既未見明顯買盤湧入，亦無大規模拋售。在這種環境下，投資者一般不宜大舉押注，而是繼續持有現有倉位，只在訊號最充分的標的上審慎加注。這正是我們今日只買入一隻、並以多重技術訊號確認作為選股依據的原因。"
+  },
+  "market_education": {
+    "summary_en": "Stocks slipped slightly today: the NASDAQ fell 0.4% and the S&P 500 fell 0.2%, which is within normal daily movement. No news headlines came with today's data, so this move can't be tied to a specific event. Late December usually has light trading volume because many investors are on holiday, and small drifts like today's are common in that period.",
+    "summary_zh": "美股今日小幅回落，納指跌0.4%，標普500指數跌0.2%，仍屬正常日內波動範圍。今日數據未附相關新聞標題，因此無法將走勢歸因於特定事件。不過，12月下旬適逢假期，市場交投普遍淡靜，指數出現此類窄幅波動實屬常見。",
+    "sources": []
+  },
+  "trades": [
+    {
+      "action": "BUY",
+      "ticker": "LRCX",
+      "conviction": "medium",
+      "reasoning": "LRCX shows all four buy signals (MACD crossover with a rising histogram, RSI 59.2 with room before overbought, price above SMA-20, and a volume surge), so it is the cleanest setup for the $748 in idle cash and one of the two open slots."
+    }
+  ],
+  "outcomes": {
+    "total_value": 16391.555100917816,
+    "cash": 748.2225890159607,
+    "pnl_dollar": 6391.555100917816,
+    "pnl_pct": 63.91555100917816,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "TXG",
+        "shares": 17.0,
+        "avg_cost": 60.372501373291016
+      },
+      {
+        "ticker": "IRDM",
+        "shares": 40.0,
+        "avg_cost": 48.459999084472656
+      }
+    ]
+  }
+}
