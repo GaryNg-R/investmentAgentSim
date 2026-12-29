@@ -1,19 +1,19 @@
 {
-  "saved_at": "2026-12-29T21:00:39.163831+00:00",
+  "saved_at": "2026-12-29T22:00:40.949756+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [],
-    "skip_new_buys": true,
-    "briefing": "Stocks dipped slightly today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, so the market was neutral. We have only $128 in cash, which is too little for a proper new position, so we are holding all eight stocks and leaving the two open slots empty until there is enough cash and a clear risk-on day. Our stop-losses and profit targets still protect the stocks we hold.",
+    "skip_new_buys": false,
+    "briefing": "The market dipped slightly today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, which counts as a neutral day rather than a sell-off. We have only $128 in cash, which is below the $500 needed to buy, so we are holding all 8 positions and letting the automatic stop-losses and profit targets manage them. Two slots are still open for strong candidates like BEP, VSXY and JMKE when we have more cash and the market is clearly rising.",
     "market_education": {
-      "summary_en": "Major US indexes drifted slightly lower today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, which looks like normal year-end trading rather than a reaction to one big event. Trading volume is usually low in the last week of December, and investors often adjust portfolios for taxes and year-end reporting. No news headlines were provided today, so no single cause can be cited.",
-      "summary_zh": "\u7f8e\u80a1\u4e3b\u8981\u6307\u6578\u4eca\u65e5\u7a84\u5e45\u504f\u8edf\uff0c\u7d0d\u6307\u8dcc0.6%\uff0c\u6a19\u666e500\u6307\u6578\u8dcc0.3%\uff0c\u5c6c\u5e74\u5e95\u7684\u6b63\u5e38\u6574\u56fa\uff0c\u4e26\u975e\u53d7\u55ae\u4e00\u91cd\u5927\u4e8b\u4ef6\u5f71\u97ff\u3002\u5341\u4e8c\u6708\u6700\u5f8c\u4e00\u9031\u4e00\u822c\u4ea4\u6295\u6de1\u975c\uff0c\u6295\u8cc7\u8005\u591a\u6703\u56e0\u7a05\u52d9\u53ca\u5e74\u7d50\u9700\u8981\u8abf\u6574\u6301\u5009\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u8cc7\u6599\uff0c\u96e3\u4ee5\u6b78\u56e0\u65bc\u500b\u5225\u6d88\u606f\u3002",
+      "summary_en": "US stocks slipped modestly today, with the NASDAQ down 0.6% and the S&P 500 down 0.3%. This is typical of the quiet, low-volume trading between Christmas and New Year, when many large investors are away and some lock in gains before year-end. No news headlines were provided today, so this reading comes from index moves alone, and a drop this small does not signal a change in the market's direction.",
+      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5c0f\u5e45\u56de\u843d\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.6%\uff0c\u6a19\u666e500\u6307\u6578\u5247\u8dcc0.3%\u3002\u8056\u8a95\u81f3\u65b0\u5e74\u4e4b\u9593\u5411\u4f86\u4ea4\u6295\u6de1\u975c\uff0c\u4e0d\u5c11\u5927\u578b\u6a5f\u69cb\u6295\u8cc7\u8005\u4f11\u5047\uff0c\u90e8\u5206\u8cc7\u91d1\u4ea6\u8d81\u5e74\u7d50\u524d\u9396\u5b9a\u5229\u6f64\uff0c\u4ee4\u5927\u5e02\u7565\u70ba\u53d7\u58d3\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\uff0c\u4ee5\u4e0a\u5206\u6790\u50c5\u6839\u64da\u6307\u6578\u8d70\u52e2\u4f5c\u51fa\uff1b\u5982\u6b64\u8f15\u5fae\u7684\u8dcc\u5e45\uff0c\u4e26\u4e0d\u4ee3\u8868\u5927\u5e02\u65b9\u5411\u5df2\u7d93\u9006\u8f49\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Cash Drag",
-      "explanation_en": "Cash drag is the small cost of keeping uninvested cash in a portfolio, because that money earns nothing while stocks may rise. Today our cash is only $128, less than 1% of the portfolio, so the drag is tiny. Waiting for a strong buying signal is better than forcing a weak trade just to use up the cash.",
-      "explanation_zh": "\u300c\u73fe\u91d1\u62d6\u7d2f\u300d\u662f\u6307\u6295\u8cc7\u7d44\u5408\u4e2d\u672a\u6295\u5165\u5e02\u5834\u7684\u73fe\u91d1\uff0c\u5728\u80a1\u5e02\u4e0a\u5347\u6642\u672a\u80fd\u53c3\u8207\u5347\u5e45\uff0c\u5c0d\u6574\u9ad4\u56de\u5831\u9020\u6210\u7684\u8f15\u5fae\u62d6\u7d2f\u3002\u76ee\u524d\u7d44\u5408\u73fe\u91d1\u53ea\u6709\u7d04128\u7f8e\u5143\uff0c\u4f54\u6bd4\u4e0d\u8db31%\uff0c\u5f71\u97ff\u8f15\u5fae\u3002\u8207\u5176\u70ba\u4e86\u7528\u76e1\u73fe\u91d1\u800c\u52c9\u5f37\u5165\u5e02\uff0c\u4e0d\u5982\u8010\u5fc3\u7b49\u5f85\u660e\u78ba\u7684\u8cb7\u5165\u8a0a\u865f\u3002"
+      "term": "Dry Powder",
+      "explanation_en": "Dry powder is cash an investor keeps on hand so they can buy when a good opportunity appears. Our cash is too low to start a new position today, so we hold and let it build up instead of forcing a trade on a flat day. Waiting for a clearly rising market before spending cash usually works better than spending it as soon as it arrives.",
+      "explanation_zh": "\u300c\u4e7e\u706b\u85e5\u300d\uff08Dry Powder\uff09\u662f\u6307\u6295\u8cc7\u8005\u9810\u7559\u7684\u73fe\u91d1\uff0c\u4ee5\u4fbf\u5728\u597d\u6a5f\u6703\u51fa\u73fe\u6642\u5165\u5e02\u3002\u6211\u5011\u4eca\u65e5\u624b\u982d\u73fe\u91d1\u592a\u5c11\uff0c\u672a\u8db3\u4ee5\u5efa\u7acb\u65b0\u5009\u4f4d\uff0c\u56e0\u6b64\u9078\u64c7\u6309\u5175\u4e0d\u52d5\uff0c\u8b93\u73fe\u91d1\u6162\u6162\u7d2f\u7a4d\uff0c\u800c\u975e\u5728\u5927\u5e02\u5e73\u6de1\u6642\u52c9\u5f37\u4ea4\u6613\u3002\u7b49\u5230\u5927\u5e02\u660e\u78ba\u5411\u597d\u624d\u52d5\u7528\u73fe\u91d1\uff0c\u901a\u5e38\u6bd4\u4e00\u6709\u73fe\u91d1\u5c31\u7acb\u5373\u5165\u5e02\u66f4\u70ba\u6709\u5229\u3002"
     }
   }
 }
