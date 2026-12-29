@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "briefing": "Stocks dipped slightly today. The NASDAQ fell 0.5% and the S&P 500 fell 0.4%, which counts as a neutral day rather than a selloff. The portfolio holds 8 positions and is up 66.6% overall, but only $128 is in cash. That is well below the $500 needed to open a new position, so I'm buying nothing, selling nothing, and letting the automatic stop-losses and profit targets do their job. DK (score 100, with all four buy signals: MACD, RSI, price above its 20-day average and a volume surge) is on the watchlist for when cash frees up and the market turns more positive.",
+  "briefing": "Stocks slipped a little today, with the NASDAQ down 0.7% and the S&P 500 down 0.5%. That is an ordinary neutral day, not a sell-off. I am making no trades: cash is only $128, which is under the $500 minimum for a new buy, so the 2 open slots stay empty. The 8 current holdings stay as they are, and their automatic stop-losses and profit targets keep protecting them.",
   "daily_lesson": {
-    "term": "Minimum Position Size",
-    "explanation_en": "A minimum position size is the smallest amount you allow yourself to put into a new stock. It stops you from spreading money across many tiny holdings that can't move your overall results. Today the portfolio has only $128 in cash, below the $500 minimum, so the right move is to wait rather than squeeze in a token-sized buy.",
-    "explanation_zh": "最低倉位規模是指每次開設新倉時所投入的最少金額，目的是避免資金被分散到大量細碎持倉，以致對整體回報毫無影響。今日組合現金僅餘約128美元，低於500美元的開倉門檻，因此最合理的做法是耐心等待，而非勉強買入一個微不足道的小倉位。"
+    "term": "Fully Invested",
+    "explanation_en": "A portfolio is 'fully invested' when nearly all of its money is already in stocks and very little cash is left over. That works well when markets rise, but it leaves little spare cash to buy new opportunities or pick up bargains on down days. Today the portfolio had only $128 in cash, so even with 2 open slots the right move was to wait rather than force a tiny purchase.",
+    "explanation_zh": "「全倉投資」指投資組合的資金幾乎全數投入股票，只剩極少現金。升市時這樣可以充分受惠，但手上就缺乏「彈藥」去捕捉新機會，或在跌市時趁低吸納。今日組合現金只有約128美元，即使尚有兩個空位，耐心等待亦比勉強買入小額倉位更為合適。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted slightly lower today, with the NASDAQ down 0.5% and the S&P 500 down 0.4%, a small move typical of the thin trading in the last week of the year. No news headlines were provided for this session, so no single event can be named as the cause; quiet holiday trading and some year-end profit-taking after a strong year often produce small pullbacks like this. In the screener, many energy and shipping names (INSW, FRO, DHT, SBLK) look overbought with RSI above 80, which suggests money has piled into a few areas and the market is not rising broadly.",
-    "summary_zh": "美股今日小幅回落，納指跌0.5%，標普500指數跌0.4%，屬年底最後一週成交淡靜下常見的窄幅波動。今日未有提供相關新聞標題，因此無法歸因於單一事件；不過，在全年升幅可觀之後，假期淡市加上年底獲利回吐，往往會帶來這類溫和回調。從篩選結果來看，能源及航運股（如INSW、FRO、DHT、SBLK）的RSI普遍高於80，處於超買區，反映資金集中追捧個別板塊，而非全面推升大市。",
+    "summary_en": "Major indexes dipped slightly today, with the NASDAQ down 0.7% and the S&P 500 down 0.5%. No news headlines were provided for this session, so no specific cause can be cited. In the quiet week between Christmas and New Year, trading volume is usually low, and investors who lock in gains or rebalance before year-end can push prices down a little without any real change in the outlook.",
+    "summary_zh": "今日美股主要指數小幅回落，納指跌0.7%，標普500指數跌0.5%。本節未有提供相關新聞標題，因此無法引述具體催化因素。聖誕至元旦期間成交一向淡靜，部分投資者在年結前獲利了結或調整倉位，即使基本面未有實質變化，指數亦容易出現輕微回吐。",
     "sources": []
   },
   "trades": [],
