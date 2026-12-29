@@ -1,22 +1,22 @@
 {
   "date": "2026-12-29",
-  "briefing": "Markets dipped slightly today (NASDAQ -0.4%, S&P 500 -0.2%) in quiet year-end trading, so conditions are neutral rather than risky. We hold all eight existing positions and let the automatic stop-loss and profit-target rules manage them. We use the idle cash to start one position in Lam Research (LRCX), which has the strongest signals among candidates that are not near overbought levels.",
+  "briefing": "Markets were flat today, with the NASDAQ and S&P 500 both down 0.1% in quiet holiday-week trading. With $748 in idle cash and two open slots, I am putting that cash into one lower-volatility name, Brookfield Renewable (BEP), which meets all four buy signals. I skipped the higher-flying quantum and AI-infrastructure names because they swing more, and avoiding large drops matters as much as gains. All eight existing positions stay as they are, and their automatic stop-losses and profit targets still apply.",
   "daily_lesson": {
-    "term": "Neutral Market",
-    "explanation_en": "A neutral market is a day or stretch when prices move only a little in either direction, so there is no clear sign of strong buying or heavy selling. In these conditions, investors usually make no big bets. They keep their existing holdings and add new positions only where the evidence is strongest. That is why today we made one buy, chosen for multiple confirming signals.",
-    "explanation_zh": "「中性市況」是指大市升跌幅度輕微、走勢方向未明的階段，既未見明顯買盤湧入，亦無大規模拋售。在這種環境下，投資者一般不宜大舉押注，而是繼續持有現有倉位，只在訊號最充分的標的上審慎加注。這正是我們今日只買入一隻、並以多重技術訊號確認作為選股依據的原因。"
+    "term": "Low-Volume Holiday Trading",
+    "explanation_en": "In the last week of December many big investors are on holiday, so fewer shares change hands and indexes often barely move, like today's 0.1% dip. With fewer traders around, a small move or a single large order can push a stock further than usual. So signals seen in this period, such as a volume surge, are less reliable than in normal weeks, which is a good reason to choose steadier stocks and keep position sizes modest.",
+    "explanation_zh": "每年十二月最後一週，不少大型機構投資者放假，市場成交量萎縮，指數往往只會窄幅上落，正如今日僅微跌0.1%。由於市場參與者減少，少量買賣盤或單一大額訂單已足以令個股出現較大波動。因此這段期間出現的技術訊號（例如成交量突增）參考價值較平日為低，揀選較穩健的股份並控制注碼會較為審慎。"
   },
   "market_education": {
-    "summary_en": "Stocks slipped slightly today: the NASDAQ fell 0.4% and the S&P 500 fell 0.2%, which is within normal daily movement. No news headlines came with today's data, so this move can't be tied to a specific event. Late December usually has light trading volume because many investors are on holiday, and small drifts like today's are common in that period.",
-    "summary_zh": "美股今日小幅回落，納指跌0.4%，標普500指數跌0.2%，仍屬正常日內波動範圍。今日數據未附相關新聞標題，因此無法將走勢歸因於特定事件。不過，12月下旬適逢假期，市場交投普遍淡靜，指數出現此類窄幅波動實屬常見。",
+    "summary_en": "Stocks barely moved today: both the NASDAQ and the S&P 500 slipped about 0.1%, which is typical of thin trading in the week between Christmas and New Year. No news headlines came with today's data, so no single event can be named as the cause. Under the surface, money kept moving into speculative themes like quantum computing (IONQ, RGTI, QBTS) and AI data-center infrastructure (CRWV, APLD), which all showed volume surges, while mega-caps such as META, GOOGL and TSLA drifted just below their 20-day averages.",
+    "summary_zh": "今日美股窄幅橫行，納指及標普500同告微跌約0.1%，屬聖誕至新年期間交投淡薄的典型走勢。由於今日數據未附帶新聞標題，難以將升跌歸因於單一消息。不過板塊之間仍見資金流轉：量子運算（IONQ、RGTI、QBTS）及AI數據中心基建（CRWV、APLD）等投機題材股成交明顯放大，而META、GOOGL及TSLA等大型科技股則輕微跌穿20日均線，走勢偏軟。",
     "sources": []
   },
   "trades": [
     {
       "action": "BUY",
-      "ticker": "LRCX",
+      "ticker": "BEP",
       "conviction": "medium",
-      "reasoning": "LRCX shows all four buy signals (MACD crossover with a rising histogram, RSI 59.2 with room before overbought, price above SMA-20, and a volume surge), so it is the cleanest setup for the $748 in idle cash and one of the two open slots."
+      "reasoning": "BEP shows all four buy signals together (MACD crossover, rising histogram, price above its 20-day average, and a volume surge), its RSI of 62.6 is not overbought, and it is a steadier renewable-utility name that adds less drawdown risk than the speculative quantum and crypto-mining candidates."
     }
   ],
   "outcomes": {
