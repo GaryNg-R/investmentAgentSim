@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "briefing": "Stocks slipped a little today, with the NASDAQ down 0.7% and the S&P 500 down 0.5%. That is an ordinary neutral day, not a sell-off. I am making no trades: cash is only $128, which is under the $500 minimum for a new buy, so the 2 open slots stay empty. The 8 current holdings stay as they are, and their automatic stop-losses and profit targets keep protecting them.",
+  "briefing": "Markets dipped a little today: the NASDAQ fell 0.7% and the S&P 500 fell 0.4%, which counts as a neutral day rather than a clear sell-off. We are holding all 8 positions and making no trades. Only $128 is in cash, which is too little for a sensible new buy, and nothing in the market calls for selling. The automatic stop-losses and profit targets stay in place to manage risk.",
   "daily_lesson": {
     "term": "Fully Invested",
-    "explanation_en": "A portfolio is 'fully invested' when nearly all of its money is already in stocks and very little cash is left over. That works well when markets rise, but it leaves little spare cash to buy new opportunities or pick up bargains on down days. Today the portfolio had only $128 in cash, so even with 2 open slots the right move was to wait rather than force a tiny purchase.",
-    "explanation_zh": "「全倉投資」指投資組合的資金幾乎全數投入股票，只剩極少現金。升市時這樣可以充分受惠，但手上就缺乏「彈藥」去捕捉新機會，或在跌市時趁低吸納。今日組合現金只有約128美元，即使尚有兩個空位，耐心等待亦比勉強買入小額倉位更為合適。"
+    "explanation_en": "A portfolio is 'fully invested' when almost all of its money is already in stocks and very little cash is left. That means it gets the full benefit when prices rise, but it has little spare cash to buy new opportunities. Today the portfolio has only $128 in cash, so the right move is to hold what we own and not force a tiny trade.",
+    "explanation_zh": "所謂「滿倉」，是指投資組合的資金幾乎全數投放於股票，手頭現金所剩無幾。好處是升市時可充分受惠，但壞處是遇上新機會時缺乏資金入市。今日組合現金僅餘約128美元，因此最合理的做法是繼續持有現有倉位，而非勉強進行小額交易。"
   },
   "market_education": {
-    "summary_en": "Major indexes dipped slightly today, with the NASDAQ down 0.7% and the S&P 500 down 0.5%. No news headlines were provided for this session, so no specific cause can be cited. In the quiet week between Christmas and New Year, trading volume is usually low, and investors who lock in gains or rebalance before year-end can push prices down a little without any real change in the outlook.",
-    "summary_zh": "今日美股主要指數小幅回落，納指跌0.7%，標普500指數跌0.5%。本節未有提供相關新聞標題，因此無法引述具體催化因素。聖誕至元旦期間成交一向淡靜，部分投資者在年結前獲利了結或調整倉位，即使基本面未有實質變化，指數亦容易出現輕微回吐。",
+    "summary_en": "Stocks drifted slightly lower today, with the NASDAQ down 0.7% and the S&P 500 down 0.4%. Late December trading is usually light because many investors are away for the holidays, so small moves in either direction are common and don't mean much on their own. No news headlines were provided today, so this move can't be tied to a specific event and looks like normal year-end drifting.",
+    "summary_zh": "美股今日小幅回軟，納斯達克指數下跌0.7%，標普500指數跌0.4%。年底假期前後交投一向淡靜，不少投資者已休假離場，因此指數出現輕微上落屬常見現象，本身的參考意義不大。由於今日未有提供相關新聞標題，這次走勢難以歸因於特定事件，較似是年結前的正常淡市整固。",
     "sources": []
   },
   "trades": [],
