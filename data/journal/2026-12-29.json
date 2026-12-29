@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "briefing": "Markets dipped a little today: the NASDAQ fell 0.7% and the S&P 500 fell 0.4%, which counts as a neutral day rather than a clear sell-off. We are holding all 8 positions and making no trades. Only $128 is in cash, which is too little for a sensible new buy, and nothing in the market calls for selling. The automatic stop-losses and profit targets stay in place to manage risk.",
+  "briefing": "Stocks dipped slightly today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, so the market was neutral. We have only $128 in cash, which is too little for a proper new position, so we are holding all eight stocks and leaving the two open slots empty until there is enough cash and a clear risk-on day. Our stop-losses and profit targets still protect the stocks we hold.",
   "daily_lesson": {
-    "term": "Fully Invested",
-    "explanation_en": "A portfolio is 'fully invested' when almost all of its money is already in stocks and very little cash is left. That means it gets the full benefit when prices rise, but it has little spare cash to buy new opportunities. Today the portfolio has only $128 in cash, so the right move is to hold what we own and not force a tiny trade.",
-    "explanation_zh": "所謂「滿倉」，是指投資組合的資金幾乎全數投放於股票，手頭現金所剩無幾。好處是升市時可充分受惠，但壞處是遇上新機會時缺乏資金入市。今日組合現金僅餘約128美元，因此最合理的做法是繼續持有現有倉位，而非勉強進行小額交易。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the small cost of keeping uninvested cash in a portfolio, because that money earns nothing while stocks may rise. Today our cash is only $128, less than 1% of the portfolio, so the drag is tiny. Waiting for a strong buying signal is better than forcing a weak trade just to use up the cash.",
+    "explanation_zh": "「現金拖累」是指投資組合中未投入市場的現金，在股市上升時未能參與升幅，對整體回報造成的輕微拖累。目前組合現金只有約128美元，佔比不足1%，影響輕微。與其為了用盡現金而勉強入市，不如耐心等待明確的買入訊號。"
   },
   "market_education": {
-    "summary_en": "Stocks drifted slightly lower today, with the NASDAQ down 0.7% and the S&P 500 down 0.4%. Late December trading is usually light because many investors are away for the holidays, so small moves in either direction are common and don't mean much on their own. No news headlines were provided today, so this move can't be tied to a specific event and looks like normal year-end drifting.",
-    "summary_zh": "美股今日小幅回軟，納斯達克指數下跌0.7%，標普500指數跌0.4%。年底假期前後交投一向淡靜，不少投資者已休假離場，因此指數出現輕微上落屬常見現象，本身的參考意義不大。由於今日未有提供相關新聞標題，這次走勢難以歸因於特定事件，較似是年結前的正常淡市整固。",
+    "summary_en": "Major US indexes drifted slightly lower today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, which looks like normal year-end trading rather than a reaction to one big event. Trading volume is usually low in the last week of December, and investors often adjust portfolios for taxes and year-end reporting. No news headlines were provided today, so no single cause can be cited.",
+    "summary_zh": "美股主要指數今日窄幅偏軟，納指跌0.6%，標普500指數跌0.3%，屬年底的正常整固，並非受單一重大事件影響。十二月最後一週一般交投淡靜，投資者多會因稅務及年結需要調整持倉。由於今日未有提供新聞資料，難以歸因於個別消息。",
     "sources": []
   },
   "trades": [],

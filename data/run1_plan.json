@@ -1,19 +1,19 @@
 {
-  "saved_at": "2026-12-29T20:00:41.865887+00:00",
+  "saved_at": "2026-12-29T21:00:39.163831+00:00",
   "market_direction": "neutral",
   "decisions": {
     "trades": [],
     "skip_new_buys": true,
-    "briefing": "Markets dipped a little today: the NASDAQ fell 0.7% and the S&P 500 fell 0.4%, which counts as a neutral day rather than a clear sell-off. We are holding all 8 positions and making no trades. Only $128 is in cash, which is too little for a sensible new buy, and nothing in the market calls for selling. The automatic stop-losses and profit targets stay in place to manage risk.",
+    "briefing": "Stocks dipped slightly today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, so the market was neutral. We have only $128 in cash, which is too little for a proper new position, so we are holding all eight stocks and leaving the two open slots empty until there is enough cash and a clear risk-on day. Our stop-losses and profit targets still protect the stocks we hold.",
     "market_education": {
-      "summary_en": "Stocks drifted slightly lower today, with the NASDAQ down 0.7% and the S&P 500 down 0.4%. Late December trading is usually light because many investors are away for the holidays, so small moves in either direction are common and don't mean much on their own. No news headlines were provided today, so this move can't be tied to a specific event and looks like normal year-end drifting.",
-      "summary_zh": "\u7f8e\u80a1\u4eca\u65e5\u5c0f\u5e45\u56de\u8edf\uff0c\u7d0d\u65af\u9054\u514b\u6307\u6578\u4e0b\u8dcc0.7%\uff0c\u6a19\u666e500\u6307\u6578\u8dcc0.4%\u3002\u5e74\u5e95\u5047\u671f\u524d\u5f8c\u4ea4\u6295\u4e00\u5411\u6de1\u975c\uff0c\u4e0d\u5c11\u6295\u8cc7\u8005\u5df2\u4f11\u5047\u96e2\u5834\uff0c\u56e0\u6b64\u6307\u6578\u51fa\u73fe\u8f15\u5fae\u4e0a\u843d\u5c6c\u5e38\u898b\u73fe\u8c61\uff0c\u672c\u8eab\u7684\u53c3\u8003\u610f\u7fa9\u4e0d\u5927\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u76f8\u95dc\u65b0\u805e\u6a19\u984c\uff0c\u9019\u6b21\u8d70\u52e2\u96e3\u4ee5\u6b78\u56e0\u65bc\u7279\u5b9a\u4e8b\u4ef6\uff0c\u8f03\u4f3c\u662f\u5e74\u7d50\u524d\u7684\u6b63\u5e38\u6de1\u5e02\u6574\u56fa\u3002",
+      "summary_en": "Major US indexes drifted slightly lower today. The NASDAQ fell 0.6% and the S&P 500 fell 0.3%, which looks like normal year-end trading rather than a reaction to one big event. Trading volume is usually low in the last week of December, and investors often adjust portfolios for taxes and year-end reporting. No news headlines were provided today, so no single cause can be cited.",
+      "summary_zh": "\u7f8e\u80a1\u4e3b\u8981\u6307\u6578\u4eca\u65e5\u7a84\u5e45\u504f\u8edf\uff0c\u7d0d\u6307\u8dcc0.6%\uff0c\u6a19\u666e500\u6307\u6578\u8dcc0.3%\uff0c\u5c6c\u5e74\u5e95\u7684\u6b63\u5e38\u6574\u56fa\uff0c\u4e26\u975e\u53d7\u55ae\u4e00\u91cd\u5927\u4e8b\u4ef6\u5f71\u97ff\u3002\u5341\u4e8c\u6708\u6700\u5f8c\u4e00\u9031\u4e00\u822c\u4ea4\u6295\u6de1\u975c\uff0c\u6295\u8cc7\u8005\u591a\u6703\u56e0\u7a05\u52d9\u53ca\u5e74\u7d50\u9700\u8981\u8abf\u6574\u6301\u5009\u3002\u7531\u65bc\u4eca\u65e5\u672a\u6709\u63d0\u4f9b\u65b0\u805e\u8cc7\u6599\uff0c\u96e3\u4ee5\u6b78\u56e0\u65bc\u500b\u5225\u6d88\u606f\u3002",
       "sources": []
     },
     "daily_lesson": {
-      "term": "Fully Invested",
-      "explanation_en": "A portfolio is 'fully invested' when almost all of its money is already in stocks and very little cash is left. That means it gets the full benefit when prices rise, but it has little spare cash to buy new opportunities. Today the portfolio has only $128 in cash, so the right move is to hold what we own and not force a tiny trade.",
-      "explanation_zh": "\u6240\u8b02\u300c\u6eff\u5009\u300d\uff0c\u662f\u6307\u6295\u8cc7\u7d44\u5408\u7684\u8cc7\u91d1\u5e7e\u4e4e\u5168\u6578\u6295\u653e\u65bc\u80a1\u7968\uff0c\u624b\u982d\u73fe\u91d1\u6240\u5269\u7121\u5e7e\u3002\u597d\u8655\u662f\u5347\u5e02\u6642\u53ef\u5145\u5206\u53d7\u60e0\uff0c\u4f46\u58de\u8655\u662f\u9047\u4e0a\u65b0\u6a5f\u6703\u6642\u7f3a\u4e4f\u8cc7\u91d1\u5165\u5e02\u3002\u4eca\u65e5\u7d44\u5408\u73fe\u91d1\u50c5\u9918\u7d04128\u7f8e\u5143\uff0c\u56e0\u6b64\u6700\u5408\u7406\u7684\u505a\u6cd5\u662f\u7e7c\u7e8c\u6301\u6709\u73fe\u6709\u5009\u4f4d\uff0c\u800c\u975e\u52c9\u5f37\u9032\u884c\u5c0f\u984d\u4ea4\u6613\u3002"
+      "term": "Cash Drag",
+      "explanation_en": "Cash drag is the small cost of keeping uninvested cash in a portfolio, because that money earns nothing while stocks may rise. Today our cash is only $128, less than 1% of the portfolio, so the drag is tiny. Waiting for a strong buying signal is better than forcing a weak trade just to use up the cash.",
+      "explanation_zh": "\u300c\u73fe\u91d1\u62d6\u7d2f\u300d\u662f\u6307\u6295\u8cc7\u7d44\u5408\u4e2d\u672a\u6295\u5165\u5e02\u5834\u7684\u73fe\u91d1\uff0c\u5728\u80a1\u5e02\u4e0a\u5347\u6642\u672a\u80fd\u53c3\u8207\u5347\u5e45\uff0c\u5c0d\u6574\u9ad4\u56de\u5831\u9020\u6210\u7684\u8f15\u5fae\u62d6\u7d2f\u3002\u76ee\u524d\u7d44\u5408\u73fe\u91d1\u53ea\u6709\u7d04128\u7f8e\u5143\uff0c\u4f54\u6bd4\u4e0d\u8db31%\uff0c\u5f71\u97ff\u8f15\u5fae\u3002\u8207\u5176\u70ba\u4e86\u7528\u76e1\u73fe\u91d1\u800c\u52c9\u5f37\u5165\u5e02\uff0c\u4e0d\u5982\u8010\u5fc3\u7b49\u5f85\u660e\u78ba\u7684\u8cb7\u5165\u8a0a\u865f\u3002"
     }
   }
 }
