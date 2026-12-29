@@ -1,29 +1,41 @@
 {
   "date": "2026-12-29",
-  "briefing": "Markets were flat today, with the NASDAQ and S&P 500 both down 0.1% in quiet holiday-week trading. With $748 in idle cash and two open slots, I am putting that cash into one lower-volatility name, Brookfield Renewable (BEP), which meets all four buy signals. I skipped the higher-flying quantum and AI-infrastructure names because they swing more, and avoiding large drops matters as much as gains. All eight existing positions stay as they are, and their automatic stop-losses and profit targets still apply.",
+  "briefing": "Markets slipped slightly today, with the NASDAQ down 0.2% and the S&P 500 down 0.3%, in quiet holiday-week trading. We sold all of TXG to lock in a gain of about 26% on a stock that looks overbought. With the cash from that sale and two open slots, we are adding medium-sized positions in TWST and FROG, which both show clean bullish signals.",
   "daily_lesson": {
-    "term": "Low-Volume Holiday Trading",
-    "explanation_en": "In the last week of December many big investors are on holiday, so fewer shares change hands and indexes often barely move, like today's 0.1% dip. With fewer traders around, a small move or a single large order can push a stock further than usual. So signals seen in this period, such as a volume surge, are less reliable than in normal weeks, which is a good reason to choose steadier stocks and keep position sizes modest.",
-    "explanation_zh": "每年十二月最後一週，不少大型機構投資者放假，市場成交量萎縮，指數往往只會窄幅上落，正如今日僅微跌0.1%。由於市場參與者減少，少量買賣盤或單一大額訂單已足以令個股出現較大波動。因此這段期間出現的技術訊號（例如成交量突增）參考價值較平日為低，揀選較穩健的股份並控制注碼會較為審慎。"
+    "term": "Profit Target",
+    "explanation_en": "A profit target is a price you set in advance where you'll sell a stock to lock in a gain, so you don't have to decide in the moment. TXG rose about 26% above our purchase price, more than double our 12% target, so we sold it. Taking profits on a stock that looks overbought protects the gain if the price falls back.",
+    "explanation_zh": "止賺目標是指預先設定的賣出價位，股價一旦觸及即沽出獲利，免得臨場猶豫不決。TXG 股價已較我們的買入成本上升約 26%，遠超 12% 的止賺目標，因此我們決定全數沽出。在股價出現超買跡象時鎖定利潤，可以避免回調時蠶食已到手的回報。"
   },
   "market_education": {
-    "summary_en": "Stocks barely moved today: both the NASDAQ and the S&P 500 slipped about 0.1%, which is typical of thin trading in the week between Christmas and New Year. No news headlines came with today's data, so no single event can be named as the cause. Under the surface, money kept moving into speculative themes like quantum computing (IONQ, RGTI, QBTS) and AI data-center infrastructure (CRWV, APLD), which all showed volume surges, while mega-caps such as META, GOOGL and TSLA drifted just below their 20-day averages.",
-    "summary_zh": "今日美股窄幅橫行，納指及標普500同告微跌約0.1%，屬聖誕至新年期間交投淡薄的典型走勢。由於今日數據未附帶新聞標題，難以將升跌歸因於單一消息。不過板塊之間仍見資金流轉：量子運算（IONQ、RGTI、QBTS）及AI數據中心基建（CRWV、APLD）等投機題材股成交明顯放大，而META、GOOGL及TSLA等大型科技股則輕微跌穿20日均線，走勢偏軟。",
+    "summary_en": "Stocks drifted slightly lower in light trading between Christmas and New Year, a period when many large investors are away and price moves tend to be small. No specific news headlines were provided today, so we can't link the dip to any single event. Small, low-volume declines like this usually come from year-end portfolio rebalancing and investors selling losing positions to reduce their taxes, rather than from a change in the economic outlook.",
+    "summary_zh": "聖誕至新年假期間交投淡靜，美股輕微回落，大型機構投資者多已休假，市場波幅有限。今日未有特定新聞頭條可供引述，因此難以將跌幅歸因於單一事件。這類低成交量的小幅回調，通常源於年底投資組合再平衡及節稅賣盤，而非經濟前景出現實質轉變。",
     "sources": []
   },
   "trades": [
     {
+      "action": "SELL",
+      "ticker": "TXG",
+      "shares": 17,
+      "reasoning": "TXG is up about 26% from its $60.37 average cost, well past the +12% profit target, and its RSI of 74 means it is overbought, so we take the gain now."
+    },
+    {
       "action": "BUY",
-      "ticker": "BEP",
+      "ticker": "TWST",
       "conviction": "medium",
-      "reasoning": "BEP shows all four buy signals together (MACD crossover, rising histogram, price above its 20-day average, and a volume surge), its RSI of 62.6 is not overbought, and it is a steadier renewable-utility name that adds less drawdown risk than the speculative quantum and crypto-mining candidates."
+      "reasoning": "TWST scores 95, with a bullish MACD crossover, a rising histogram, healthy RSI of 59 and price about 4% above its 20-day average, but there is no volume surge to confirm it, so conviction is medium."
+    },
+    {
+      "action": "BUY",
+      "ticker": "FROG",
+      "conviction": "medium",
+      "reasoning": "FROG scores 95, with a MACD crossover, rising momentum and RSI of 63 still below overbought, and it adds software exposure to diversify the portfolio, though the missing volume confirmation keeps conviction at medium."
     }
   ],
   "outcomes": {
-    "total_value": 16391.555100917816,
-    "cash": 748.2225890159607,
-    "pnl_dollar": 6391.555100917816,
-    "pnl_pct": 63.91555100917816,
+    "total_value": 16656.28757238388,
+    "cash": 128.28756093978882,
+    "pnl_dollar": 6656.287572383881,
+    "pnl_pct": 66.56287572383881,
     "positions": [
       {
         "ticker": "QQQ",
@@ -56,14 +68,14 @@
         "avg_cost": 111.44999694824219
       },
       {
-        "ticker": "TXG",
-        "shares": 17.0,
-        "avg_cost": 60.372501373291016
-      },
-      {
         "ticker": "IRDM",
         "shares": 40.0,
         "avg_cost": 48.459999084472656
+      },
+      {
+        "ticker": "TWST",
+        "shares": 15.0,
+        "avg_cost": 127.4000015258789
       }
     ]
   }
