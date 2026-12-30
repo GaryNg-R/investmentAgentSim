@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "briefing": "Stocks slipped modestly today, with the NASDAQ down 0.9% and the S&P 500 down 0.8%, a mild pullback in a neutral market. We have $128 in cash, which is below the $500 minimum for a new buy, so we are holding all 8 positions and letting the automatic stop-losses and profit targets do their job. Most of today's top-scoring names, mainly cybersecurity and software, already look overbought, which is another reason not to chase.",
+  "briefing": "Markets fell today, with the NASDAQ down 1.2% and the S&P 500 down 1.0%, so the screener returned no new candidates. Cash is only $128, well below the $500 buy threshold, so I am holding all 8 positions and buying nothing. The automatic stop-losses (-7%) and profit targets (+12%) stay in place to manage risk on existing holdings.",
   "daily_lesson": {
-    "term": "Cash Drag / Minimum Position Size",
-    "explanation_en": "When almost all your money is already invested, the small amount of cash left over may be too little to open a sensible new position. Buying tiny positions just to use up cash adds trading costs and complexity without really changing returns. Sometimes the disciplined choice is simply to wait.",
-    "explanation_zh": "當資金幾乎全數投入市場，剩餘的少量現金未必足以建立一個合理規模的新倉位。為了用盡現金而買入細碎倉位，只會增加交易成本及管理難度，對整體回報幫助有限。有時候，按兵不動、耐心等待，反而是最有紀律的做法。"
+    "term": "Risk-Off",
+    "explanation_en": "A risk-off day is when investors feel nervous and move money out of riskier assets like growth stocks and into safer ones like bonds or cash. On these days most stocks fall together, so starting new positions is more likely to go wrong right away. That is why the agent skipped new buys today and simply held its existing positions.",
+    "explanation_zh": "「避險」（Risk-Off）是指投資者情緒轉趨審慎，把資金從增長股等高風險資產撤出，轉投債券或現金等較穩陣的資產。在這類交易日，大部分股票往往齊跌，此時建倉容易一入市便蒙受虧損。因此，今日系統暫停新買入，只繼續持有現有倉位。"
   },
   "market_education": {
-    "summary_en": "Major US indexes fell slightly today, with the NASDAQ down 0.9% and the S&P 500 down 0.8%, a broad but shallow decline. No specific news headlines were provided for today's session, so this move can't be tied to a particular catalyst; late-December trading is often thin, and small moves can come from year-end rebalancing and profit-taking. Momentum in cybersecurity and software names stayed strong, but many now have RSI readings above 70, which points to stretched short-term valuations.",
-    "summary_zh": "美股今日小幅回落，納斯達克指數下跌0.9%，標普500指數下跌0.8%，跌勢普遍但幅度溫和。由於今日未有具體新聞資料，難以將走勢歸因於單一消息；年底交投往往較為淡薄，年終調倉及獲利回吐容易引發輕微波動。網絡安全及軟件股動能依然強勁，但不少個股RSI已升穿70，短線估值明顯偏高。",
+    "summary_en": "US stocks broadly declined today, with the tech-heavy NASDAQ (-1.2%) falling slightly more than the S&P 500 (-1.0%), which is typical of a risk-off session where investors pull back from higher-growth names. Late-December trading is often thin as many participants are on holiday, so moderate selling can move indexes more than usual, and year-end portfolio rebalancing and tax-loss harvesting can add pressure. No specific news headlines were provided today, so this move is best read as general de-risking rather than a reaction to a single event.",
+    "summary_zh": "美股今日普遍走低，科技股比重較高的納斯達克指數下跌1.2%，跌幅略大於標普500指數的1.0%，屬典型的避險行情，資金傾向撤出高增長板塊。踏入十二月下旬，不少市場參與者已放假，成交偏淡，即使沽壓不算大，指數波動亦會被放大；加上年底資產再平衡及節稅賣盤，進一步拖累大市。由於今日未有具體新聞資料，這次回落宜視為整體風險偏好下降，而非單一事件觸發。",
     "sources": []
   },
   "trades": [],
