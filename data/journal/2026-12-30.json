@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "briefing": "Stocks slipped modestly today, with the NASDAQ down 0.7% and the S&P 500 down 0.6%, which counts as a neutral session rather than a sell-off. The portfolio is already fully invested with only $128 in cash, which is below the $500 needed to open a new position, so I'm holding all 8 positions and letting the automatic stop-losses and profit targets do their job. Several strong candidates showed up today (DDOG, IONQ, FSLY), but there's no reason to sell a working position just to buy one of them on a flat day.",
+  "briefing": "Stocks slipped modestly today, with the NASDAQ down 0.9% and the S&P 500 down 0.8%, a mild pullback in a neutral market. We have $128 in cash, which is below the $500 minimum for a new buy, so we are holding all 8 positions and letting the automatic stop-losses and profit targets do their job. Most of today's top-scoring names, mainly cybersecurity and software, already look overbought, which is another reason not to chase.",
   "daily_lesson": {
-    "term": "Fully Invested",
-    "explanation_en": "A portfolio is fully invested when almost all of its money is in stocks and very little is left as cash. That lets you capture more of the market's gains, but it also means you can't jump on new opportunities without first selling something you already own. On a quiet, slightly down day like today, it's often better to hold than to sell a good position just to buy a new one.",
-    "explanation_zh": "「全數入市」是指投資組合幾乎所有資金都已投放於股票，手頭現金所剩無幾。好處是能夠更充分受惠於大市升勢，但遇上新機會時，就必須先沽出現有持倉才能騰出資金。在今日這類淡靜、輕微下跌的市況下，與其為了追入新股而沽出表現良好的持倉，按兵不動往往是更穩妥的做法。"
+    "term": "Cash Drag / Minimum Position Size",
+    "explanation_en": "When almost all your money is already invested, the small amount of cash left over may be too little to open a sensible new position. Buying tiny positions just to use up cash adds trading costs and complexity without really changing returns. Sometimes the disciplined choice is simply to wait.",
+    "explanation_zh": "當資金幾乎全數投入市場，剩餘的少量現金未必足以建立一個合理規模的新倉位。為了用盡現金而買入細碎倉位，只會增加交易成本及管理難度，對整體回報幫助有限。有時候，按兵不動、耐心等待，反而是最有紀律的做法。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted lower in a quiet session, with the NASDAQ down 0.7% and the S&P 500 down 0.6%. The move fits typical year-end trading, when many investors are away, volumes are low and some funds take profits or rebalance before the calendar turns. No news headlines came with today's data, so I can't link the dip to a specific event; it looks more like a gentle pullback than a change in direction.",
-    "summary_zh": "美股今日窄幅回落，納指跌0.7%，標普500指數跌0.6%。年底假期市況淡靜，成交偏低，部分基金趁年結前獲利回吐或調整倉位，令大市輕微受壓。由於今日未有相關新聞資料，暫時未能將跌幅歸因於特定消息；整體走勢較似溫和回吐，而非趨勢逆轉。",
+    "summary_en": "Major US indexes fell slightly today, with the NASDAQ down 0.9% and the S&P 500 down 0.8%, a broad but shallow decline. No specific news headlines were provided for today's session, so this move can't be tied to a particular catalyst; late-December trading is often thin, and small moves can come from year-end rebalancing and profit-taking. Momentum in cybersecurity and software names stayed strong, but many now have RSI readings above 70, which points to stretched short-term valuations.",
+    "summary_zh": "美股今日小幅回落，納斯達克指數下跌0.9%，標普500指數下跌0.8%，跌勢普遍但幅度溫和。由於今日未有具體新聞資料，難以將走勢歸因於單一消息；年底交投往往較為淡薄，年終調倉及獲利回吐容易引發輕微波動。網絡安全及軟件股動能依然強勁，但不少個股RSI已升穿70，短線估值明顯偏高。",
     "sources": []
   },
   "trades": [],
