@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "briefing": "Both the NASDAQ and the S&P 500 fell about 0.8% today, a mild down day with no clear direction. We have only $128 in cash, so even with 2 open slots there is not enough money for a sensible new position. We are keeping all 8 holdings and letting the automatic stop-loss and profit-target rules handle exits.",
+  "briefing": "The NASDAQ and S&P 500 both fell 0.8%. That is a mild, neutral pullback, not a broad sell-off. We have only $128 in cash, which is too little for a sensible new position, so we bought nothing and kept all 8 holdings. The automatic stop-losses and profit targets still protect each position.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the effect of holding money that is not invested, which can hold back a portfolio's returns. Today we have only $128 in cash, which is too little to buy a sensible position, so it sits idle. A small amount like this barely affects results, and it is better to wait than to force a tiny, poorly chosen trade.",
-    "explanation_zh": "「現金拖累」是指組合中未投入市場的閒置資金，可能拖低整體回報。今日我們只有128美元現金，不足以建立合理倉位，只能暫時閒置。不過這筆金額佔比極小，對表現影響輕微，與其為入市而勉強買入一個細小又未經深思的倉位，倒不如耐心等候。"
+    "term": "Fully Invested",
+    "explanation_en": "A portfolio is 'fully invested' when almost all of its money is already in stocks and very little cash is left. That gets the most out of rising markets, but it leaves no spare money to buy when new opportunities show up. Today we had only about $128 in cash, so the right choice was to hold our current positions instead of forcing a tiny buy.",
+    "explanation_zh": "「全數投資」是指投資組合幾乎所有資金都已買入股票，手上現金所剩無幾。這樣在升市時能盡享回報，但遇到新機會時就沒有閒錢加倉。今日我們只有約128美元現金，因此最合適的做法是繼續持有現有倉位，而不是勉強買入一筆極小的新倉。"
   },
   "market_education": {
-    "summary_en": "US stocks slipped about 0.8% across both the NASDAQ and the S&P 500 in a light pre-New Year session, a modest pullback rather than a sharp sell-off. Trading in the last week of December is usually thin, so year-end portfolio rebalancing and tax-loss selling can move prices more than usual. No specific news headlines were provided for today, so this move is best read as ordinary year-end drift rather than a reaction to one event.",
-    "summary_zh": "美股今日於新年前的淡靜交投中回軟，納斯達克及標普500指數均下跌約0.8%，屬溫和回調而非急挫。十二月最後一週成交一向偏薄，年底資產再平衡及節稅沽盤往往令股價波動放大。今日未有具體新聞頭條可供引述，因此這次回落宜視為年底的正常波動，而非由單一事件觸發。",
+    "summary_en": "The NASDAQ and S&P 500 both fell 0.8% today, which looks like a broad, modest pullback rather than a sell-off driven by one sector. Trading in the last week of December is often light, so small amounts of selling, such as investors taking gains before year-end, can move indexes more than usual. Today's input included no news headlines, so we can't name a specific cause, and the move fits a neutral reading of the market.",
+    "summary_zh": "今日納斯達克指數及標普500指數同步下跌0.8%，屬於溫和的全面回調，並非由單一板塊主導的拋售。12月最後一週交投往往偏淡，投資者年底前的少量獲利回吐，對指數的影響也可能比平時大。由於今日資料中沒有新聞標題，我們無法指出具體原因，目前市況宜視為中性整固。",
     "sources": []
   },
   "trades": [],
