@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-30",
+  "briefing": "Markets drifted slightly lower today, with the NASDAQ down 0.6% and the S&P 500 down 0.3%. That is a neutral day, not a reason to sell. The portfolio is up 66.6% and has only about $128 in cash, which is below the $500 buy threshold. So we are holding all 8 positions, letting the automatic stop-losses and profit targets do their job, and not forcing a buy into the 2 open slots even though BEP, BRBR, JMKE and VSXY all show strong setups.",
+  "daily_lesson": {
+    "term": "Fully Invested (Low Cash Position)",
+    "explanation_en": "A portfolio is 'fully invested' when almost all of its money is in stocks and very little is left as cash. This lets you capture more of the gains when prices rise, but it also leaves you no spare money to buy new opportunities. That's why today's strong candidates had to be skipped: there's only about $128 available, and new cash will come only when a position gets sold.",
+    "explanation_zh": "「全倉投資」是指組合內絕大部分資金已投入股票，只剩極少現金。好處是升市時能盡享升幅，但壞處是遇上新機會時沒有後備資金可以入市。今日即使出現多隻強勢候選股都只能放棄，因為帳上現金僅約128美元，要待有持倉沽出後才會有新資金。"
+  },
+  "market_education": {
+    "summary_en": "Major indexes edged lower in a quiet year-end session, with the NASDAQ down 0.6% and the S&P 500 down 0.3%. Moves like these are typical of the thin trading volume between Christmas and New Year, when many investors are away and some take gains or sell losing positions for tax purposes before the year closes. No specific headlines were provided today, so this reading comes only from index movement and seasonal patterns, not from any particular news event.",
+    "summary_zh": "年終交投淡靜，主要指數輕微回落，納斯達克跌0.6%，標普500指數跌0.3%。聖誕至新年期間成交量偏低，不少投資者休假，部分資金趁年結前獲利了結或作稅務虧損賣出，令大市小幅走弱屬季節性常態。今日未有具體新聞資料，以上分析純粹根據指數走勢及季節性規律，並非源自個別消息。",
+    "sources": []
+  },
+  "trades": [],
+  "outcomes": {
+    "total_value": 16656.28757238388,
+    "cash": 128.28756093978882,
+    "pnl_dollar": 6656.287572383881,
+    "pnl_pct": 66.56287572383881,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "IRDM",
+        "shares": 40.0,
+        "avg_cost": 48.459999084472656
+      },
+      {
+        "ticker": "TWST",
+        "shares": 15.0,
+        "avg_cost": 127.4000015258789
+      }
+    ]
+  }
+}
