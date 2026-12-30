@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "briefing": "Markets fell broadly today, with the NASDAQ down 1.2% and the S&P 500 down 1.1%, so the screener returned no candidates. With only $128 in cash and no qualifying stocks, we are holding all 8 positions and letting the automatic stop-losses and profit targets do their job.",
+  "briefing": "Both the NASDAQ and the S&P 500 fell about 0.8% today, a mild down day with no clear direction. We have only $128 in cash, so even with 2 open slots there is not enough money for a sensible new position. We are keeping all 8 holdings and letting the automatic stop-loss and profit-target rules handle exits.",
   "daily_lesson": {
-    "term": "Risk-Off",
-    "explanation_en": "A risk-off day is when investors get nervous and sell riskier assets like stocks, especially growth and tech names, and move toward safer places like cash or bonds. On days like this our system stops looking for new stocks to buy, because buying into broad selling often means catching a falling price. Holding steady and relying on preset stop-losses protects the portfolio without making emotional decisions.",
-    "explanation_zh": "「避險情緒」（Risk-Off）是指投資者轉趨審慎，沽出股票等較高風險資產，尤其是科技及增長股，並將資金轉向現金或債券等較穩健的資產。遇上這類交易日，我們的系統會暫停物色新股，因為在全面沽壓下入市，往往等同「接下跌的刀」。按兵不動、依靠預設的止蝕位，既可保障組合，亦避免情緒化決定。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the effect of holding money that is not invested, which can hold back a portfolio's returns. Today we have only $128 in cash, which is too little to buy a sensible position, so it sits idle. A small amount like this barely affects results, and it is better to wait than to force a tiny, poorly chosen trade.",
+    "explanation_zh": "「現金拖累」是指組合中未投入市場的閒置資金，可能拖低整體回報。今日我們只有128美元現金，不足以建立合理倉位，只能暫時閒置。不過這筆金額佔比極小，對表現影響輕微，與其為入市而勉強買入一個細小又未經深思的倉位，倒不如耐心等候。"
   },
   "market_education": {
-    "summary_en": "U.S. stocks moved lower across the board today, with the NASDAQ falling 1.2% and the S&P 500 dropping 1.1%, a broad risk-off move rather than weakness in one sector. Late-December trading volume is usually thin because many institutional traders are on holiday, so moderate selling can push prices further than usual. No news headlines were provided for today, so we cannot point to a specific cause, and the move should be read as a general cooling of risk appetite heading into year-end.",
-    "summary_zh": "美股今日全面走低，納指下跌1.2%，標普500指數跌1.1%，跌幅遍及各板塊，屬典型的避險行情，並非個別板塊拖累。踏入十二月下旬，不少機構交易員已放假，市場成交淡薄，即使沽壓不算大，指數波幅亦容易被放大。由於今日未有提供相關新聞標題，暫難歸咎於單一消息，宜視作年結前市場風險胃納整體降溫。",
+    "summary_en": "US stocks slipped about 0.8% across both the NASDAQ and the S&P 500 in a light pre-New Year session, a modest pullback rather than a sharp sell-off. Trading in the last week of December is usually thin, so year-end portfolio rebalancing and tax-loss selling can move prices more than usual. No specific news headlines were provided for today, so this move is best read as ordinary year-end drift rather than a reaction to one event.",
+    "summary_zh": "美股今日於新年前的淡靜交投中回軟，納斯達克及標普500指數均下跌約0.8%，屬溫和回調而非急挫。十二月最後一週成交一向偏薄，年底資產再平衡及節稅沽盤往往令股價波動放大。今日未有具體新聞頭條可供引述，因此這次回落宜視為年底的正常波動，而非由單一事件觸發。",
     "sources": []
   },
   "trades": [],
