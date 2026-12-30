@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "briefing": "Markets slipped slightly today, with the NASDAQ down 0.5% and the S&P 500 down 0.4%, which is a neutral, low-conviction session. With only about $128 in cash, there isn't enough to open a meaningful new position even though two slots are open, so we are holding all eight positions and letting the automatic stop-losses and profit targets manage them. Most of today's top candidates (cybersecurity names like CRWD, ZS, PANW, NET) are heavily overbought with RSI above 75, which makes chasing them risky anyway.",
+  "briefing": "Stocks slipped modestly today, with the NASDAQ down 0.7% and the S&P 500 down 0.6%, which counts as a neutral session rather than a sell-off. The portfolio is already fully invested with only $128 in cash, which is below the $500 needed to open a new position, so I'm holding all 8 positions and letting the automatic stop-losses and profit targets do their job. Several strong candidates showed up today (DDOG, IONQ, FSLY), but there's no reason to sell a working position just to buy one of them on a flat day.",
   "daily_lesson": {
-    "term": "Cash Drag / Fully Invested Portfolio",
-    "explanation_en": "When almost all of a portfolio's money is already invested, there is little cash left to buy new opportunities, even when attractive stocks appear. This is the trade-off of being fully invested: you capture more of the market's gains, but you lose flexibility. To add a new position, an investor would have to sell an existing one first, so it only makes sense when the new idea is clearly better than something already held.",
-    "explanation_zh": "當投資組合幾乎全數資金已經入市，即使出現吸引的投資機會，手頭亦沒有足夠現金加倉。這正是「全倉」策略的取捨：可以更充分地捕捉市場升幅，但同時失去靈活性。若要建立新倉位，就必須先沽出現有持股，因此只有在新標的明顯優於現有持倉時，換馬才有意義。"
+    "term": "Fully Invested",
+    "explanation_en": "A portfolio is fully invested when almost all of its money is in stocks and very little is left as cash. That lets you capture more of the market's gains, but it also means you can't jump on new opportunities without first selling something you already own. On a quiet, slightly down day like today, it's often better to hold than to sell a good position just to buy a new one.",
+    "explanation_zh": "「全數入市」是指投資組合幾乎所有資金都已投放於股票，手頭現金所剩無幾。好處是能夠更充分受惠於大市升勢，但遇上新機會時，就必須先沽出現有持倉才能騰出資金。在今日這類淡靜、輕微下跌的市況下，與其為了追入新股而沽出表現良好的持倉，按兵不動往往是更穩妥的做法。"
   },
   "market_education": {
-    "summary_en": "Stocks drifted modestly lower in a quiet, holiday-thinned session between Christmas and New Year, with no major catalyst driving the move. Light year-end trading volume often produces small, directionless swings as investors rebalance portfolios and lock in gains for tax purposes. No specific news headlines were provided today, so this move looks like routine year-end positioning rather than a reaction to a particular event.",
-    "summary_zh": "在聖誕至新年之間的假期淡市中，美股窄幅回軟，市場並無明顯催化因素主導走勢。年底成交清淡，投資者普遍進行組合再平衡及為報稅而鎖定獲利，往往令指數出現小幅、方向不明的波動。今日並無具體新聞頭條可供參考，走勢較似是年結前的例行調倉，而非對個別事件的反應。",
+    "summary_en": "US stocks drifted lower in a quiet session, with the NASDAQ down 0.7% and the S&P 500 down 0.6%. The move fits typical year-end trading, when many investors are away, volumes are low and some funds take profits or rebalance before the calendar turns. No news headlines came with today's data, so I can't link the dip to a specific event; it looks more like a gentle pullback than a change in direction.",
+    "summary_zh": "美股今日窄幅回落，納指跌0.7%，標普500指數跌0.6%。年底假期市況淡靜，成交偏低，部分基金趁年結前獲利回吐或調整倉位，令大市輕微受壓。由於今日未有相關新聞資料，暫時未能將跌幅歸因於特定消息；整體走勢較似溫和回吐，而非趨勢逆轉。",
     "sources": []
   },
   "trades": [],
