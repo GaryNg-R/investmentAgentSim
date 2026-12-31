@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "briefing": "Stocks slipped on the last trading day of the year, with the NASDAQ down 1.0% and the S&P 500 down 0.9%. That is a neutral-to-soft session, not a clear risk-on signal. With only $128 in cash, below the $500 minimum for a new buy, I am holding all 8 positions and leaving the 2 open slots empty. The automatic stop-losses and profit targets will handle any exits.",
+  "briefing": "Stocks fell slightly on the last trading day of the year: NASDAQ was down 1.0% and the S&P 500 was down 0.9%, which counts as a neutral day. Cash is only $128, well below the $500 minimum for a new buy, so I made no trades even though 2 slots are open. The 8 current positions stay in place, and their automatic stop-losses and profit targets keep running.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the return you give up when part of a portfolio sits in cash instead of being invested. Here, only $128 out of about $16,656 is in cash, under 1%, so the drag is tiny. That small balance is also too little to open a sensible new position, which is why holding is the right call today.",
-    "explanation_zh": "「現金拖累」是指投資組合中有部分資金停留在現金、未有投入市場，因而少賺的回報。目前組合約16,656美元之中只有約128美元現金，佔比不足1%，拖累影響輕微。不過這筆金額亦不足以建立合理的新倉位，所以今日按兵不動是合理的決定。"
+    "term": "Cash Drag / Minimum Position Size",
+    "explanation_en": "When an account has only a little spare cash, buying a new stock with it would create a position too small to matter, and it would also add to how many stocks you have to track. Setting a minimum trade size, here $500, keeps every position big enough to affect results. Holding a small amount of cash is fine and doesn't mean the strategy is failing.",
+    "explanation_zh": "當帳戶只剩少量閒置現金時，勉強買入新股只會建立一個比重過小、對整體回報影響甚微的倉位，同時增加管理負擔。設定最低交易金額（例如500美元），可確保每個持倉都具備足夠份量影響組合表現。持有少量現金屬正常現象，並不代表策略失效。"
   },
   "market_education": {
-    "summary_en": "Major US indexes fell modestly on the final session of 2026, with the NASDAQ down about 1.0% and the S&P 500 down about 0.9%. Year-end sessions often see light trading volume and some portfolio rebalancing or tax-related selling, which can push prices down without any major news. No specific headlines were provided for today, so this move is best read as ordinary year-end drift rather than a change in the market's direction.",
-    "summary_zh": "美股於2026年最後一個交易日小幅回落，納指跌約1.0%，標普500指數跌約0.9%。年底成交普遍清淡，加上機構調整倉位及稅務相關沽盤，即使沒有重大消息，指數亦容易受壓。由於今日未有具體新聞可供引用，這次回調較宜視為年結期間的正常波動，而非市況逆轉的訊號。",
+    "summary_en": "Both major indexes slipped about 1% on December 31. That kind of move is common on the last day of the year, when trading is thin and some investors sell to lock in gains or rebalance. No news headlines came with today's data, so we can't point to one specific cause, and a drop this size is still normal daily movement rather than a change in trend.",
+    "summary_zh": "美股於12月31日年度最後一個交易日小幅回落，納指及標普500指數均跌約1%。年末成交淡靜，部分投資者趁機獲利了結或調整持倉比重，屬季節性常見走勢。由於今日未有相關新聞資料，難以歸因於單一消息；以跌幅計，仍屬正常日內波動，未見趨勢逆轉跡象。",
     "sources": []
   },
   "trades": [],
