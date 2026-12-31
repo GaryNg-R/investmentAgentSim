@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "briefing": "Both the NASDAQ and the S&P 500 fell 0.8% on the last trading day of 2026, so the market is neutral to slightly soft. Only $128 in cash is free, well under the $500 minimum for a new buy, so I am holding all 8 positions and leaving the 2 open slots empty. The stop-losses and profit targets still protect each holding, and I'll put new money to work on a clear risk-on day with candidates like HAWK, RGC or ESTC.",
+  "daily_lesson": {
+    "term": "Cash Position",
+    "explanation_en": "Your cash position is the money in a portfolio that isn't invested in any stock yet. When nearly all of it is already invested, like the $128 left here, you can't buy new stocks without selling something first. That's fine when your current holdings are doing well. Keeping a small amount of cash on hand lets you act when a better opportunity shows up.",
+    "explanation_zh": "現金倉位是指組合中尚未投入任何股票的資金。當資金幾乎已全數投入，例如現時只剩下128美元，若要買入新股份，就必須先沽出部分持倉。如果現有持股表現理想，這並無不妥。手上保留少量現金，則可在出現更好的機會時及時出手。"
+  },
+  "market_education": {
+    "summary_en": "US stocks drifted lower on the final trading day of 2026, with the NASDAQ and S&P 500 both down about 0.8%. No news headlines were provided today, so no single cause can be confirmed. Even, broad declines like this on the last day of the year often come from routine year-end trading, such as investors locking in gains or rebalancing, rather than from a fresh shock.",
+    "summary_zh": "美股於2026年最後一個交易日普遍回落，納斯達克及標普500指數同步下跌約0.8%。由於今日未有相關新聞資料，暫時難以確定具體觸發因素。年結日出現這類齊跌、跌幅溫和的走勢，往往與年終的例行操作有關，例如投資者鎖定利潤或調整倉位，而非市場受到新的衝擊。",
+    "sources": []
+  },
+  "trades": [],
+  "outcomes": {
+    "total_value": 16656.28757238388,
+    "cash": 128.28756093978882,
+    "pnl_dollar": 6656.287572383881,
+    "pnl_pct": 66.56287572383881,
+    "positions": [
+      {
+        "ticker": "QQQ",
+        "shares": 3.0,
+        "avg_cost": 656.2000122070312
+      },
+      {
+        "ticker": "EAT",
+        "shares": 13.0,
+        "avg_cost": 148.22999572753906
+      },
+      {
+        "ticker": "OLED",
+        "shares": 22.0,
+        "avg_cost": 93.55000305175781
+      },
+      {
+        "ticker": "WT",
+        "shares": 79.0,
+        "avg_cost": 19.59000015258789
+      },
+      {
+        "ticker": "ROAD",
+        "shares": 23.0,
+        "avg_cost": 113.6500015258789
+      },
+      {
+        "ticker": "INOD",
+        "shares": 23.0,
+        "avg_cost": 111.44999694824219
+      },
+      {
+        "ticker": "IRDM",
+        "shares": 40.0,
+        "avg_cost": 48.459999084472656
+      },
+      {
+        "ticker": "TWST",
+        "shares": 15.0,
+        "avg_cost": 127.4000015258789
+      }
+    ]
+  }
+}
