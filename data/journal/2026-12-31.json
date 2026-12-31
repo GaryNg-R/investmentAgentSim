@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "briefing": "Stocks slipped slightly on the last trading day of the year, with the NASDAQ down 0.5% and the S&P 500 down 0.4%, so there was no clear direction. We hold only $128 in cash, which is below the $500 needed to buy, so we are making no new trades and keeping all eight positions. Our automatic stop-loss and profit-target rules will continue to watch them.",
+  "briefing": "Markets fell on the last trading day of the year, with the NASDAQ down 1.1% and the S&P 500 down 0.9%, so the screener returned no candidates. Cash is only $128, well below the $500 buy threshold, so we are holding all 8 positions unchanged. The automatic stop-losses and profit targets stay in place to manage risk.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag happens when part of a portfolio sits in cash and earns little or nothing while the rest is invested. Here only about 0.8% of the portfolio is cash, so the drag is tiny, and that small amount is too little to open a sensible new position. Waiting is better than forcing a trade just to use up leftover cash.",
-    "explanation_zh": "「現金拖累」是指投資組合中有部分資金以現金形式閒置，回報極低甚至沒有，從而拖低整體表現。目前組合內現金只佔約0.8%，拖累影響輕微，而且這筆金額太少，不足以建立合理的新倉位。與其為了用盡餘下現金而勉強入市，不如耐心等待更好的時機。"
+    "term": "Risk-Off",
+    "explanation_en": "A 'risk-off' day is when investors move away from riskier assets like growth stocks and into safer ones, so major indexes fall together. On days like this, a careful investor usually holds off on new purchases and waits for conditions to improve rather than trying to buy the dip right away.",
+    "explanation_zh": "「避險情緒」（Risk-Off）是指投資者減持增長股等較高風險資產，轉投較穩健的資產，導致主要指數同步下跌。遇上這類交易日，審慎的投資者通常會暫緩建倉，待市況好轉才入市，而非急於趁低吸納。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted slightly lower on December 31, with the NASDAQ down 0.5% and the S&P 500 down 0.4%, a typical quiet move for the final session of the year. Trading volume is usually thin on New Year's Eve, and some investors sell winners to lock in gains for tax or portfolio reasons, which can push prices down a little without any major news. Momentum was strongest in metals and mining names such as copper, gold and silver producers, while large tech stocks like NVDA, META, AMD and AMZN stayed below their 20-day averages, a sign of rotation away from megacap tech. No headlines were provided for today, so this summary does not cite any.",
-    "summary_zh": "美股在12月31日全年最後一個交易日輕微回軟，納指跌0.5%，標普500指數跌0.4%，屬年結前典型的淡靜走勢。除夕成交普遍疏落，部分投資者趁年底獲利回吐或調整倉位，即使沒有重大消息，股價亦會輕微受壓。資金動能集中於銅、金、銀等金屬及礦業股，而NVDA、META、AMD及AMZN等大型科技股仍處於20日均線之下，反映資金正從超大型科技股輪動。今日未有提供新聞資料，故此未有引述任何標題。",
+    "summary_en": "US stocks fell across the board on the last trading session of 2026: the NASDAQ dropped 1.1% and the S&P 500 lost 0.9%. No news headlines came through in today's data, so we can't point to a specific cause. Year-end sessions often trade on thin volume, with investors rebalancing portfolios and selling winners for tax reasons, but treat that as general background rather than a confirmed explanation for today.",
+    "summary_zh": "2026年最後一個交易日，美股全線受壓，納斯達克指數下跌1.1%，標普500指數回落0.9%。由於今日數據未附帶相關新聞標題，暫時無法確定具體觸發因素。年結時段成交一般較為淡靜，投資者或會調整倉位、為稅務考慮沽售獲利股份，但這只屬一般背景，未能確認為今日下跌的原因。",
     "sources": []
   },
   "trades": [],
