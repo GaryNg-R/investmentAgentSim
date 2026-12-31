@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "briefing": "Markets fell today, with the NASDAQ down 1.2% and the S&P 500 down 1.1%. No stocks passed the screen and cash is only $128, so we are holding all 8 positions and leaving the automatic stop-losses and profit targets in place. The portfolio is up 66.6% overall.",
+  "briefing": "Stocks slipped on the last trading day of the year, with the NASDAQ down 1.0% and the S&P 500 down 0.9%. That is a neutral-to-soft session, not a clear risk-on signal. With only $128 in cash, below the $500 minimum for a new buy, I am holding all 8 positions and leaving the 2 open slots empty. The automatic stop-losses and profit targets will handle any exits.",
   "daily_lesson": {
-    "term": "Risk-Off",
-    "explanation_en": "A risk-off day is when investors get cautious and sell riskier assets like stocks, so most stock indexes fall together. On these days it's usually smarter not to open new positions and to let your existing safety rules, like stop-losses, do their job. When the market turns risk-on again, you can put money back to work.",
-    "explanation_zh": "「避險情緒」(Risk-Off) 指投資者轉趨審慎，沽出股票等高風險資產，各大指數因而齊跌。在這類日子，一般不宜貿然開新倉，應讓止蝕位等既定風險管理機制發揮作用。待市場重拾升勢、風險胃納回升時，再部署資金入市。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the return you give up when part of a portfolio sits in cash instead of being invested. Here, only $128 out of about $16,656 is in cash, under 1%, so the drag is tiny. That small balance is also too little to open a sensible new position, which is why holding is the right call today.",
+    "explanation_zh": "「現金拖累」是指投資組合中有部分資金停留在現金、未有投入市場，因而少賺的回報。目前組合約16,656美元之中只有約128美元現金，佔比不足1%，拖累影響輕微。不過這筆金額亦不足以建立合理的新倉位，所以今日按兵不動是合理的決定。"
   },
   "market_education": {
-    "summary_en": "Major US indexes fell more than 1% on the last trading day of 2026, with tech stocks dropping slightly more than the broader market. No news headlines came with today's data, so we can't name a specific cause. Year-end moves are often driven by portfolio rebalancing, investors selling losing stocks to lower their taxes, and thin holiday trading that makes price swings bigger.",
-    "summary_zh": "2026年最後一個交易日，美股主要指數均跌逾1%，科技股跌幅略大於大市。今日數據未附新聞標題，因此無法指出具體原因。年底市況往往受資金調倉、為節稅而沽出蝕錢股份，以及假期前後成交淡薄所影響，令波幅擴大。",
+    "summary_en": "Major US indexes fell modestly on the final session of 2026, with the NASDAQ down about 1.0% and the S&P 500 down about 0.9%. Year-end sessions often see light trading volume and some portfolio rebalancing or tax-related selling, which can push prices down without any major news. No specific headlines were provided for today, so this move is best read as ordinary year-end drift rather than a change in the market's direction.",
+    "summary_zh": "美股於2026年最後一個交易日小幅回落，納指跌約1.0%，標普500指數跌約0.9%。年底成交普遍清淡，加上機構調整倉位及稅務相關沽盤，即使沒有重大消息，指數亦容易受壓。由於今日未有具體新聞可供引用，這次回調較宜視為年結期間的正常波動，而非市況逆轉的訊號。",
     "sources": []
   },
   "trades": [],
