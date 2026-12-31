@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "briefing": "Both the NASDAQ and the S&P 500 fell 0.8% on the last trading day of 2026, so the market is neutral to slightly soft. Only $128 in cash is free, well under the $500 minimum for a new buy, so I am holding all 8 positions and leaving the 2 open slots empty. The stop-losses and profit targets still protect each holding, and I'll put new money to work on a clear risk-on day with candidates like HAWK, RGC or ESTC.",
+  "briefing": "Stocks slipped slightly on the last trading day of the year, with the NASDAQ down 0.5% and the S&P 500 down 0.4%, so there was no clear direction. We hold only $128 in cash, which is below the $500 needed to buy, so we are making no new trades and keeping all eight positions. Our automatic stop-loss and profit-target rules will continue to watch them.",
   "daily_lesson": {
-    "term": "Cash Position",
-    "explanation_en": "Your cash position is the money in a portfolio that isn't invested in any stock yet. When nearly all of it is already invested, like the $128 left here, you can't buy new stocks without selling something first. That's fine when your current holdings are doing well. Keeping a small amount of cash on hand lets you act when a better opportunity shows up.",
-    "explanation_zh": "現金倉位是指組合中尚未投入任何股票的資金。當資金幾乎已全數投入，例如現時只剩下128美元，若要買入新股份，就必須先沽出部分持倉。如果現有持股表現理想，這並無不妥。手上保留少量現金，則可在出現更好的機會時及時出手。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag happens when part of a portfolio sits in cash and earns little or nothing while the rest is invested. Here only about 0.8% of the portfolio is cash, so the drag is tiny, and that small amount is too little to open a sensible new position. Waiting is better than forcing a trade just to use up leftover cash.",
+    "explanation_zh": "「現金拖累」是指投資組合中有部分資金以現金形式閒置，回報極低甚至沒有，從而拖低整體表現。目前組合內現金只佔約0.8%，拖累影響輕微，而且這筆金額太少，不足以建立合理的新倉位。與其為了用盡餘下現金而勉強入市，不如耐心等待更好的時機。"
   },
   "market_education": {
-    "summary_en": "US stocks drifted lower on the final trading day of 2026, with the NASDAQ and S&P 500 both down about 0.8%. No news headlines were provided today, so no single cause can be confirmed. Even, broad declines like this on the last day of the year often come from routine year-end trading, such as investors locking in gains or rebalancing, rather than from a fresh shock.",
-    "summary_zh": "美股於2026年最後一個交易日普遍回落，納斯達克及標普500指數同步下跌約0.8%。由於今日未有相關新聞資料，暫時難以確定具體觸發因素。年結日出現這類齊跌、跌幅溫和的走勢，往往與年終的例行操作有關，例如投資者鎖定利潤或調整倉位，而非市場受到新的衝擊。",
+    "summary_en": "US stocks drifted slightly lower on December 31, with the NASDAQ down 0.5% and the S&P 500 down 0.4%, a typical quiet move for the final session of the year. Trading volume is usually thin on New Year's Eve, and some investors sell winners to lock in gains for tax or portfolio reasons, which can push prices down a little without any major news. Momentum was strongest in metals and mining names such as copper, gold and silver producers, while large tech stocks like NVDA, META, AMD and AMZN stayed below their 20-day averages, a sign of rotation away from megacap tech. No headlines were provided for today, so this summary does not cite any.",
+    "summary_zh": "美股在12月31日全年最後一個交易日輕微回軟，納指跌0.5%，標普500指數跌0.4%，屬年結前典型的淡靜走勢。除夕成交普遍疏落，部分投資者趁年底獲利回吐或調整倉位，即使沒有重大消息，股價亦會輕微受壓。資金動能集中於銅、金、銀等金屬及礦業股，而NVDA、META、AMD及AMZN等大型科技股仍處於20日均線之下，反映資金正從超大型科技股輪動。今日未有提供新聞資料，故此未有引述任何標題。",
     "sources": []
   },
   "trades": [],
