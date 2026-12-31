@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "briefing": "Stocks fell broadly on the last trading day of the year: the NASDAQ dropped 1.5% and the S&P 500 lost 1.3%. That counts as a risk-off day, the screener returned no candidates, and cash is only $128, so no new buys were made. All 8 positions stay open, and the automatic stop-loss and profit-target rules will still handle any exits.",
+  "briefing": "Markets fell today, with the NASDAQ down 1.2% and the S&P 500 down 1.1%. No stocks passed the screen and cash is only $128, so we are holding all 8 positions and leaving the automatic stop-losses and profit targets in place. The portfolio is up 66.6% overall.",
   "daily_lesson": {
     "term": "Risk-Off",
-    "explanation_en": "A risk-off day is when investors get nervous and sell riskier assets like growth stocks, often moving money into safer places. On days like this, it is usually smarter to hold off on new buys and let existing protective rules, like stop-losses, do their job. Waiting for calmer or stronger market conditions before buying helps avoid catching a falling price.",
-    "explanation_zh": "「避險情緒」（Risk-Off）是指投資者轉趨審慎，沽售增長股等較高風險資產，並將資金轉移至較安全的地方。在這類交易日，暫停建立新倉位通常較為明智，讓止蝕等既有風控機制發揮作用。待市況回穩或轉強後才入市，有助避免「接飛刀」。"
+    "explanation_en": "A risk-off day is when investors get cautious and sell riskier assets like stocks, so most stock indexes fall together. On these days it's usually smarter not to open new positions and to let your existing safety rules, like stop-losses, do their job. When the market turns risk-on again, you can put money back to work.",
+    "explanation_zh": "「避險情緒」(Risk-Off) 指投資者轉趨審慎，沽出股票等高風險資產，各大指數因而齊跌。在這類日子，一般不宜貿然開新倉，應讓止蝕位等既定風險管理機制發揮作用。待市場重拾升勢、風險胃納回升時，再部署資金入市。"
   },
   "market_education": {
-    "summary_en": "US stocks fell on December 31, with the NASDAQ down 1.5% and the S&P 500 down 1.3%, so the selling hit the whole market rather than a few sectors. The tech-heavy NASDAQ fell more than the S&P 500, which fits investors pulling back from riskier growth stocks. No news headlines came with today's data, so this summary describes the price moves only and does not claim a specific cause.",
-    "summary_zh": "美股於12月31日全線下挫，納斯達克指數下跌1.5%，標普500指數亦回落1.3%，顯示沽壓遍及整體市場，並非集中於個別板塊。以科技股為主的納指跌幅大於標普500，反映投資者減持較高風險的增長股。由於今日數據未附帶相關新聞標題，本摘要僅描述指數走勢，不推斷具體原因。",
+    "summary_en": "Major US indexes fell more than 1% on the last trading day of 2026, with tech stocks dropping slightly more than the broader market. No news headlines came with today's data, so we can't name a specific cause. Year-end moves are often driven by portfolio rebalancing, investors selling losing stocks to lower their taxes, and thin holiday trading that makes price swings bigger.",
+    "summary_zh": "2026年最後一個交易日，美股主要指數均跌逾1%，科技股跌幅略大於大市。今日數據未附新聞標題，因此無法指出具體原因。年底市況往往受資金調倉、為節稅而沽出蝕錢股份，以及假期前後成交淡薄所影響，令波幅擴大。",
     "sources": []
   },
   "trades": [],
