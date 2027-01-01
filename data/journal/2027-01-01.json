@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "briefing": "Stocks fell about 1% across the board, with the NASDAQ down 1.0% and the S&P 500 down 0.9%, which counts as a neutral-to-soft day. We have only $128 in cash, well below the $500 needed to buy, so we are holding all 8 positions and letting the automatic stop-losses and profit targets manage them. Many mining and materials names (SCCO, TECK, SBSW, ERO) show strong buy signals, and we will look at them again once there is cash to spend and the market turns clearly positive.",
+  "briefing": "Stocks slipped modestly today, with the NASDAQ down 1.0% and the S&P 500 down 0.9%. That is a neutral day, not a clear risk-on or risk-off signal. Only $128 in cash is left, well below the $500 buy threshold, so I'm holding all 8 positions and letting the automatic stop-losses and profit targets work.",
   "daily_lesson": {
     "term": "Dry Powder",
-    "explanation_en": "Dry powder is cash an investor keeps on hand so they can buy when a good opportunity appears. Today our cash is too small to open a new position, so the right move is to wait rather than force a trade on a down day. When positions hit their profit targets and sell, the cash returned becomes new dry powder for the next strong buy signal.",
-    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者預留的現金，以便在出現良好機會時隨時入市。今日組合現金太少，不足以建立新倉，因此在市況偏弱的日子耐心等候，比勉強交易更為合適。當持倉觸及止賺目標沽出後，回籠的資金便會成為新的「乾火藥」，留待下一個強勁買入訊號出現時再部署。"
+    "explanation_en": "\"Dry powder\" is the cash an investor keeps ready to put to work when a good opportunity comes along. With almost all capital already invested and only a little cash left, the right move on a neutral day is to wait rather than force a small, low-conviction buy. Keeping cash for a strong setup is usually better than spending it on an average one.",
+    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者預留、隨時可以出擊的現金。當資金已差不多全數投入、手頭現金所剩無幾，遇上方向不明的交易日，較好的做法是耐心等候，而不是勉強買入信心不足的小額倉位。把現金留待真正的好機會，通常勝過花在普通的機會上。"
   },
   "market_education": {
-    "summary_en": "Major US indexes slipped almost evenly today, with the NASDAQ down 1.0% and the S&P 500 down 0.9%, a pattern that points to broad selling rather than a shock in one sector. No news headlines were provided for this session, so no single cause can be named, but quiet selling around the year-end holidays often comes from thin trading and investors locking in gains. Inside the screened list, metals and mining stocks such as copper, silver and gold names kept bullish signals while large tech names like NVDA and INTC stayed weak, which suggests money is moving from tech into commodities.",
-    "summary_zh": "美股主要指數今日同步小幅回落，納斯達克指數跌1.0%，標普500指數跌0.9%，屬於大市普遍沽壓，而非個別板塊受衝擊。本交易日未有相關新聞標題可供引述，因此無法指出單一誘因；不過，年末假期前後成交淡靜，加上投資者獲利回吐，往往會帶來這類溫和調整。從篩選名單所見，銅、銀及金礦等資源股技術訊號仍然偏強，而NVDA、INTC等大型科技股則持續疲弱，反映資金有從科技股轉向商品板塊的跡象。",
+    "summary_en": "Major US indexes drifted lower in a quiet session, with the NASDAQ off about 1.0% and the S&P 500 off about 0.9%. No headlines were provided today, so there is no specific news catalyst to point to. Thin holiday trading and some year-end selling to lock in gains often cause small, directionless moves like this.",
+    "summary_zh": "美股主要指數今日窄幅回落，納指跌約1.0%，標普500指數跌約0.9%。今日未有相關新聞資料，難以指出具體的催化因素。假期前後成交淡薄，加上年底有資金鎖定利潤，往往令市場出現這類方向不明的輕微波動。",
     "sources": []
   },
   "trades": [],
