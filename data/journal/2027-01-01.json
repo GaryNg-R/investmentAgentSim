@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "briefing": "Stocks slipped on the first trading day of 2027: the NASDAQ fell 1.0% and the S&P 500 fell 0.9%, so today reads as neutral to mildly weak. We are holding all 8 positions and making no trades. There is only $128 in cash, which is below the $500 buy threshold, and nothing about today is a strong risk-on signal that would justify selling a position to buy something new.",
+  "briefing": "US stocks slipped about 1% in the latest session, a mild pullback that doesn't clearly point up or down. We have only $128 in cash, well below the $500 minimum for a new buy, so we're holding all 8 positions and letting the automatic stop-loss and profit-target rules manage them. The portfolio is up 66.6% overall, and we'll wait for a clearly strong market day before buying again.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag is the return you give up by holding money that is not invested. It is also why you need some cash on hand: with only $128 available, we cannot buy a meaningful position today, even with 2 open slots. Keeping a small cash buffer and waiting for a strong setup is usually better than forcing a trade on an average day.",
-    "explanation_zh": "「現金拖累」是指持有未投資的現金而錯失的潛在回報。但這也正說明了保留適量現金的重要性：目前可用資金只有128美元，即使尚有兩個空置倉位，今日也無法建立有意義的持倉。與其在平淡的日子勉強入市，不如保留少量現金，等待更明確的買入時機，通常是更穩健的做法。"
+    "term": "Sector Rotation",
+    "explanation_en": "Sector rotation is when investors move money out of one part of the market, such as technology, and into another, such as mining or energy, usually because they expect the second group to do better next. It can happen even when the overall market barely moves, with some groups rising while others fall. Watching which sectors are gaining or losing momentum helps you spot where money is heading.",
+    "explanation_zh": "板塊輪動是指投資者將資金從某一板塊（例如科技股）撤出，轉投另一板塊（例如礦業或能源股），通常是因為預期後者表現會更佳。即使大市升跌不大，這種情況亦可能出現，部分板塊上升的同時，另一些板塊則下跌。留意哪些板塊的動能正在增強或減弱，有助判斷資金流向。"
   },
   "market_education": {
-    "summary_en": "Major US indexes opened the new year a little lower, with the NASDAQ down 1.0% and the S&P 500 down 0.9%. Broad, modest declines like this often reflect investors rebalancing portfolios and taking profits after a strong year rather than reacting to one specific event. The screener also shows strength in metals and mining names such as copper and silver producers while large tech stocks stayed weak, but no news headlines were provided today to pin down a specific cause.",
-    "summary_zh": "美股於新年首個交易日輕微回落，納指跌1.0%，標普500指數跌0.9%。這類溫和而普遍的跌幅，往往反映投資者在強勁的一年過後重新調整倉位、鎖定獲利，而非針對單一事件的反應。從篩選結果來看，銅、銀等金屬礦業股走勢相對強勁，而大型科技股則持續疲弱；不過今日未有提供新聞標題，難以確指具體催化因素。",
+    "summary_en": "The NASDAQ fell 1.0% and the S&P 500 fell 0.9% in the latest session, a modest and broad pullback rather than a sharp sell-off. No news headlines came with today's data, so we can't point to a specific cause, and it would be a guess to name one. The screened list does show a pattern: metals and mining names (SCCO, TECK, FCX, HBM, ERO) had strong momentum, while large tech and crypto-linked stocks (NVDA, INTC, IREN, CIFR) fell below their 20-day averages, which suggests money moving out of tech and into commodities.",
+    "summary_zh": "最近一個交易日，納斯達克指數下跌1.0%，標普500指數下跌0.9%，屬溫和而普遍的回吐，並非急挫。由於今日數據未附帶任何新聞標題，無法指出具體原因，貿然歸因只會流於猜測。不過從篩選名單可見明顯趨勢：金屬及礦業股（SCCO、TECK、FCX、HBM、ERO）動能強勁，而大型科技股及加密貨幣相關股（NVDA、INTC、IREN、CIFR）則跌穿20日均線，反映資金有從科技板塊流向商品板塊的跡象。",
     "sources": []
   },
   "trades": [],
