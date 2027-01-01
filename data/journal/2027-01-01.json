@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "briefing": "Stocks fell about 1% across the board, a mild, neutral pullback rather than a clear risk-off signal. The portfolio is up 66.6% with 8 positions, and only $128 is left in cash, which is below the $500 minimum for a new buy, so we are holding everything and keeping the 2 open slots empty for now. Existing positions stay in place, and the automatic stop-loss and profit-target rules will handle exits.",
+  "briefing": "Markets slipped about 1% across the board (NASDAQ -1.0%, S&P 500 -0.9%), which counts as a neutral-to-soft day rather than a real risk-off move. With only $128 in cash, well below the $500 buy threshold, there is nothing to put to work even though 2 slots are open. We are holding all 8 positions and letting the automatic stop-losses and profit targets do their job.",
   "daily_lesson": {
-    "term": "Fully Invested",
-    "explanation_en": "A portfolio is 'fully invested' when almost all of its money is already in stocks and very little cash is left. That means it can't buy new opportunities without first selling something, so on an ordinary down day the sensible choice is usually to hold and let your existing rules do the work. Cash freed up later by profit targets or stop-losses can then go to the best new setups.",
-    "explanation_zh": "「全倉投資」是指投資組合的資金幾乎全部已投入股票，手頭現金所剩無幾。在這種情況下，除非先沽出部分持股，否則無法再捕捉新機會；因此遇上一般的下跌日子，較明智的做法通常是按兵不動，讓既定的止蝕及止賺規則自行運作。日後觸發止賺或止蝕而釋出的現金，可再投放於最佳的新機會。"
+    "term": "Cash Drag",
+    "explanation_en": "Cash drag is the return you give up by holding uninvested cash, though when the cash balance is very small the effect barely matters. Today the portfolio has only $128 in cash, too little to open a properly sized new position. So the right move is to wait rather than force a tiny trade that adds costs without meaningfully changing returns.",
+    "explanation_zh": "「現金拖累」是指持有未投資現金而少賺的回報，不過當現金結餘極少時，影響微乎其微。今日組合只剩約128美元現金，不足以建立合理規模的新倉位。與其為入市而勉強進行小額交易、徒增成本卻對回報幫助不大，耐心等待才是更明智的做法。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ fell 1.0% and the S&P 500 fell 0.9%, a broad but modest decline with no single sharp sell-off behind it. No news headlines were provided today, so no specific cause can be named; moves of this size often come from profit-taking and thin trading around year-end. Momentum names in copper and precious metals (SCCO, TECK, FCX, PSLV) kept their bullish signals, while large-cap tech such as NVDA and INTC stayed weak.",
-    "summary_zh": "納斯達克指數今日下跌1.0%，標普500指數回落0.9%，跌勢普遍但溫和，並非恐慌性拋售。今日未有相關新聞標題可供引用，因此難以指出單一成因；這種幅度的波動，往往源於年結前後的獲利回吐及交投淡靜。銅及貴金屬板塊（如SCCO、TECK、FCX、PSLV）的動能訊號依然偏強，而NVDA、INTC等大型科技股則繼續疲弱。",
+    "summary_en": "US stocks edged lower, with the NASDAQ down 1.0% and the S&P 500 down 0.9%, a modest pullback that was fairly even across the broad market. No news headlines were provided today, so we can't pin the move on a specific catalyst. Dips of this size are routine around the year-end holiday, when trading volume is thin and investors often rebalance portfolios or sell for tax reasons.",
+    "summary_zh": "美股今日小幅回落，納斯達克指數下跌1.0%，標普500指數跌0.9%，整體跌幅溫和，各板塊表現相若。由於今日未有相關新聞資料，暫時未能確定具體觸發因素。年底假期前後成交清淡，加上投資者調整倉位及為稅務目的沽貨，這類幅度的回調屬常見現象。",
     "sources": []
   },
   "trades": [],
