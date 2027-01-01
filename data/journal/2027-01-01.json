@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "briefing": "US stocks slipped about 1% in the latest session, a mild pullback that doesn't clearly point up or down. We have only $128 in cash, well below the $500 minimum for a new buy, so we're holding all 8 positions and letting the automatic stop-loss and profit-target rules manage them. The portfolio is up 66.6% overall, and we'll wait for a clearly strong market day before buying again.",
+  "briefing": "Stocks slipped about 1% today (NASDAQ -1.0%, S&P 500 -0.9%), a mild pullback that doesn't count as a clear risk-off signal. We have only $128 in cash, well below the $500 needed to buy, so we're holding all 8 positions and leaving the 2 open slots empty. The automatic stop-loss and profit-target rules will handle exits. The portfolio is up 66.6% overall.",
   "daily_lesson": {
-    "term": "Sector Rotation",
-    "explanation_en": "Sector rotation is when investors move money out of one part of the market, such as technology, and into another, such as mining or energy, usually because they expect the second group to do better next. It can happen even when the overall market barely moves, with some groups rising while others fall. Watching which sectors are gaining or losing momentum helps you spot where money is heading.",
-    "explanation_zh": "板塊輪動是指投資者將資金從某一板塊（例如科技股）撤出，轉投另一板塊（例如礦業或能源股），通常是因為預期後者表現會更佳。即使大市升跌不大，這種情況亦可能出現，部分板塊上升的同時，另一些板塊則下跌。留意哪些板塊的動能正在增強或減弱，有助判斷資金流向。"
+    "term": "Dry Powder",
+    "explanation_en": "'Dry powder' means cash an investor keeps on hand, ready to use when a good opportunity comes along. Our portfolio is almost fully invested, with only $128 in cash, so we can't add new positions today even though several stocks scored highly. Keeping some cash in reserve gives you room to act when the market offers better entry points.",
+    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者手上預留、隨時可以動用的現金，用來把握合適的入市時機。目前組合資金幾乎全數投入，只剩約128美元現金，所以即使今日有多隻高分股票，也無法建立新倉。適當保留現金，才能在市場出現更好的入場價位時靈活出擊。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ fell 1.0% and the S&P 500 fell 0.9% in the latest session, a modest and broad pullback rather than a sharp sell-off. No news headlines came with today's data, so we can't point to a specific cause, and it would be a guess to name one. The screened list does show a pattern: metals and mining names (SCCO, TECK, FCX, HBM, ERO) had strong momentum, while large tech and crypto-linked stocks (NVDA, INTC, IREN, CIFR) fell below their 20-day averages, which suggests money moving out of tech and into commodities.",
-    "summary_zh": "最近一個交易日，納斯達克指數下跌1.0%，標普500指數下跌0.9%，屬溫和而普遍的回吐，並非急挫。由於今日數據未附帶任何新聞標題，無法指出具體原因，貿然歸因只會流於猜測。不過從篩選名單可見明顯趨勢：金屬及礦業股（SCCO、TECK、FCX、HBM、ERO）動能強勁，而大型科技股及加密貨幣相關股（NVDA、INTC、IREN、CIFR）則跌穿20日均線，反映資金有從科技板塊流向商品板塊的跡象。",
+    "summary_en": "US stocks eased about 1% across the board today, and the NASDAQ and S&P 500 fell by almost the same amount. That points to broad, light selling rather than a sell-off in one sector. No news headlines came with today's data, so we can't name a specific cause. Pullbacks this size often reflect profit-taking and thin holiday trading around the new year, but that is general context, not a confirmed explanation.",
+    "summary_zh": "美股今日全線小幅回吐約1%，納指與標普500跌幅相若，顯示屬大市普遍輕微沽壓，而非個別板塊急挫。由於今日數據未附帶相關新聞標題，暫無法確認具體觸發因素。年初假期前後成交淡薄，加上部分資金獲利回吐，往往會引發這類溫和調整，但這只屬一般市況背景，並非已證實的原因。",
     "sources": []
   },
   "trades": [],
