@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "briefing": "Stocks slipped a little today, with the NASDAQ down 1.0% and the S&P 500 down 0.9%. That counts as a neutral day, not a real sell-off. We have two open slots but only $128 in cash, well under the $500 minimum for a new buy, so we are holding all eight positions and letting the automatic stop-loss and profit-target rules manage them.",
+  "briefing": "Stocks slipped about 1% across the board today, with the NASDAQ down 1.0% and the S&P 500 down 0.9%, which counts as a neutral-to-soft day. We have only $128 in cash, too little to open a proper new position, so we are keeping all 8 holdings and leaving the 2 empty slots open for a clearer buying day. Our automatic stop-losses and profit targets still protect every position.",
   "daily_lesson": {
-    "term": "Cash Drag",
-    "explanation_en": "Cash drag happens when money sits uninvested and earns little or nothing while the rest of the portfolio is in the market. Our portfolio is almost fully invested, with only $128 left in cash, so cash drag is very small right now. The trade-off is that we have little spare money to buy new opportunities until a current position is sold.",
-    "explanation_zh": "「現金拖累」是指投資組合中未投入市場的閒置資金，回報甚微甚至為零，從而拖低整體表現。目前組合資金幾乎已全數投入，現金僅餘約128美元，因此現金拖累的影響極小。代價是在現有持倉沽出前，可用於捕捉新機會的資金相當有限。"
+    "term": "Dry Powder",
+    "explanation_en": "Dry powder is cash an investor keeps on hand, ready to buy when a good opportunity comes along. Today we had too little dry powder to buy a meaningful new position, so the disciplined choice was to wait rather than force a trade on a soft market day. Holding some cash in reserve lets you act decisively when conditions clearly improve.",
+    "explanation_zh": "「乾火藥」（Dry Powder）指投資者預留的現金，以便在好機會出現時隨時入市。今日手頭現金不足以建立具規模的新倉位，因此在市況偏軟之際，較有紀律的做法是耐心等候，而非勉強交易。保留適量現金儲備，可讓投資者在市況明顯好轉時果斷出擊。"
   },
   "market_education": {
-    "summary_en": "The NASDAQ and S&P 500 both fell about 1% today, a modest pullback with no sign of panic. Markets are usually closed on New Year's Day and trading around the holidays tends to be light, so moves like this often reflect a lack of buyers rather than a real change in outlook. No headlines were provided today, so we cannot name a specific cause and are treating the dip as ordinary day-to-day noise.",
-    "summary_zh": "今日納斯達克及標普500指數均下跌約1%，屬溫和回吐，市場未見恐慌情緒。元旦一般為休市日，假期前後成交普遍清淡，此類波動多反映買盤暫時缺席，而非基本面或市場展望出現轉變。由於今日未有相關新聞資料，無法確定具體觸發因素，因此我們視之為一般的日常波動。",
+    "summary_en": "Major US indexes fell about 1% on the first trading session of 2027. The NASDAQ dropped 1.0% and the S&P 500 fell 0.9%, a broad but orderly pullback rather than a panic sell-off. No specific news headlines came with today's data, so we cannot point to a single cause. Moves like this often follow year-end position adjustments and lighter holiday trading volume.",
+    "summary_zh": "2027年首個交易日，美股主要指數普遍回落約1%，納斯達克指數下跌1.0%，標普500指數則跌0.9%。今次屬於全面但有序的調整，並非恐慌式拋售。由於今日數據未附帶具體新聞標題，難以歸咎於單一因素；不過年結前後的倉位調整及假期成交淡靜，往往會引發這類溫和回吐。",
     "sources": []
   },
   "trades": [],
