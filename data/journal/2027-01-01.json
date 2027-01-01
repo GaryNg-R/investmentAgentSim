@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "briefing": "Stocks slipped modestly today, with the NASDAQ down 1.0% and the S&P 500 down 0.9%. That is a neutral day, not a clear risk-on or risk-off signal. Only $128 in cash is left, well below the $500 buy threshold, so I'm holding all 8 positions and letting the automatic stop-losses and profit targets work.",
+  "briefing": "Stocks fell about 1% across the board, a mild, neutral pullback rather than a clear risk-off signal. The portfolio is up 66.6% with 8 positions, and only $128 is left in cash, which is below the $500 minimum for a new buy, so we are holding everything and keeping the 2 open slots empty for now. Existing positions stay in place, and the automatic stop-loss and profit-target rules will handle exits.",
   "daily_lesson": {
-    "term": "Dry Powder",
-    "explanation_en": "\"Dry powder\" is the cash an investor keeps ready to put to work when a good opportunity comes along. With almost all capital already invested and only a little cash left, the right move on a neutral day is to wait rather than force a small, low-conviction buy. Keeping cash for a strong setup is usually better than spending it on an average one.",
-    "explanation_zh": "「乾火藥」（Dry Powder）是指投資者預留、隨時可以出擊的現金。當資金已差不多全數投入、手頭現金所剩無幾，遇上方向不明的交易日，較好的做法是耐心等候，而不是勉強買入信心不足的小額倉位。把現金留待真正的好機會，通常勝過花在普通的機會上。"
+    "term": "Fully Invested",
+    "explanation_en": "A portfolio is 'fully invested' when almost all of its money is already in stocks and very little cash is left. That means it can't buy new opportunities without first selling something, so on an ordinary down day the sensible choice is usually to hold and let your existing rules do the work. Cash freed up later by profit targets or stop-losses can then go to the best new setups.",
+    "explanation_zh": "「全倉投資」是指投資組合的資金幾乎全部已投入股票，手頭現金所剩無幾。在這種情況下，除非先沽出部分持股，否則無法再捕捉新機會；因此遇上一般的下跌日子，較明智的做法通常是按兵不動，讓既定的止蝕及止賺規則自行運作。日後觸發止賺或止蝕而釋出的現金，可再投放於最佳的新機會。"
   },
   "market_education": {
-    "summary_en": "Major US indexes drifted lower in a quiet session, with the NASDAQ off about 1.0% and the S&P 500 off about 0.9%. No headlines were provided today, so there is no specific news catalyst to point to. Thin holiday trading and some year-end selling to lock in gains often cause small, directionless moves like this.",
-    "summary_zh": "美股主要指數今日窄幅回落，納指跌約1.0%，標普500指數跌約0.9%。今日未有相關新聞資料，難以指出具體的催化因素。假期前後成交淡薄，加上年底有資金鎖定利潤，往往令市場出現這類方向不明的輕微波動。",
+    "summary_en": "The NASDAQ fell 1.0% and the S&P 500 fell 0.9%, a broad but modest decline with no single sharp sell-off behind it. No news headlines were provided today, so no specific cause can be named; moves of this size often come from profit-taking and thin trading around year-end. Momentum names in copper and precious metals (SCCO, TECK, FCX, PSLV) kept their bullish signals, while large-cap tech such as NVDA and INTC stayed weak.",
+    "summary_zh": "納斯達克指數今日下跌1.0%，標普500指數回落0.9%，跌勢普遍但溫和，並非恐慌性拋售。今日未有相關新聞標題可供引用，因此難以指出單一成因；這種幅度的波動，往往源於年結前後的獲利回吐及交投淡靜。銅及貴金屬板塊（如SCCO、TECK、FCX、PSLV）的動能訊號依然偏強，而NVDA、INTC等大型科技股則繼續疲弱。",
     "sources": []
   },
   "trades": [],
